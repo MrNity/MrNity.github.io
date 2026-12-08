@@ -1,0 +1,207 @@
+[
+  {
+    "id": "295",
+    "title": "Пушистый скиталец: Переполох на кухне",
+    "typeId": "event",
+    "start": {
+      "iso": "2026-11-09T03:00:00Z"
+    },
+    "end": {
+      "iso": "2026-12-22T19:59:59Z"
+    },
+    "version": "4.7",
+    "rewards": [
+      {
+        "rewardId": "gems",
+        "amount": 1200,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-236",
+        "amount": 1,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-241",
+        "amount": 2,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-220013",
+        "amount": null
+      },
+      {
+        "rewardId": "item-213",
+        "amount": null
+      },
+      {
+        "rewardId": "item-223",
+        "amount": null
+      },
+      {
+        "rewardId": "item-233",
+        "amount": null
+      },
+      {
+        "rewardId": "item-110262",
+        "amount": null
+      },
+      {
+        "rewardId": "credit",
+        "amount": null
+      }
+    ],
+    "description": "Оставить «Пушистого скитальца» незаконченным? Простите, но самая великая и самая ответственная комиксистка Штрих-кошка Неясна на такое не способна. Более того: она собирается нарисовать полнометражку на гастрономическую тему! Госпожа Неясна оставила наследство, которое нужно срочно получить - но для этого вам придётся завершить её непревзойдённый шедевр. Впрочем, «рисовать» комиксы совсем не так просто, как вы думаете...",
+    "sourceUrl": ""
+  },
+  {
+    "id": "296",
+    "title": "Сокровища со склада диковин",
+    "typeId": "event",
+    "start": {
+      "iso": "2026-11-09T03:00:00Z"
+    },
+    "end": {
+      "iso": "2026-12-22T19:59:59Z"
+    },
+    "version": "4.7",
+    "description": "",
+    "sourceUrl": ""
+  },
+  {
+    "id": "291",
+    "title": "Судьбоносные звёзды",
+    "typeId": "event",
+    "start": {
+      "iso": "2026-11-10T23:00:00Z"
+    },
+    "end": {
+      "iso": "2026-12-22T21:59:00Z"
+    },
+    "version": "4.7",
+    "description": "",
+    "rewards": [
+      {
+        "rewardId": "item-131308",
+        "amount": null
+      },
+      {
+        "rewardId": "item-131213",
+        "amount": null
+      },
+      {
+        "rewardId": "item-131204",
+        "amount": null
+      }
+    ],
+    "sourceUrl": ""
+  },
+  {
+    "id": "292",
+    "title": "Волшебное приглашение",
+    "typeId": "event",
+    "start": {
+      "iso": "2026-11-10T23:00:00Z"
+    },
+    "end": {
+      "iso": "2026-12-22T21:59:00Z"
+    },
+    "version": "4.7",
+    "description": "",
+    "rewards": [
+      {
+        "rewardId": "item-1308",
+        "amount": null
+      },
+      {
+        "rewardId": "item-1213",
+        "amount": null
+      },
+      {
+        "rewardId": "item-1204",
+        "amount": null
+      }
+    ],
+    "sourceUrl": ""
+  },
+  {
+    "id": "294",
+    "title": "Церемония межзвёздного мира: Путь к славе",
+    "typeId": "event",
+    "start": {
+      "iso": "2026-11-10T23:00:00Z"
+    },
+    "end": {
+      "iso": "2026-12-22T19:59:59Z"
+    },
+    "version": "4.7",
+    "rewards": [
+      {
+        "rewardId": "gems",
+        "amount": 500,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-241",
+        "amount": 1,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-235",
+        "amount": null
+      },
+      {
+        "rewardId": "item-213",
+        "amount": null
+      },
+      {
+        "rewardId": "item-223",
+        "amount": null
+      },
+      {
+        "rewardId": "item-232",
+        "amount": null
+      },
+      {
+        "rewardId": "credit",
+        "amount": null
+      }
+    ],
+    "description": "Хотите стать звездой шоу? Выйдите на сцену, одолейте противников и завоюйте аплодисменты блестящим выступлением!",
+    "sourceUrl": ""
+  },
+  {
+    "id": "7",
+    "title": "Попутчики тысячи звёзд",
+    "typeId": "event",
+    "start": {
+      "iso": "2026-11-10T23:00:00Z"
+    },
+    "end": {
+      "iso": "2026-12-22T22:00:00Z"
+    },
+    "version": "4.7",
+    "description": "",
+    "rewards": [
+      {
+        "rewardId": "item-281",
+        "amount": null
+      }
+    ],
+    "sourceUrl": ""
+  },
+  {
+    "id": "289",
+    "title": "Царство странности",
+    "typeId": "event",
+    "start": {
+      "server": "2026-12-11T04:00:00"
+    },
+    "end": {
+      "iso": "2026-12-22T19:59:59Z"
+    },
+    "version": "4.7",
+    "description": "Во время события получайте вдвое больше наград за прохождение испытаний Пещеры коррозии.",
+    "sourceUrl": ""
+  }
+]

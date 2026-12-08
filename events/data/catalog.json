@@ -1,0 +1,597 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-08T00:00:00+03:00",
+  "eventTypes": [
+    {
+      "id": "banner",
+      "name": "Баннеры",
+      "symbol": "✦"
+    },
+    {
+      "id": "weekly",
+      "name": "Недельные",
+      "symbol": "↻"
+    },
+    {
+      "id": "endgame",
+      "name": "Эндгейм",
+      "symbol": "◇"
+    },
+    {
+      "id": "event",
+      "name": "События",
+      "symbol": "◆"
+    },
+    {
+      "id": "main-event",
+      "name": "Главные",
+      "symbol": "★"
+    },
+    {
+      "id": "login",
+      "name": "Вход в игру",
+      "symbol": "▣"
+    }
+  ],
+  "games": [
+    {
+      "id": "genshin",
+      "name": "Genshin Impact",
+      "shortName": "Genshin",
+      "icon": "data/games/genshin/images/game.svg",
+      "colors": [
+        "#a74292",
+        "#7156bc"
+      ],
+      "textColor": "#ffffff",
+      "serverOffsetMinutes": 60,
+      "mediaRevision": "2",
+      "latestPatchVersion": "7.2",
+      "rewards": [
+        {
+          "id": "gems",
+          "name": "Камни Истока",
+          "icon": "assets/images/genshin/Item_Primogem.png"
+        },
+        {
+          "id": "mora",
+          "name": "Мора",
+          "icon": "assets/images/genshin/mora.webp"
+        },
+        {
+          "id": "item-107021",
+          "name": "Счастливая монета",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/bddb5ec01f91494e65157d2201c2a165.png"
+        },
+        {
+          "id": "item-104319",
+          "name": "Корона прозрения",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/bf059be872ce72f035e3df38da065e89.png"
+        },
+        {
+          "id": "item-104367",
+          "name": "Философия о «Милосердии»",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/5e227495a62339011ab02c041551e46a.png"
+        },
+        {
+          "id": "item-104370",
+          "name": "Философия о «Стойкости»",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/75329609072fc38e4f79bcee041cc7a5.png"
+        },
+        {
+          "id": "item-104373",
+          "name": "Философия о «Славе»",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/fb08cfc19116cca0bf99e3cdb921e40b.png"
+        },
+        {
+          "id": "item-104003",
+          "name": "Опыт героя",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/83c367f4bc16c7b4f1d93a25fd828cd6.png"
+        },
+        {
+          "id": "item-104112",
+          "name": "Фрагмент агата Агнидус",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/b53db4ba6c9a4840e7b844f46703fd21.png"
+        },
+        {
+          "id": "item-104122",
+          "name": "Фрагмент лазурита Варунада",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/fc3a89a644e48b89bc5464dff55039af.png"
+        },
+        {
+          "id": "item-104132",
+          "name": "Фрагмент изумруда Нагадус",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/464d55a8e7a90bd94e6cdce783805959.png"
+        },
+        {
+          "id": "item-104142",
+          "name": "Фрагмент аметиста Ваджрада",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/aed02c6795884973a597c86d2507f5b2.png"
+        },
+        {
+          "id": "item-104152",
+          "name": "Фрагмент бирюзы Вайюда",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/c3c8fe02bd7778a9e9e2befc1835c51c.png"
+        },
+        {
+          "id": "item-104162",
+          "name": "Фрагмент нефрита Шивада",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/f8b6ce7f096e294231cef28326cb6683.png"
+        },
+        {
+          "id": "item-104172",
+          "name": "Фрагмент топаза Притхива",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/0949ad6d7c3e8f3bd577b30f5f2aa283.png"
+        },
+        {
+          "id": "item-104321",
+          "name": "Указания о «Бренности»",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/560265533039bb10bd5c776f85d914b4.png"
+        },
+        {
+          "id": "item-104324",
+          "name": "Указания об «Изяществе»",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/63a24b47087709c6a98bdff06c748150.png"
+        },
+        {
+          "id": "item-104327",
+          "name": "Указания о «Свете»",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/63ea68cedc49998266009ae04a82dd79.png"
+        },
+        {
+          "id": "item-104330",
+          "name": "Указания о «Наставлениях»",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/07404aab6b0afa78286a38ea1f70f89b.png"
+        },
+        {
+          "id": "item-104333",
+          "name": "Указания об «Остроумии»",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/e3fa5b7168ad455158aa812db13b91d9.png"
+        },
+        {
+          "id": "item-104336",
+          "name": "Указания о «Честности»",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/6cd3275b325388840b8239b03a38b5d9.png"
+        },
+        {
+          "id": "item-104348",
+          "name": "Указания о «Соперничестве»",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/b098bbd379a05fefda6e59dcacf4e8e7.png"
+        },
+        {
+          "id": "item-104351",
+          "name": "Указания о «Сжигании»",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/489bb2ef7a705feb69ea9e374d4ce404.png"
+        },
+        {
+          "id": "item-104354",
+          "name": "Указания о «Раздоре»",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/7c35153f90364d02c80bd87323fea592.png"
+        },
+        {
+          "id": "item-104366",
+          "name": "Указания о «Милосердии»",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/ae44b2c8f34c7de009f074a36459cd62.png"
+        },
+        {
+          "id": "item-104369",
+          "name": "Указания о «Стойкости»",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/329c050a11f93509778db724521be91a.png"
+        },
+        {
+          "id": "item-104372",
+          "name": "Указания о «Славе»",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/49c17985b5f79430cf0e3950cf4916a5.png"
+        },
+        {
+          "id": "item-104013",
+          "name": "Волшебная руда усиления",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/8f5a55008fb5b959c359563220890b6f.png"
+        },
+        {
+          "id": "item-105002",
+          "name": "Священное масло",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/f8783369f7417e8f52d81747a3ea183e.png"
+        },
+        {
+          "id": "item-105006",
+          "name": "Пыль просветления",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6851f37b/fab4da768f6f2f23f065ccd7ac1efce5.png"
+        },
+        {
+          "id": "item-341002",
+          "name": "Сияющий фантазм - Истинное воплощение",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6851f37b/ad486c0d6c53f70894a762f883d18f4d.png"
+        },
+        {
+          "id": "item-341001",
+          "name": "Сияющий фантазм",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6851f37b/63f43673861c8fc25221d717fb8752d6.png"
+        },
+        {
+          "id": "item-105005",
+          "name": "Освящённый эликсир",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/b9cb6e2b1a75354bb241e2d6079a3c65.png"
+        },
+        {
+          "id": "item-206",
+          "name": "Игрушечные медали",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/fc4e85aaaff1e9070abd8cadd2d30699.png"
+        },
+        {
+          "id": "item-107012",
+          "name": "Переходная смола",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/be0487bd0323269f5ac9f5fc885d23e2.png"
+        },
+        {
+          "id": "item-105003",
+          "name": "Священная эссенция",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/072e0e7314f48321b34d056a6a1d8ef6.png"
+        },
+        {
+          "id": "item-104371",
+          "name": "Учения о «Славе»",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/00ae71d14d5503c7e7fef5fd5596e7d1.png"
+        },
+        {
+          "id": "item-104368",
+          "name": "Учения о «Стойкости»",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/9abd23bda582f9f7321ec67892fdc4a8.png"
+        },
+        {
+          "id": "item-104365",
+          "name": "Учения о «Милосердии»",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/942bd75944577b6a2924cdc633512970.png"
+        },
+        {
+          "id": "item-117031",
+          "name": "Реликварий подземелья: Ранг I",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/8ee2288648c40774aa87b3e90455b79b.png"
+        },
+        {
+          "id": "item-117030",
+          "name": "Реликварий подземелья: Ранг II",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/a961b5577eafc005d199f1d2f0b595d7.png"
+        },
+        {
+          "id": "item-104002",
+          "name": "Опыт искателя приключений",
+          "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/3190775877db6975feb2aefdff7ef963.png"
+        }
+      ],
+      "typeIcons": {
+        "endgame": "data/games/genshin/images/mode.svg",
+        "weekly": "data/games/genshin/images/mode.svg"
+      },
+      "patches": [
+        {
+          "id": "7.2",
+          "version": "7.2",
+          "start": {
+            "iso": "2026-11-04T01:00:00+03:00"
+          },
+          "end": {
+            "iso": "2026-12-16T01:00:00+03:00"
+          },
+          "sourceUrl": ""
+        }
+      ],
+      "schedules": [
+        {
+          "id": "2026-12-banners",
+          "category": "banners",
+          "start": {
+            "iso": "2026-11-24T17:00:00Z"
+          },
+          "end": {
+            "iso": "2026-12-15T13:59:59Z"
+          },
+          "file": "data/games/genshin/2026-12/banners.json",
+          "revision": "5"
+        },
+        {
+          "id": "2026-12-events",
+          "category": "events",
+          "start": {
+            "iso": "2026-11-03T23:00:00Z"
+          },
+          "end": {
+            "iso": "2026-12-15T23:00:00Z"
+          },
+          "file": "data/games/genshin/2026-12/events.json",
+          "revision": "5"
+        },
+        {
+          "id": "2026-12-endgames",
+          "category": "endgames",
+          "start": {
+            "iso": "2026-11-11T09:00:00Z"
+          },
+          "end": {
+            "iso": "2027-01-01T02:59:59Z"
+          },
+          "file": "data/games/genshin/2026-12/endgames.json",
+          "revision": "5"
+        }
+      ]
+    },
+    {
+      "id": "star-rail",
+      "name": "Honkai: Star Rail",
+      "shortName": "Star Rail",
+      "icon": "data/games/star-rail/images/game.svg",
+      "colors": [
+        "#7653bf",
+        "#506ac0"
+      ],
+      "textColor": "#ffffff",
+      "serverOffsetMinutes": 60,
+      "mediaRevision": "2",
+      "latestPatchVersion": "4.7",
+      "rewards": [
+        {
+          "id": "gems",
+          "name": "Звёздный нефрит",
+          "icon": "assets/images/hsr/stellar jade.webp"
+        },
+        {
+          "id": "credit",
+          "name": "Кредиты",
+          "icon": "assets/images/hsr/credit.webp"
+        },
+        {
+          "id": "pass",
+          "name": "Особый звёздный пропуск",
+          "icon": "assets/images/hsr/special pass.webp"
+        },
+        {
+          "id": "item-236",
+          "name": "Самомоделирующаяся смола",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/38487fbf43013f5d73276365f84d6e58.png"
+        },
+        {
+          "id": "item-241",
+          "name": "Отпечатки судьбы",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/fed0e3a332401dcf18f9989667a5a2d8.png"
+        },
+        {
+          "id": "item-220013",
+          "name": "Юный шеф-повар",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/1cdd1e471c4fc1c55bb4e255a75b8694.png"
+        },
+        {
+          "id": "item-213",
+          "name": "Путеводитель путешественника",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/835c8fbcd39880ab0892aa28950c3ae8.png"
+        },
+        {
+          "id": "item-223",
+          "name": "Очищенный эфир",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3e97329f9bc6b7c2b984c74eeaa6262f.png"
+        },
+        {
+          "id": "item-233",
+          "name": "Утраченный кристалл",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/cc36442783e0e78095a4abe469ba6270.png"
+        },
+        {
+          "id": "item-110262",
+          "name": "Юбилейный выпуск «Пушистого скитальца»",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c7e78377ee6edafe2a7f0d06990b0567.png"
+        },
+        {
+          "id": "item-235",
+          "name": "Обломки Реликвии",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/89a6b0a21f470d3abda1532d755319f3.png"
+        },
+        {
+          "id": "item-232",
+          "name": "Утраченные золотые частицы",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/5d456a3e8dda6982c06a255b0ee444bc.png"
+        },
+        {
+          "id": "item-1308",
+          "name": "Ахерон",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/5117d1996da6d60397c94506dc1883b8.png"
+        },
+        {
+          "id": "item-1213",
+          "name": "Дань Хэн: Пожиратель Луны",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/99514c9f36815e22bfb84bd0b1c16aa7.png"
+        },
+        {
+          "id": "item-1204",
+          "name": "Цзин Юань",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/84dcc6f5544b88198384d527cb2e14e5.png"
+        },
+        {
+          "id": "item-131308",
+          "name": "Судьбоносный Эйдолон Ахерон",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/663c243bc211c85c474b6eda0025bb6d.png"
+        },
+        {
+          "id": "item-131213",
+          "name": "Судьбоносный Эйдолон Дань Хэна: Пожирателя Луны",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a5f1d57f9724a7408891cb9f8d0388f6.png"
+        },
+        {
+          "id": "item-131204",
+          "name": "Судьбоносный Эйдолон Цзин Юаня",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/52f9f9e0e2ebd66aa1563538beb0e0a1.png"
+        },
+        {
+          "id": "item-281",
+          "name": "Золотой дух попутчика",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d2fe7069533cd3d200a258e281ef2e87.png"
+        },
+        {
+          "id": "item-262",
+          "name": "Нефритовое перо",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3f9ef99c9e0c6d2abb591333538d9b36.png"
+        },
+        {
+          "id": "item-261",
+          "name": "Сияющий отсвет",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e9e9336e8def2317ac7e029a60ef3710.png"
+        },
+        {
+          "id": "item-263",
+          "name": "Пыль одинокой звезды",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c2f8c8a4b9606a3138aa08cbe11dec34.png"
+        },
+        {
+          "id": "item-239",
+          "name": "Ключ вмешательства",
+          "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/bef800305efa812044c827de53932935.png"
+        }
+      ],
+      "typeIcons": {
+        "endgame": "data/games/star-rail/images/mode.svg",
+        "weekly": "data/games/star-rail/images/mode.svg"
+      },
+      "patches": [
+        {
+          "id": "4.7",
+          "version": "4.7",
+          "start": {
+            "iso": "2026-11-11T01:00:00+03:00"
+          },
+          "end": {
+            "iso": "2026-12-23T01:00:00+03:00"
+          },
+          "tentativeEnd": true,
+          "sourceUrl": ""
+        }
+      ],
+      "schedules": [
+        {
+          "id": "2026-12-banners",
+          "category": "banners",
+          "start": {
+            "iso": "2026-11-11T02:00:00Z"
+          },
+          "end": {
+            "iso": "2026-12-22T14:00:00Z"
+          },
+          "file": "data/games/star-rail/2026-12/banners.json",
+          "revision": "5"
+        },
+        {
+          "id": "2026-12-events",
+          "category": "events",
+          "start": {
+            "iso": "2026-11-09T03:00:00Z"
+          },
+          "end": {
+            "iso": "2026-12-22T22:00:00Z"
+          },
+          "file": "data/games/star-rail/2026-12/events.json",
+          "revision": "5"
+        },
+        {
+          "id": "2026-12-endgames",
+          "category": "endgames",
+          "start": {
+            "iso": "2026-11-02T03:00:00Z"
+          },
+          "end": {
+            "iso": "2027-01-25T03:00:00Z"
+          },
+          "file": "data/games/star-rail/2026-12/endgames.json",
+          "revision": "5"
+        },
+        {
+          "id": "2026-12-login",
+          "category": "login",
+          "start": {
+            "iso": "2026-11-10T23:00:00Z"
+          },
+          "end": {
+            "iso": "2026-12-22T21:59:00Z"
+          },
+          "file": "data/games/star-rail/2026-12/login.json",
+          "revision": "5"
+        }
+      ]
+    },
+    {
+      "id": "zzz",
+      "name": "Zenless Zone Zero",
+      "shortName": "ZZZ",
+      "icon": "data/games/zzz/images/game.svg",
+      "colors": [
+        "#ae663a",
+        "#a74978"
+      ],
+      "textColor": "#ffffff",
+      "serverOffsetMinutes": 60,
+      "mediaRevision": "2",
+      "latestPatchVersion": "3.4",
+      "rewards": [
+        {
+          "id": "gems",
+          "name": "Полихромы",
+          "icon": "assets/images/zzz/polyhrome.webp"
+        },
+        {
+          "id": "denny",
+          "name": "Денни",
+          "icon": "assets/images/zzz/denny.png"
+        },
+        {
+          "id": "tape",
+          "name": "Шифрокопия",
+          "icon": "assets/images/zzz/master tape.webp"
+        },
+        {
+          "id": "boopon",
+          "name": "Банбулет",
+          "icon": "assets/images/zzz/boopon.webp"
+        }
+      ],
+      "typeIcons": {
+        "endgame": "data/games/zzz/images/mode.svg",
+        "weekly": "data/games/zzz/images/mode.svg"
+      },
+      "patches": [
+        {
+          "id": "3.4",
+          "version": "3.4",
+          "start": {
+            "iso": "2026-12-02T06:00:00+08:00"
+          },
+          "end": {
+            "iso": "2027-01-13T06:00:00+08:00"
+          },
+          "sourceUrl": "https://www.hoyolab.com/article/47627486"
+        }
+      ],
+      "schedules": [
+        {
+          "id": "2026-12-banners",
+          "category": "banners",
+          "start": {
+            "iso": "2026-12-02T01:00:00Z"
+          },
+          "end": {
+            "iso": "2027-01-21T13:59:59Z"
+          },
+          "file": "data/games/zzz/2026-12/banners.json",
+          "revision": "5"
+        },
+        {
+          "id": "2026-12-events",
+          "category": "events",
+          "start": {
+            "iso": "2026-12-01T09:00:00Z"
+          },
+          "end": {
+            "iso": "2027-01-12T02:59:59Z"
+          },
+          "file": "data/games/zzz/2026-12/events.json",
+          "revision": "5"
+        }
+      ]
+    }
+  ]
+}

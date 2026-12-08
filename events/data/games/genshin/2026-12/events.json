@@ -1,0 +1,190 @@
+[
+  {
+    "id": "465",
+    "title": "Всеобщая оборона: Отпор",
+    "typeId": "event",
+    "start": {
+      "iso": "2026-11-03T23:00:00Z"
+    },
+    "end": {
+      "iso": "2026-12-15T23:00:00Z"
+    },
+    "description": "С появлением Шипа наказания феномен святой земли распространяется, и один за другим все регионы Тейвата оказываются в опасности.\nСемь государств создают единый фронт и задействуют все доступные силы, чтобы организованно противостоять повсеместным бедствиям...",
+    "rewards": [
+      {
+        "rewardId": "gems",
+        "amount": 920,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-104319",
+        "amount": 1,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-104367",
+        "amount": 3,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-104370",
+        "amount": 3,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-104373",
+        "amount": 3,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-104003",
+        "amount": null
+      },
+      {
+        "rewardId": "item-104112",
+        "amount": 3,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-104122",
+        "amount": 3,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-104132",
+        "amount": 3,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-104142",
+        "amount": 3,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-104152",
+        "amount": 3,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-104162",
+        "amount": 3,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-104172",
+        "amount": 3,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-104321",
+        "amount": 3,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-104324",
+        "amount": 3,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-104327",
+        "amount": 3,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-104330",
+        "amount": 3,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-104333",
+        "amount": 3,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-104336",
+        "amount": 3,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-104348",
+        "amount": 3,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-104351",
+        "amount": 3,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-104354",
+        "amount": 3,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-104366",
+        "amount": 3,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-104369",
+        "amount": 3,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-104372",
+        "amount": 3,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-104013",
+        "amount": null
+      },
+      {
+        "rewardId": "item-105002",
+        "amount": null
+      },
+      {
+        "rewardId": "mora",
+        "amount": null
+      }
+    ],
+    "sourceUrl": ""
+  },
+  {
+    "id": "470",
+    "title": "В пламени горна: Бесконечный рой",
+    "typeId": "event",
+    "start": {
+      "iso": "2026-11-03T23:00:00Z"
+    },
+    "end": {
+      "iso": "2026-12-15T23:00:00Z"
+    },
+    "description": "",
+    "rewards": [
+      {
+        "rewardId": "item-107021",
+        "amount": 8000,
+        "kind": "maximum"
+      }
+    ],
+    "sourceUrl": ""
+  },
+  {
+    "id": "464",
+    "title": "Разлив артерий земли",
+    "typeId": "event",
+    "start": {
+      "server": "2026-12-07T04:00:00"
+    },
+    "end": {
+      "server": "2026-12-14T03:59:59"
+    },
+    "description": "",
+    "sourceUrl": "",
+    "barRewardIds": [
+      "mora",
+      "item-104003"
+    ]
+  }
+]

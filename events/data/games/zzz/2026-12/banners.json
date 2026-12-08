@@ -1,0 +1,224 @@
+[
+  {
+    "id": "agent-1601-1796173200",
+    "title": "Рассвет · Зарянка",
+    "typeId": "banner",
+    "start": {
+      "iso": "2026-12-02T01:00:00Z"
+    },
+    "end": {
+      "server": "2027-01-12T14:59:59"
+    },
+    "version": "3.4",
+    "description": "",
+    "featured": [
+      {
+        "name": "Рассвет",
+        "image": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1601.png",
+        "rarity": "S",
+        "kind": "character"
+      },
+      {
+        "name": "Зарянка",
+        "image": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1661.png",
+        "rarity": "S",
+        "kind": "character"
+      },
+      {
+        "name": "Бен",
+        "image": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1121.png",
+        "rarity": "A",
+        "kind": "character"
+      },
+      {
+        "name": "Люси",
+        "image": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1151.png",
+        "rarity": "A",
+        "kind": "character"
+      }
+    ],
+    "bannerType": "Агенты",
+    "sourceUrl": ""
+  },
+  {
+    "id": "amp-14160-1796173200",
+    "title": "Пылающее дыхание · Блистательный ноктюрн",
+    "typeId": "banner",
+    "start": {
+      "iso": "2026-12-02T01:00:00Z"
+    },
+    "end": {
+      "server": "2027-01-12T14:59:59"
+    },
+    "version": "3.4",
+    "description": "",
+    "featured": [
+      {
+        "name": "Пылающее дыхание",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/3f12c075cc4e1bcb9ba936e7d6134d55.png",
+        "rarity": "S",
+        "kind": "weapon"
+      },
+      {
+        "name": "Блистательный ноктюрн",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/968c75109ee1d58fa2f8f62a1690b406.png",
+        "rarity": "S",
+        "kind": "weapon"
+      },
+      {
+        "name": "Многотонный груз",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/7329589ffec2aa57d29fbf82e5ad4dae.png",
+        "rarity": "A",
+        "kind": "weapon"
+      },
+      {
+        "name": "Давка",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/ab56fffbecf61f94bde99fcb714778f2.png",
+        "rarity": "A",
+        "kind": "weapon"
+      }
+    ],
+    "bannerType": "Амплификаторы",
+    "sourceUrl": ""
+  },
+  {
+    "id": "agent-1401-1798801200",
+    "title": "Элис",
+    "typeId": "banner",
+    "start": {
+      "server": "2027-01-01T12:00:00"
+    },
+    "end": {
+      "server": "2027-01-12T14:59:59"
+    },
+    "version": "3.4",
+    "description": "",
+    "featured": [
+      {
+        "name": "Элис",
+        "image": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1401.png",
+        "rarity": "S",
+        "kind": "character"
+      },
+      {
+        "name": "Пайпер",
+        "image": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1281.png",
+        "rarity": "A",
+        "kind": "character"
+      },
+      {
+        "name": "Сет",
+        "image": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1271.png",
+        "rarity": "A",
+        "kind": "character"
+      }
+    ],
+    "bannerType": "Агенты",
+    "sourceUrl": ""
+  },
+  {
+    "id": "agent-1651-1798801200",
+    "title": "Агент №1651",
+    "typeId": "banner",
+    "start": {
+      "server": "2027-01-01T12:00:00"
+    },
+    "end": {
+      "server": "2027-01-21T14:59:59"
+    },
+    "version": "3.4~3.5",
+    "description": "",
+    "featured": [
+      {
+        "name": "Агент №1651",
+        "image": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1651.png",
+        "rarity": "S",
+        "kind": "character"
+      },
+      {
+        "name": "Пайпер",
+        "image": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1281.png",
+        "rarity": "A",
+        "kind": "character"
+      },
+      {
+        "name": "Сет",
+        "image": "https://act-webstatic.hoyoverse.com/game_record/zzzv2/role_square_avatar/role_square_avatar_1271.png",
+        "rarity": "A",
+        "kind": "character"
+      }
+    ],
+    "bannerType": "Агенты",
+    "sourceUrl": ""
+  },
+  {
+    "id": "amp-14140-1798801200",
+    "title": "Дар звёздной пыли",
+    "typeId": "banner",
+    "start": {
+      "server": "2027-01-01T12:00:00"
+    },
+    "end": {
+      "server": "2027-01-12T14:59:59"
+    },
+    "version": "3.4",
+    "description": "",
+    "featured": [
+      {
+        "name": "Дар звёздной пыли",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/c80ec48e6ef90f81dac4e5dd2c61a736.png",
+        "rarity": "S",
+        "kind": "weapon"
+      },
+      {
+        "name": "Энергия столкновения",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/42862d25c38652b4b5217a7db27f4327.png",
+        "rarity": "A",
+        "kind": "weapon"
+      },
+      {
+        "name": "Стандартная техника блокировки",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/e44cf99a0ba766de7e1074a374563c5b.png",
+        "rarity": "A",
+        "kind": "weapon"
+      }
+    ],
+    "bannerType": "Амплификаторы",
+    "sourceUrl": ""
+  },
+  {
+    "id": "amp-14165-1798801200",
+    "title": "Пряха судеб",
+    "typeId": "banner",
+    "start": {
+      "server": "2027-01-01T12:00:00"
+    },
+    "end": {
+      "server": "2027-01-21T14:59:59"
+    },
+    "version": "3.4~3.5",
+    "description": "",
+    "featured": [
+      {
+        "name": "Пряха судеб",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/e4264bb9ba07b5d040967168edb81d17.png",
+        "rarity": "S",
+        "kind": "weapon"
+      },
+      {
+        "name": "Энергия столкновения",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/42862d25c38652b4b5217a7db27f4327.png",
+        "rarity": "A",
+        "kind": "weapon"
+      },
+      {
+        "name": "Стандартная техника блокировки",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/nap/prod_gf_cn/item_icon_u140pe/e44cf99a0ba766de7e1074a374563c5b.png",
+        "rarity": "A",
+        "kind": "weapon"
+      }
+    ],
+    "bannerType": "Амплификаторы",
+    "sourceUrl": ""
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "5000174",
+    "title": "Без места в титрах",
+    "typeId": "event",
+    "start": {
+      "server": "2026-12-01T10:00:00"
+    },
+    "end": {
+      "server": "2027-01-12T03:59:59"
+    },
+    "rewards": [
+      {
+        "rewardId": "gems",
+        "amount": 1100,
+        "kind": "maximum"
+      }
+    ],
+    "description": "",
+    "sourceUrl": ""
+  },
+  {
+    "id": "5000175",
+    "title": "Чай без церемоний!",
+    "typeId": "event",
+    "start": {
+      "server": "2026-12-09T10:00:00"
+    },
+    "end": {
+      "server": "2027-01-04T03:59:59"
+    },
+    "rewards": [
+      {
+        "rewardId": "gems",
+        "amount": 300,
+        "kind": "maximum"
+      }
+    ],
+    "description": "",
+    "sourceUrl": ""
+  },
+  {
+    "id": "5000177",
+    "title": "Децибелы на максимум",
+    "typeId": "event",
+    "start": {
+      "server": "2026-12-23T10:00:00"
+    },
+    "end": {
+      "server": "2027-01-12T03:59:59"
+    },
+    "rewards": [
+      {
+        "rewardId": "gems",
+        "amount": 300,
+        "kind": "maximum"
+      }
+    ],
+    "description": "",
+    "sourceUrl": ""
+  },
+  {
+    "id": "5000178",
+    "title": "Чик-Щёлк идёт по горячим следам!",
+    "typeId": "event",
+    "start": {
+      "server": "2027-01-01T10:00:00"
+    },
+    "end": {
+      "server": "2027-01-12T03:59:59"
+    },
+    "rewards": [
+      {
+        "rewardId": "gems",
+        "amount": 300,
+        "kind": "maximum"
+      }
+    ],
+    "description": "",
+    "sourceUrl": ""
+  }
+]

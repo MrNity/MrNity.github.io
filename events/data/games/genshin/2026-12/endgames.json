@@ -1,0 +1,175 @@
+[
+  {
+    "id": "466",
+    "title": "Мрачный натиск",
+    "typeId": "endgame",
+    "start": {
+      "server": "2026-11-11T10:00:00"
+    },
+    "end": {
+      "server": "2026-12-15T03:59:59"
+    },
+    "description": "Удивительная флуктуация артерий земли появилась вновь, на этот раз в Солёных землях Ли Юэ. Остановить её беспорядки можно, только пройдя испытание подземелья и победив сильных врагов. Конечно, там, где подстерегает опасность, сокрыты и необыкновенные сокровища...",
+    "rewards": [
+      {
+        "rewardId": "gems",
+        "amount": 450,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-105006",
+        "amount": 3,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-341002",
+        "amount": 1,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-341001",
+        "amount": 1,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-104003",
+        "amount": null
+      },
+      {
+        "rewardId": "mora",
+        "amount": null
+      }
+    ],
+    "sourceUrl": ""
+  },
+  {
+    "id": "ActTypeTower-1794798000",
+    "title": "Лунная Спираль",
+    "typeId": "endgame",
+    "start": {
+      "server": "2026-11-16T04:00:00"
+    },
+    "end": {
+      "server": "2026-12-16T03:59:59"
+    },
+    "rewards": [
+      {
+        "rewardId": "gems",
+        "amount": 800,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-117031",
+        "amount": 4,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-104003",
+        "amount": 24,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-117030",
+        "amount": 8,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-104002",
+        "amount": 42,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-104013",
+        "amount": 72,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "mora",
+        "amount": 585000,
+        "kind": "maximum"
+      }
+    ],
+    "description": "",
+    "sourceUrl": ""
+  },
+  {
+    "id": "ActTypeRoleCombat-1796094000",
+    "title": "Театр «Воображариум»",
+    "typeId": "endgame",
+    "start": {
+      "server": "2026-12-01T04:00:00"
+    },
+    "end": {
+      "server": "2027-01-01T03:59:59"
+    },
+    "rewards": [
+      {
+        "rewardId": "gems",
+        "amount": 1000,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-105005",
+        "amount": 2,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-206",
+        "amount": 3,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-107012",
+        "amount": 1,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-105003",
+        "amount": 26,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "mora",
+        "amount": 600000,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-104372",
+        "amount": 6,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-104369",
+        "amount": 6,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-104366",
+        "amount": 6,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-105002",
+        "amount": 28,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-104371",
+        "amount": 12,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-104368",
+        "amount": 12,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-104365",
+        "amount": 12,
+        "kind": "maximum"
+      }
+    ],
+    "description": "",
+    "sourceUrl": ""
+  }
+]

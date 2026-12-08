@@ -1,5 +1,6 @@
 # Игнор старых и ненужных
 genshin
+!/events/data/games/genshin/
 counter
 
 # Игнор dev'a

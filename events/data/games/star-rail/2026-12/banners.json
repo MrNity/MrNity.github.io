@@ -1,0 +1,190 @@
+[
+  {
+    "id": "105",
+    "title": "Эон ★ Аха",
+    "typeId": "banner",
+    "start": {
+      "iso": "2026-11-11T02:00:00Z"
+    },
+    "end": {
+      "server": "2026-12-22T15:00:00"
+    },
+    "version": "4.7",
+    "description": "",
+    "featured": [
+      {
+        "name": "Эон ★ Аха",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/9992dd2ff280e580fe05729d34279568.png",
+        "rarity": "5",
+        "kind": "character"
+      },
+      {
+        "name": "Аста",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7e043e000cc3fc42316552232123d7f8.png",
+        "rarity": "4",
+        "kind": "character"
+      },
+      {
+        "name": "Рысь",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2efc0db0be97c359b0b0d23d949766f9.png",
+        "rarity": "4",
+        "kind": "character"
+      },
+      {
+        "name": "Юйкун",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/546aebfc360499f178c3be1a8399906f.png",
+        "rarity": "4",
+        "kind": "character"
+      }
+    ],
+    "bannerType": "Персонажи",
+    "sourceUrl": ""
+  },
+  {
+    "id": "106",
+    "title": "Когда раздаётся первое «аха»",
+    "typeId": "banner",
+    "start": {
+      "iso": "2026-11-11T02:00:00Z"
+    },
+    "end": {
+      "server": "2026-12-22T15:00:00"
+    },
+    "version": "4.7",
+    "description": "",
+    "featured": [
+      {
+        "name": "Когда раздаётся первое «аха»",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/51fdfae17038d54f46df6b6b15c4aa9c.png",
+        "rarity": "5",
+        "kind": "weapon"
+      },
+      {
+        "name": "Тренд галактического рынка",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/25899fdae555d7010e1b48e30dcf9578.png",
+        "rarity": "4",
+        "kind": "weapon"
+      },
+      {
+        "name": "Отдых гениев",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8227ee547efa3bf425607d798bbcb343.png",
+        "rarity": "4",
+        "kind": "weapon"
+      },
+      {
+        "name": "Скрытый в ночной тени",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/59d7499623af58d53f5ea7240e8d57e8.png",
+        "rarity": "4",
+        "kind": "weapon"
+      }
+    ],
+    "bannerType": "Световые конусы",
+    "sourceUrl": ""
+  },
+  {
+    "id": "102",
+    "title": "Ахерон · Дань Хэн: Пожиратель Луны · Цзин Юань",
+    "typeId": "banner",
+    "start": {
+      "server": "2026-12-02T12:00:00"
+    },
+    "end": {
+      "server": "2026-12-22T15:00:00"
+    },
+    "version": "4.7",
+    "description": "",
+    "featured": [
+      {
+        "name": "Ахерон",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c071bbe4c455985e206fa702b6a56723.png",
+        "rarity": "5",
+        "kind": "character"
+      },
+      {
+        "name": "Дань Хэн: Пожиратель Луны",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7d80986246f00f89f2a2407f5da4be04.png",
+        "rarity": "5",
+        "kind": "character"
+      },
+      {
+        "name": "Цзин Юань",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/48100fa519fabfee8fab7b836e27f128.png",
+        "rarity": "5",
+        "kind": "character"
+      },
+      {
+        "name": "Аста",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7e043e000cc3fc42316552232123d7f8.png",
+        "rarity": "4",
+        "kind": "character"
+      },
+      {
+        "name": "Рысь",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2efc0db0be97c359b0b0d23d949766f9.png",
+        "rarity": "4",
+        "kind": "character"
+      },
+      {
+        "name": "Юйкун",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/546aebfc360499f178c3be1a8399906f.png",
+        "rarity": "4",
+        "kind": "character"
+      }
+    ],
+    "bannerType": "Персонажи",
+    "sourceUrl": ""
+  },
+  {
+    "id": "104",
+    "title": "Вдоль уходящего берега · Ярче солнца · До рассвета",
+    "typeId": "banner",
+    "start": {
+      "server": "2026-12-02T12:00:00"
+    },
+    "end": {
+      "server": "2026-12-22T15:00:00"
+    },
+    "version": "4.7",
+    "description": "",
+    "featured": [
+      {
+        "name": "Вдоль уходящего берега",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d8174bc61c339e3283d6d313144cc2cf.png",
+        "rarity": "5",
+        "kind": "weapon"
+      },
+      {
+        "name": "Ярче солнца",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/23e12d71d0f1c60956189af9292dae6c.png",
+        "rarity": "5",
+        "kind": "weapon"
+      },
+      {
+        "name": "До рассвета",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7bf84b42bbe169fc7f3d953b10191356.png",
+        "rarity": "5",
+        "kind": "weapon"
+      },
+      {
+        "name": "Тренд галактического рынка",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/25899fdae555d7010e1b48e30dcf9578.png",
+        "rarity": "4",
+        "kind": "weapon"
+      },
+      {
+        "name": "Отдых гениев",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8227ee547efa3bf425607d798bbcb343.png",
+        "rarity": "4",
+        "kind": "weapon"
+      },
+      {
+        "name": "Скрытый в ночной тени",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/59d7499623af58d53f5ea7240e8d57e8.png",
+        "rarity": "4",
+        "kind": "weapon"
+      }
+    ],
+    "bannerType": "Световые конусы",
+    "sourceUrl": ""
+  }
+]

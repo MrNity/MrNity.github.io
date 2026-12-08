@@ -1,0 +1,23 @@
+[
+  {
+    "id": "293",
+    "title": "Аха считает, что тебе это нужно",
+    "typeId": "login",
+    "start": {
+      "iso": "2026-11-10T23:00:00Z"
+    },
+    "end": {
+      "iso": "2026-12-22T21:59:00Z"
+    },
+    "version": "4.7",
+    "description": "",
+    "rewards": [
+      {
+        "rewardId": "pass",
+        "amount": 20,
+        "kind": "maximum"
+      }
+    ],
+    "sourceUrl": ""
+  }
+]
