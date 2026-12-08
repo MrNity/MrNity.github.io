@@ -259,10 +259,6 @@
           "icon": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/3190775877db6975feb2aefdff7ef963.png"
         }
       ],
-      "typeIcons": {
-        "endgame": "data/games/genshin/images/mode.svg",
-        "weekly": "data/games/genshin/images/mode.svg"
-      },
       "patches": [
         {
           "id": "7.2",
@@ -445,10 +441,6 @@
           "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/bef800305efa812044c827de53932935.png"
         }
       ],
-      "typeIcons": {
-        "endgame": "data/games/star-rail/images/mode.svg",
-        "weekly": "data/games/star-rail/images/mode.svg"
-      },
       "patches": [
         {
           "id": "4.7",
@@ -549,10 +541,6 @@
           "icon": "assets/images/zzz/boopon.webp"
         }
       ],
-      "typeIcons": {
-        "endgame": "data/games/zzz/images/mode.svg",
-        "weekly": "data/games/zzz/images/mode.svg"
-      },
       "patches": [
         {
           "id": "3.4",
