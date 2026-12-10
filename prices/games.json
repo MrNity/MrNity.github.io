@@ -466,8 +466,49 @@
           "priceRUB": 0
         }
       ]
+    },
+    {
+      "id": "petit",
+      "name": "Petit Planet",
+      "positions": [
+        {
+          "name": "Абонемент Планетянина",
+          "priceJPY": 0,
+          "priceRUB": 249
+        },
+        {
+          "name": "60 астроник",
+          "priceJPY": 120,
+          "priceRUB": 0
+        },
+        {
+          "name": "300+30 астроник",
+          "priceJPY": 610,
+          "priceRUB": 0
+        },
+        {
+          "name": "980+110 астроник",
+          "priceJPY": 1840,
+          "priceRUB": 0
+        },
+        {
+          "name": "1980+260 астроник",
+          "priceJPY": 3680,
+          "priceRUB": 0
+        },
+        {
+          "name": "3280+600 астроник",
+          "priceJPY": 6100,
+          "priceRUB": 0
+        },
+        {
+          "name": "6480+1600 астроник",
+          "priceJPY": 12000,
+          "priceRUB": 0
+        }
+      ]
     }
   ],
   "remaining": 0,
-  "lastUpdated": "2026-12-09T06:15:43.440Z"
+  "lastUpdated": "2026-12-10T10:27:30.551Z"
 }
