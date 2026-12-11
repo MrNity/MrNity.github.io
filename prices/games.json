@@ -3,24 +3,29 @@
     {
       "id": "genshin",
       "name": "Genshin Impact",
+      "info": "Некоторые аккаунты не показывюат Йену ¥ в магазине, поэтому будет вход в игру с кодом.",
       "positions": [
         {
           "name": "Благословение полой луны",
+          "description": "Подписка",
           "priceJPY": 610,
           "priceRUB": 0
         },
         {
-          "name": "Жемчужный гимн (БП)",
+          "name": "Жемчужный гимн",
+          "description": "Батлпасс",
           "priceJPY": 1220,
           "priceRUB": 0
         },
         {
-          "name": "Жемчужный хор (БП макс)",
+          "name": "Жемчужный хор",
+          "description": "Максимальный батлпасс",
           "priceJPY": 2480,
           "priceRUB": 0
         },
         {
-          "name": "Путевые заметки (Улучшение БП)",
+          "name": "Путевые заметки",
+          "description": "Улучшение БП",
           "priceJPY": 1260,
           "priceRUB": 0
         },
@@ -59,24 +64,29 @@
     {
       "id": "hsr",
       "name": "Honkai: Star Rail",
+      "info": "Некоторые аккаунты не показывюат Йену ¥ в магазине, поэтому будет вход в игру с кодом.\nТак же некоторые паки нельзя купить через сайт, там вход в игру нужен!",
       "positions": [
         {
           "name": "Пропуск снабжения экспресса",
+          "description": "Подписка",
           "priceJPY": 610,
           "priceRUB": 0
         },
         {
-          "name": "Слава Безымянных (БП)",
+          "name": "Слава Безымянных",
+          "description": "Батлпасс",
           "priceJPY": 1220,
           "priceRUB": 0
         },
         {
-          "name": "Медаль Безымянных (БП макс)",
+          "name": "Медаль Безымянных",
+          "description": "Максимальный батлпасс",
           "priceJPY": 2480,
           "priceRUB": 0
         },
         {
           "name": "(Улучшение БП)",
+          "description": "Улучшение БП",
           "priceJPY": 1260,
           "priceRUB": 0
         },
@@ -115,49 +125,59 @@
     {
       "id": "zzz",
       "name": "Zenless Zone Zero",
+      "info": "Некоторые аккаунты не показывюат Йену ¥ в магазине, поэтому будет вход в игру с кодом.\nТак же некоторые паки нельзя купить через сайт, там вход в игру нужен!",
       "positions": [
         {
           "name": "Интернот-подписка",
+          "description": "Подписка",
           "priceJPY": 610,
           "priceRUB": 0
         },
         {
-          "name": "Фонд Риду: Продвинутый план (БП)",
+          "name": "Фонд Риду: Продвинутый план",
+          "description": "Батлпасс",
           "priceJPY": 1220,
           "priceRUB": 0
         },
         {
-          "name": "Фонд Риду: Премиальный план (БП макс)",
+          "name": "Фонд Риду: Премиальный план",
+          "description": "Максимальный батлпасс",
           "priceJPY": 2480,
           "priceRUB": 0
         },
         {
-          "name": "Фонд Риду: Повышение плана (Улучшение БП)",
+          "name": "Фонд Риду: Повышение плана",
+          "description": "Улучшение БП",
           "priceJPY": 1260,
           "priceRUB": 0
         },
         {
-          "name": "Эксклюзивный набор (ивент х10, лимит 2 в патч)",
+          "name": "Эксклюзивный набор",
+          "description": "Ивент крутки х10, лимит 2 в патч",
           "priceJPY": 1840,
           "priceRUB": 0
         },
         {
-          "name": "Набор Добро пожаловать (ивент х1, стд х1, 4★ движок на выбор)",
+          "name": "Набор Добро пожаловать",
+          "description": "Ивент крутка х1, стандарт крутка х1, 4★ движок на выбор",
           "priceJPY": 120,
           "priceRUB": 0
         },
         {
-          "name": "Набор От всего сердца (стд х5)",
+          "name": "Набор От всего сердца",
+          "description": "Стандарт крутки х5",
           "priceJPY": 610,
           "priceRUB": 0
         },
         {
-          "name": "Набор В знак симпатии (ивент х5, стд х5)",
+          "name": "Набор В знак симпатии",
+          "description": "Ивент крутки х5, стандарт крутки х5",
           "priceJPY": 1220,
           "priceRUB": 0
         },
         {
-          "name": "Набор Только для вас (ивент х10)",
+          "name": "Набор Только для вас",
+          "description": "Ивентовые крутки х10",
           "priceJPY": 1840,
           "priceRUB": 0
         },
@@ -193,6 +213,7 @@
         },
         {
           "name": "Билет искателя света",
+          "description": "Доп. подписка на 10 дней патча 3.4",
           "priceJPY": 490,
           "priceRUB": 0
         }
@@ -203,22 +224,26 @@
       "name": "Wuthering Waves",
       "positions": [
         {
-          "name": "Лунит подписка",
+          "name": "Lunite Subscription",
+          "description": "Подписка",
           "priceJPY": 610,
           "priceRUB": 0
         },
         {
-          "name": "Insider Channel (БП)",
+          "name": "Insider Channel",
+          "description": "Батлпасс",
           "priceJPY": 1220,
           "priceRUB": 0
         },
         {
-          "name": "Connoisseur Channel (БП макс)",
+          "name": "Connoisseur Channel",
+          "description": "Максимальный батлпасс",
           "priceJPY": 2480,
           "priceRUB": 0
         },
         {
-          "name": "Upgrade to Connoisseur Channel (Улучшение БП)",
+          "name": "Upgrade to Connoisseur Channel",
+          "description": "Улучшение БП",
           "priceJPY": 1260,
           "priceRUB": 0
         },
@@ -253,42 +278,50 @@
           "priceRUB": 0
         },
         {
-          "name": "Jade Steed's Radiant Chest (5 круток персонажа + 400 астритов)",
+          "name": "Jade Steed's Radiant Chest",
+          "description": "5 ивент круток персонажа + 400 астритов",
           "priceJPY": 1220,
           "priceRUB": 0
         },
         {
-          "name": "Jade Steed's Forging Chest (5 круток оружки + 400 астритов)",
+          "name": "Jade Steed's Forging Chest ",
+          "description": "5 круток оружки + 400 астритов",
           "priceJPY": 1220,
           "priceRUB": 0
         },
         {
-          "name": "Shaftpost Yard's Monthly Aid (5 перса + 5 оружки + 500 астритов)",
+          "name": "Shaftpost Yard's Monthly Aid",
+          "description": "5 ивент круток персонажа перса + 5 оружки + 500 астритов",
           "priceJPY": 2480,
           "priceRUB": 0
         },
         {
-          "name": "Shaftpost Yard's Battlesong Collection (600 астритов)",
+          "name": "Shaftpost Yard's Battlesong Collection",
+          "description": "600 астритов",
           "priceJPY": 2480,
           "priceRUB": 0
         },
         {
-          "name": "Xuanfang's Support Ration (600 астритов)",
+          "name": "Xuanfang's Support Ration",
+          "description": "600 астритов",
           "priceJPY": 2480,
           "priceRUB": 0
         },
         {
-          "name": "Shaftpost Yard's Radiant Chest (15 перса + 500 астритов)",
+          "name": "Shaftpost Yard's Radiant Chest",
+          "description": "15 ивент круток персонажа + 500 астритов",
           "priceJPY": 3680,
           "priceRUB": 0
         },
         {
-          "name": "Spring in Bloom (веер)",
+          "name": "Spring in Bloom",
+          "description": "Аксессуар веер",
           "priceJPY": 0,
           "priceRUB": 0
         },
         {
-          "name": "Glazed Roseate (очки)",
+          "name": "Glazed Roseate",
+          "description": "Аксессуар очки",
           "priceJPY": 0,
           "priceRUB": 0
         }
@@ -300,21 +333,25 @@
       "positions": [
         {
           "name": "Разрешение на добычу рифткристаллов",
+          "description": "Подписка",
           "priceJPY": 610,
           "priceRUB": 0
         },
         {
-          "name": "Припасы элитного охотника (БП)",
+          "name": "Припасы элитного охотника",
+          "description": "Батлпасс",
           "priceJPY": 1220,
           "priceRUB": 0
         },
         {
-          "name": "Припасы почётного охотника (БП макс)",
+          "name": "Припасы почётного охотника",
+          "description": "Максимальный батлпасс",
           "priceJPY": 2480,
           "priceRUB": 0
         },
         {
           "name": "(Улучшение БП)",
+          "description": "Улучшение БП",
           "priceJPY": 1840,
           "priceRUB": 0
         },
@@ -349,12 +386,14 @@
           "priceRUB": 0
         },
         {
-          "name": "Lite Supply Pack (120 аннулитов + 10 книжек + 20к жуков)",
+          "name": "Lite Supply Pack",
+          "description": "120 аннулитов + 10 книжек + 20к жуков",
           "priceJPY": 120,
           "priceRUB": 0
         },
         {
-          "name": "Shopping Day Special Bundle (400 аннулитов, 5 круток, спец карточка профиля)",
+          "name": "Shopping Day Special Bundle",
+          "description": "400 аннулитов, 5 круток, спец карточка профиля",
           "priceJPY": 1220,
           "priceRUB": 0
         }
@@ -363,19 +402,23 @@
     {
       "id": "ake",
       "name": "Arknight: Endfield",
+      "info": "Количество ориджеметрия умножайте на 75 и делите на 500 чтобы посчитать сколько будет круток.\nЕсли есть х2 то будет х2 вместо плюс значения.",
       "positions": [
         {
           "name": "Месячный пропуск",
+          "description": "Подписка",
           "priceJPY": 610,
           "priceRUB": 0
         },
         {
-          "name": "Настроенный протокол (БП)",
+          "name": "Настроенный протокол",
+          "description": "Батлпасс",
           "priceJPY": 1220,
           "priceRUB": 0
         },
         {
-          "name": "4+2 Ориджеметрия (12 первый раз)",
+          "name": "4+2 Ориджеметрия",
+          "description": "12 в первый раз",
           "priceJPY": 280,
           "priceRUB": 0
         },
@@ -417,6 +460,7 @@
       "positions": [
         {
           "name": "Ежемесячный пропуск",
+          "description": "Подписка",
           "priceJPY": 800,
           "priceRUB": 0
         },
@@ -470,11 +514,37 @@
     {
       "id": "petit",
       "name": "Petit Planet",
+      "info": "Йена ¥ не факт что будет отображаться на аккаунте, возможно нужно ждать какое-то время",
       "positions": [
         {
           "name": "Абонемент Планетянина",
-          "priceJPY": 0,
-          "priceRUB": 249
+          "description": "Подписка",
+          "priceJPY": 400,
+          "priceRUB": 0
+        },
+        {
+          "name": "Карта открытий",
+          "description": "Батлпасс",
+          "priceJPY": 1220,
+          "priceRUB": 0
+        },
+        {
+          "name": "Карта чудесных открытий",
+          "description": "Максимальный батлпасс",
+          "priceJPY": 1840,
+          "priceRUB": 0
+        },
+        {
+          "name": "Парная карта открытий",
+          "description": "Батлпасс на двоих",
+          "priceJPY": 2000,
+          "priceRUB": 0
+        },
+        {
+          "name": "Парная карта чудесных открытий",
+          "description": "Максимальный батлпасс на двоих",
+          "priceJPY": 3180,
+          "priceRUB": 0
         },
         {
           "name": "60 астроник",
@@ -505,10 +575,219 @@
           "name": "6480+1600 астроник",
           "priceJPY": 12000,
           "priceRUB": 0
+        },
+        {
+          "name": "Морской рожок",
+          "description": "1 стд крутка (вроде?)",
+          "priceJPY": 120,
+          "priceRUB": 0
+        },
+        {
+          "name": "Морская рожок х10",
+          "description": "10 стд круток (вроде?)",
+          "priceJPY": 1500,
+          "priceRUB": 0
+        },
+        {
+          "name": "Чудесный морской рожок х10",
+          "description": "10 ивент круток (вроде?)",
+          "priceJPY": 2000,
+          "priceRUB": 0
+        }
+      ]
+    },
+    {
+      "id": "sp",
+      "name": "Silver Palace",
+      "info": "Цены взяты из официального App Store, на релизе возможно будут изменения в игре или через сайт пополнения!",
+      "positions": [
+        {
+          "name": "Подписка",
+          "description": "Подписка",
+          "priceJPY": 610,
+          "priceRUB": 0
+        },
+        {
+          "name": "БП ",
+          "priceJPY": 1220,
+          "priceRUB": 0
+        },
+        {
+          "name": "БП Макс",
+          "priceJPY": 2480,
+          "priceRUB": 0
+        },
+        {
+          "name": "БП улучшение",
+          "priceJPY": 1260,
+          "priceRUB": 0
+        },
+        {
+          "name": "60 филосовских камней",
+          "priceJPY": 120,
+          "priceRUB": 0
+        },
+        {
+          "name": "300+30 филосовских камней",
+          "priceJPY": 610,
+          "priceRUB": 0
+        },
+        {
+          "name": "980+110 филосовских камней",
+          "priceJPY": 1840,
+          "priceRUB": 0
+        },
+        {
+          "name": "1980+260 филосовских камней",
+          "priceJPY": 3680,
+          "priceRUB": 0
+        },
+        {
+          "name": "3280+600 филосовских камней",
+          "priceJPY": 6100,
+          "priceRUB": 0
+        },
+        {
+          "name": "6480+1600 филосовских камней",
+          "priceJPY": 12000,
+          "priceRUB": 0
+        },
+        {
+          "name": "Шкатулка правды",
+          "description": "10 ивент круток персонажа баннера, лимит 1 раз в баннер",
+          "priceJPY": 1840,
+          "priceRUB": 0
+        },
+        {
+          "name": "Шкатулка загадки",
+          "description": "10 ивент круток оружки баннера, лимит 1 раз в баннер",
+          "priceJPY": 1840,
+          "priceRUB": 0
+        }
+      ]
+    },
+    {
+      "id": "ananta",
+      "name": "Ananta",
+      "status": "Выйдет 15.01",
+      "info": "Цены взяты из официального App Store, на релизе возможно будут изменения!",
+      "positions": [
+        {
+          "name": "Подписка",
+          "description": "Подписка",
+          "priceJPY": 700,
+          "priceRUB": 0
+        },
+        {
+          "name": "БП",
+          "priceJPY": 1400,
+          "priceRUB": 0
+        },
+        {
+          "name": "БП макс",
+          "priceJPY": 2980,
+          "priceRUB": 0
+        },
+        {
+          "name": "Премиум-пропуск",
+          "priceJPY": 1580,
+          "priceRUB": 0
+        },
+        {
+          "name": "60 космикс",
+          "priceJPY": 140,
+          "priceRUB": 0
+        },
+        {
+          "name": "300+30 космикс",
+          "priceJPY": 700,
+          "priceRUB": 0
+        },
+        {
+          "name": "980+110 космикс",
+          "priceJPY": 2280,
+          "priceRUB": 0
+        },
+        {
+          "name": "1980+260 космикс",
+          "priceJPY": 4600,
+          "priceRUB": 0
+        },
+        {
+          "name": "3280+600 космикс",
+          "priceJPY": 7600,
+          "priceRUB": 0
+        },
+        {
+          "name": "6480+1600 космикс",
+          "priceJPY": 15000,
+          "priceRUB": 0
+        }
+      ]
+    },
+    {
+      "id": "hna",
+      "name": "Honkai: Nexus Anima",
+      "status": "Скоро",
+      "info": "Цены взяты на основе HSR!",
+      "positions": [
+        {
+          "name": "Подписка",
+          "description": "Подписка",
+          "priceJPY": 610,
+          "priceRUB": 0
+        },
+        {
+          "name": " (БП)",
+          "description": "Батлпасс",
+          "priceJPY": 1220,
+          "priceRUB": 0
+        },
+        {
+          "name": " (БП макс)",
+          "description": "Максимальный батлпасс",
+          "priceJPY": 2480,
+          "priceRUB": 0
+        },
+        {
+          "name": "(Улучшение БП)",
+          "description": "Улучшение БП",
+          "priceJPY": 1260,
+          "priceRUB": 0
+        },
+        {
+          "name": "60 ",
+          "priceJPY": 120,
+          "priceRUB": 0
+        },
+        {
+          "name": "300+30 ",
+          "priceJPY": 610,
+          "priceRUB": 0
+        },
+        {
+          "name": "980+110 ",
+          "priceJPY": 1840,
+          "priceRUB": 0
+        },
+        {
+          "name": "1980+260 ",
+          "priceJPY": 3680,
+          "priceRUB": 0
+        },
+        {
+          "name": "3280+600 ",
+          "priceJPY": 6100,
+          "priceRUB": 0
+        },
+        {
+          "name": "6480+1600 ",
+          "priceJPY": 12000,
+          "priceRUB": 0
         }
       ]
     }
   ],
   "remaining": 0,
-  "lastUpdated": "2026-12-11T03:59:50.609Z"
+  "lastUpdated": "2026-12-11T10:02:15.981Z"
 }
