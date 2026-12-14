@@ -599,27 +599,36 @@
     {
       "id": "sp",
       "name": "Silver Palace",
-      "info": "Цены взяты из официального App Store, на релизе возможно будут изменения в игре или через сайт пополнения!",
+      "info": "",
       "positions": [
         {
-          "name": "Подписка",
+          "name": "Милость Луны",
           "description": "Подписка",
           "priceJPY": 610,
           "priceRUB": 0
         },
         {
-          "name": "БП ",
+          "name": "Маяк истины",
+          "description": "Батлпасс",
           "priceJPY": 1220,
           "priceRUB": 0
         },
         {
-          "name": "БП Макс",
+          "name": "Видение истины",
+          "description": "Максимальный батлпасс",
           "priceJPY": 2480,
           "priceRUB": 0
         },
         {
-          "name": "БП улучшение",
+          "name": "Улучшение Видения истины",
+          "description": "Улучшение БП",
           "priceJPY": 1260,
+          "priceRUB": 0
+        },
+        {
+          "name": "Торжественное открытие",
+          "description": "5★ сигна ГГ + остальное",
+          "priceJPY": 120,
           "priceRUB": 0
         },
         {
@@ -789,5 +798,5 @@
     }
   ],
   "remaining": 0,
-  "lastUpdated": "2026-12-14T01:05:03.087Z"
+  "lastUpdated": "2026-12-14T10:56:15.572Z"
 }
