@@ -1,0 +1,202 @@
+[
+  {
+    "id": "a_drdjb0c5tpi7",
+    "name": "Zibei Yu (Astra: Song Vocals)",
+    "nameRu": "Цзибей Ю (Астра: Вокал)",
+    "nameNative": "于梓贝 (Astra: Song Vocals)",
+    "gender": "female",
+    "photo": "data/images/cv/d19d55e3-ec76-4d96-9163-22f37c5ac412.jpg",
+    "links": [
+      {
+        "type": "other",
+        "url": "https://music.youtube.com/channel/UCrmUeQW8aiKDi3FZD2fQA3g",
+        "label": "YouTube Music"
+      }
+    ]
+  },
+  {
+    "id": "a_xwbnuehdvez1",
+    "name": "Kim Ga-ryeong",
+    "nameRu": "Ким Га-рён",
+    "nameNative": "김가령 金佳泠",
+    "gender": "female",
+    "photo": "https://i.namu.wiki/i/bf5MiToy5aF5m3ky9-M7XZ5BA2eRLgglMuBicyf4OBJOhyI7N8EkVNVMZWdcZkGgcahC0B1ZB9imPWSwdCeqa_mFNo2ceSiCyI8xuzbIsxbA4fuYad_cGaeBtbljGIuHnqfPxnM5wrKD_YSKLXrqVA.webp",
+    "links": [
+      {
+        "type": "other",
+        "url": "https://namu.wiki/w/%EA%B9%80%EA%B0%80%EB%A0%B9",
+        "label": "namu"
+      }
+    ]
+  },
+  {
+    "id": "a_sp_kr_munin",
+    "name": "Shin Na-ri",
+    "nameRu": "",
+    "nameNative": "신나리",
+    "gender": "female",
+    "photo": "",
+    "links": [],
+    "famousWorks": ""
+  },
+  {
+    "id": "a_sp_kr_gratia",
+    "name": "Jang Ye-na",
+    "nameRu": "",
+    "nameNative": "장예나",
+    "gender": "female",
+    "photo": "",
+    "links": [],
+    "famousWorks": ""
+  },
+  {
+    "id": "a_sp_kr_alf",
+    "name": "Chae Rim",
+    "nameRu": "",
+    "nameNative": "채림",
+    "gender": "female",
+    "photo": "",
+    "links": [],
+    "famousWorks": ""
+  },
+  {
+    "id": "a_sp_kr_firtho",
+    "name": "Bang Si-woo",
+    "nameRu": "",
+    "nameNative": "방시우",
+    "gender": "female",
+    "photo": "",
+    "links": [],
+    "famousWorks": ""
+  },
+  {
+    "id": "a_sp_kr_captain_kaboom",
+    "name": "Kang Hae-na",
+    "nameRu": "",
+    "nameNative": "강해나",
+    "gender": "female",
+    "photo": "",
+    "links": [],
+    "famousWorks": ""
+  },
+  {
+    "id": "a_sp_kr_gucia",
+    "name": "Lee Ju-eun",
+    "nameRu": "",
+    "nameNative": "이주은",
+    "gender": "female",
+    "photo": "",
+    "links": [],
+    "famousWorks": ""
+  },
+  {
+    "id": "a_sp_kr_bentham",
+    "name": "Jung Hye-won",
+    "nameRu": "",
+    "nameNative": "정혜원",
+    "gender": "female",
+    "photo": "",
+    "links": [],
+    "famousWorks": ""
+  },
+  {
+    "id": "a_sp_kr_grimm",
+    "name": "Kim A-rong",
+    "nameRu": "",
+    "nameNative": "김아롱",
+    "gender": "female",
+    "photo": "",
+    "links": [],
+    "famousWorks": ""
+  },
+  {
+    "id": "a_sp_kr_cynthia_ii",
+    "name": "Jang Mi",
+    "nameRu": "",
+    "nameNative": "장미",
+    "gender": "female",
+    "photo": "",
+    "links": [],
+    "famousWorks": ""
+  },
+  {
+    "id": "a_sp_kr_cordelia",
+    "name": "Lee I-ro",
+    "nameRu": "",
+    "nameNative": "이이로",
+    "gender": "female",
+    "photo": "",
+    "links": [],
+    "famousWorks": ""
+  },
+  {
+    "id": "a_sp_kr_feys",
+    "name": "Son Jung-min",
+    "nameRu": "",
+    "nameNative": "손정민",
+    "gender": "female",
+    "photo": "",
+    "links": [],
+    "famousWorks": ""
+  },
+  {
+    "id": "a_sp_kr_susan",
+    "name": "Kim Yun-chae",
+    "nameRu": "",
+    "nameNative": "김윤채",
+    "gender": "female",
+    "photo": "",
+    "links": [],
+    "famousWorks": ""
+  },
+  {
+    "id": "a_sp_kr_tinsley",
+    "name": "Jung Hae-eun",
+    "nameRu": "",
+    "nameNative": "정해은",
+    "gender": "female",
+    "photo": "",
+    "links": [],
+    "famousWorks": ""
+  },
+  {
+    "id": "a_sp_kr_morgane",
+    "name": "Song Ha-rim",
+    "nameRu": "",
+    "nameNative": "송하림",
+    "gender": "female",
+    "photo": "",
+    "links": [],
+    "famousWorks": ""
+  },
+  {
+    "id": "a_sp_kr_cinderella",
+    "name": "Yoon Eun-seo",
+    "nameRu": "",
+    "nameNative": "윤은서",
+    "gender": "female",
+    "photo": "",
+    "links": [],
+    "famousWorks": ""
+  },
+  {
+    "id": "a_sp_kr_red_rose",
+    "name": "Park Si-yoon",
+    "nameRu": "",
+    "nameNative": "박시윤",
+    "gender": "female",
+    "photo": "",
+    "links": [],
+    "famousWorks": ""
+  },
+  {
+    "id": "a_sp_kr_bunsen",
+    "name": "Yi Sae-ah",
+    "nameRu": "",
+    "nameNative": "이새아",
+    "gender": "female",
+    "photo": "",
+    "links": [],
+    "famousWorks": ""
+  }
+]

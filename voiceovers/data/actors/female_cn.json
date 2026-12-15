@@ -1,0 +1,32 @@
+[
+  {
+    "id": "a_drdjb0c5tpi7",
+    "name": "Zibei Yu (Astra: Song Vocals)",
+    "nameRu": "Цзибей Ю (Астра: Вокал)",
+    "nameNative": "于梓贝 (Astra: Song Vocals)",
+    "gender": "female",
+    "photo": "data/images/cv/d19d55e3-ec76-4d96-9163-22f37c5ac412.jpg",
+    "links": [
+      {
+        "type": "other",
+        "url": "https://music.youtube.com/channel/UCrmUeQW8aiKDi3FZD2fQA3g",
+        "label": "YouTube Music"
+      }
+    ]
+  },
+  {
+    "id": "a_8gq2y970f4p3",
+    "name": "Duoduo Poi",
+    "nameRu": "Дуодуо Пои",
+    "nameNative": "多多poi",
+    "gender": "female",
+    "photo": "https://storage.moegirl.org.cn/moegirl/commons/0/08/%E5%A4%9A%E5%A4%9A%E7%AB%8B%E7%BB%98.png!/fw/280?v=20210608075554",
+    "links": [
+      {
+        "type": "other",
+        "url": "https://zh.moegirl.org.cn/%E5%A4%9A%E5%A4%9Apoi",
+        "label": "moegirl"
+      }
+    ]
+  }
+]

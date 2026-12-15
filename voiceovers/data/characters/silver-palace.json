@@ -1,0 +1,486 @@
+[
+  {
+    "id": "c_sp_munin",
+    "name": "Munin",
+    "nameRu": "Мунин",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/55bb43cc-b712-4a2f-9f33-1c513302a865.jpg",
+    "voices": {
+      "JP": [
+        "a_rqrwks9w51ed"
+      ],
+      "KR": [
+        "a_sp_kr_munin"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "探偵",
+      "cn": "侦探",
+      "kr": "탐정"
+    }
+  },
+  {
+    "id": "c_sp_hugin",
+    "name": "Hugin",
+    "nameRu": "Хугин",
+    "nameNative": "",
+    "gender": "male",
+    "photo": "data/images/chars/77f1b3d0-e844-4fae-a8cd-d55c94569a02.jpg",
+    "voices": {
+      "JP": [
+        "a_sp_jp_hugin"
+      ],
+      "KR": [
+        "a_sp_kr_hugin"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "探偵",
+      "cn": "侦探",
+      "kr": "탐정"
+    }
+  },
+  {
+    "id": "c_sp_gratia",
+    "name": "Gratia",
+    "nameRu": "Грация",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/0b9be4d8-4a1a-4c3d-bfc6-8e168abcd189.jpg",
+    "voices": {
+      "JP": [
+        "a_bid73ge0mv6w"
+      ],
+      "KR": [
+        "a_sp_kr_gratia"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "クラティ",
+      "cn": "库拉蒂",
+      "kr": "그라티아"
+    }
+  },
+  {
+    "id": "c_sp_alf",
+    "name": "Alf",
+    "nameRu": "Альф",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/62a9ffba-0a6e-41f7-bf32-e050bbd848bc.jpg",
+    "voices": {
+      "JP": [
+        "a_p7pthufdiok2"
+      ],
+      "KR": [
+        "a_sp_kr_alf"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "フウ",
+      "cn": "",
+      "kr": "알프"
+    }
+  },
+  {
+    "id": "c_sp_argos",
+    "name": "Argos",
+    "nameRu": "Аргос",
+    "nameNative": "",
+    "gender": "male",
+    "photo": "data/images/chars/afb70384-1c44-40c3-92d9-1bcbaf50a709.jpg",
+    "voices": {
+      "JP": [
+        "a_sp_jp_argos"
+      ],
+      "KR": [
+        "a_sp_kr_argos"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "アーガス",
+      "cn": "尔阁",
+      "kr": "아르고스"
+    }
+  },
+  {
+    "id": "c_sp_lorin",
+    "name": "Lorin",
+    "nameRu": "Лорин",
+    "nameNative": "",
+    "gender": "male",
+    "photo": "data/images/chars/8715f379-3b38-4845-8ecf-58b2dd8eb17f.jpg",
+    "voices": {
+      "JP": [
+        "a_sp_jp_lorin"
+      ],
+      "KR": [
+        "a_sp_kr_lorin"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "ローレン",
+      "cn": "劳伦",
+      "kr": "로른"
+    }
+  },
+  {
+    "id": "c_sp_firtho",
+    "name": "Firtho",
+    "nameRu": "Фирто",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/88923790-3a7a-4437-9602-738aec410ffb.jpg",
+    "voices": {
+      "JP": [
+        "a_4hdkzjsohetu"
+      ],
+      "KR": [
+        "a_sp_kr_firtho"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "ファソ",
+      "cn": "法索",
+      "kr": "퍼소"
+    }
+  },
+  {
+    "id": "c_sp_captain_kaboom",
+    "name": "Captain Kaboom",
+    "nameRu": "Капитан Кабум",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/32cb576e-0a62-442a-91f5-db609f7b17a1.jpg",
+    "voices": {
+      "JP": [
+        "a_sp_jp_captain_kaboom"
+      ],
+      "KR": [
+        "a_sp_kr_captain_kaboom"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "クランク隊長",
+      "cn": "咯噔队长",
+      "kr": "덜커덩 팀장"
+    }
+  },
+  {
+    "id": "c_sp_gucia",
+    "name": "Gucia",
+    "nameRu": "Гуция",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/458b08e2-c350-4e3a-b03a-c716ea5c112d.jpg",
+    "voices": {
+      "JP": [
+        "a_vr7vdlqnju5a"
+      ],
+      "KR": [
+        "a_sp_kr_gucia"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "グシア",
+      "cn": "古科",
+      "kr": "구시아"
+    }
+  },
+  {
+    "id": "c_sp_bentham",
+    "name": "Bentham",
+    "nameRu": "Бентам",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/fb73ee0e-6d86-41ab-abab-47ca170cb040.jpg",
+    "voices": {
+      "JP": [
+        "a_1z5w0i6fvtbf"
+      ],
+      "KR": [
+        "a_sp_kr_bentham"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "ベリンダ",
+      "cn": "边沁",
+      "kr": "벤담"
+    }
+  },
+  {
+    "id": "c_sp_grimm",
+    "name": "Grimm",
+    "nameRu": "Гримм",
+    "nameNative": "",
+    "gender": "male",
+    "photo": "data/images/chars/5417bd34-aac1-4235-a932-6444e7008e2d.jpg",
+    "voices": {
+      "JP": [
+        "a_sp_jp_grimm"
+      ],
+      "KR": [
+        "a_sp_kr_grimm"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "グリム",
+      "cn": "格林",
+      "kr": "그림"
+    }
+  },
+  {
+    "id": "c_sp_rex",
+    "name": "Rex",
+    "nameRu": "Рекс",
+    "nameNative": "",
+    "gender": "male",
+    "photo": "data/images/chars/cc606a3f-eddb-4145-9bbb-40fa9420ac4b.webp",
+    "voices": {
+      "JP": [
+        "a_sp_jp_rex"
+      ],
+      "KR": [
+        "a_sp_kr_rex"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "レックス",
+      "cn": "雷可司",
+      "kr": "렉스"
+    }
+  },
+  {
+    "id": "c_sp_cynthia_ii",
+    "name": "Cynthia II",
+    "nameRu": "Синтия II",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/7c026e00-a603-4f59-a1b6-f8b2c5ac31f2.jpg",
+    "voices": {
+      "JP": [
+        "a_sp_jp_cynthia_ii"
+      ],
+      "KR": [
+        "a_sp_kr_cynthia_ii"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "シンシア2世",
+      "cn": "馨西亚二世",
+      "kr": "신시아 2세"
+    }
+  },
+  {
+    "id": "c_sp_cordelia",
+    "name": "Cordelia",
+    "nameRu": "Корделия",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/53faaf2f-754c-43ac-80a3-42fa5e6691ad.webp",
+    "voices": {
+      "JP": [
+        "a_sp_jp_cordelia"
+      ],
+      "KR": [
+        "a_sp_kr_cordelia"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": "",
+      "kr": ""
+    }
+  },
+  {
+    "id": "c_sp_feys",
+    "name": "Feys",
+    "nameRu": "Фейс",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/c89a48c2-bef7-45d8-921e-f49a08b628e0.webp",
+    "voices": {
+      "JP": [
+        "a_sp_jp_feys"
+      ],
+      "KR": [
+        "a_sp_kr_feys"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": "",
+      "kr": ""
+    }
+  },
+  {
+    "id": "c_sp_susan",
+    "name": "Susan",
+    "nameRu": "Сьюзан",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/4d0928ad-f177-4a07-bc88-79986aa90542.webp",
+    "voices": {
+      "JP": [
+        "a_sp_jp_susan"
+      ],
+      "KR": [
+        "a_sp_kr_susan"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": "",
+      "kr": ""
+    }
+  },
+  {
+    "id": "c_sp_skink",
+    "name": "Skink",
+    "nameRu": "Скинк",
+    "nameNative": "",
+    "gender": "male",
+    "photo": "data/images/chars/566d9a4f-d1c5-431c-8b84-f25e38210cb8.webp",
+    "voices": {
+      "JP": [
+        "a_sp_jp_skink"
+      ],
+      "KR": [
+        "a_sp_kr_skink"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": "",
+      "kr": ""
+    }
+  },
+  {
+    "id": "c_sp_tinsley",
+    "name": "Tinsley",
+    "nameRu": "Тинсли",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/7259ea59-759c-4603-ba83-91b362608803.webp",
+    "voices": {
+      "JP": [
+        "a_sp_jp_tinsley"
+      ],
+      "KR": [
+        "a_sp_kr_tinsley"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": "",
+      "kr": ""
+    }
+  },
+  {
+    "id": "c_sp_morgane",
+    "name": "Morgane",
+    "nameRu": "Моргана",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/9c9cd77b-a913-4255-9636-a40b0e98d3c0.webp",
+    "voices": {
+      "JP": [
+        "a_sp_jp_morgane"
+      ],
+      "KR": [
+        "a_sp_kr_morgane"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": "",
+      "kr": ""
+    }
+  },
+  {
+    "id": "c_sp_cinderella",
+    "name": "Cinderella",
+    "nameRu": "Золушка",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/b8aaaff4-4a03-498b-a376-5c003435b0cc.webp",
+    "voices": {
+      "JP": [
+        "a_sp_jp_cinderella"
+      ],
+      "KR": [
+        "a_sp_kr_cinderella"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "『シンデレラ』",
+      "cn": "灰姑娘",
+      "kr": "신데렐라"
+    }
+  },
+  {
+    "id": "c_sp_red_rose",
+    "name": "Red Rose",
+    "nameRu": "Красная Роза",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/50d40e9f-87f5-4d10-baee-7a8b021eb3cb.webp",
+    "voices": {
+      "JP": [
+        "a_sp_jp_red_rose"
+      ],
+      "KR": [
+        "a_sp_kr_red_rose"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "レッドローズ",
+      "cn": "红蔷薇",
+      "kr": "장미는 살상용"
+    }
+  },
+  {
+    "id": "c_sp_bunsen",
+    "name": "Bunsen",
+    "nameRu": "Бунзен",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/99b60a26-1f3c-449c-ac86-ad7fdc651879.webp",
+    "voices": {
+      "JP": [
+        "a_sp_jp_bunsen"
+      ],
+      "KR": [
+        "a_sp_kr_bunsen"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "ブンゼン・始末屋",
+      "cn": "",
+      "kr": ""
+    }
+  }
+]

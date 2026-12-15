@@ -1,0 +1,460 @@
+[
+  {
+    "id": "c_ardelia",
+    "name": "Ardelia",
+    "nameRu": "Арделия",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/endfield/b106dd99-829f-4542-86ca-4ad5bf9c318f.png",
+    "voices": {
+      "JP": [
+        "a_m5cm04ujnzck"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_ember",
+    "name": "Ember",
+    "nameRu": "Эмбер",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/endfield/1a920025-6f23-4333-8f9c-23d44d056fb6.png",
+    "voices": {
+      "JP": [
+        "a_r260s2krm9n9"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_gilberta",
+    "name": "Gilberta",
+    "nameRu": "Гилберта",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/endfield/ec17516f-0e52-4d8c-86af-5bdd8b1d5821.png",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_laevatain",
+    "name": "Laevatain",
+    "nameRu": "Лэватейн",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/endfield/68aa2bb8-de0b-4800-915f-0d4bc23382e5.png",
+    "voices": {
+      "JP": [
+        "a_atgzhp1dejm2"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_last_rite",
+    "name": "Last Rite",
+    "nameRu": "Панихида",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/endfield/1d8e27e1-d632-471c-8bcb-5f4961e3ba76.png",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_lifeng",
+    "name": "Lifeng",
+    "nameRu": "Лифэн",
+    "nameNative": "",
+    "gender": "male",
+    "photo": "data/images/chars/endfield/fa37fc26-923a-4f7a-a15e-9e5d0017f225.png",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_pogranichnik",
+    "name": "Pogranichnik",
+    "nameRu": "Погра�����ичник",
+    "nameNative": "",
+    "gender": "male",
+    "photo": "data/images/chars/endfield/65c4afc4-bee7-4be6-b349-f75a23bc0261.png",
+    "voices": {
+      "JP": [
+        "a_xdkm0f6l5ooy"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_rossi",
+    "name": "Rossi",
+    "nameRu": "Росси",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/endfield/4e6806a7-f06c-4c2c-9854-185699e44c60.png",
+    "voices": {
+      "JP": [
+        "a_lfuhp2roh7d7"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_tangtang",
+    "name": "Tangtang",
+    "nameRu": "Тантан",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/endfield/7ef377c8-a2ec-4822-b1c5-d008fd9b7c11.png",
+    "voices": {
+      "JP": [
+        "a_sp_jp_cordelia"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_yvonne",
+    "name": "Yvonne",
+    "nameRu": "Ивонна",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/endfield/9f299afd-630a-4ea8-8c1f-bc4eaaa0018f.png",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_zhuang_fangyi",
+    "name": "Zhuang Fangyi",
+    "nameRu": "Чжуан Фанъи",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/endfield/1d5ef9ab-f52e-4a64-90de-34e4688830ff.png",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_alesh",
+    "name": "Alesh",
+    "nameRu": "Алеш",
+    "nameNative": "",
+    "gender": "male",
+    "photo": "data/images/chars/endfield/45bae0e6-a893-43e0-89a1-dec665d9beea.png",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_arclight",
+    "name": "Arclight",
+    "nameRu": "Арклайт",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/endfield/1779c5d5-b389-4879-9178-341fe15c1186.png",
+    "voices": {
+      "JP": [
+        "a_sp_jp_grimm"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_avywenna",
+    "name": "Avywenna",
+    "nameRu": "Авивенна",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/endfield/7627c02f-3f9f-4cd1-800b-6f1905ad67d0.png",
+    "voices": {
+      "JP": [
+        "a_1g3gux3i5h0i"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_chen_qianyu",
+    "name": "Chen Qianyu",
+    "nameRu": "Чэнь Цяньюй",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/endfield/6cd07c3f-0b9d-4744-b95b-a1cfea9079b1.png",
+    "voices": {
+      "JP": [
+        "a_bid73ge0mv6w"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_da_pan",
+    "name": "Da Pan",
+    "nameRu": "Да Пан",
+    "nameNative": "",
+    "gender": "male",
+    "photo": "data/images/chars/endfield/cb95db41-6671-4539-9524-3398906ea403.png",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_perlica",
+    "name": "Perlica",
+    "nameRu": "Перлика",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/endfield/347d7982-7a6a-4b4c-a186-76ce6b5112e7.png",
+    "voices": {
+      "JP": [
+        "a_vr7vdlqnju5a"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_snowshine",
+    "name": "Snowshine",
+    "nameRu": "Светоснежка",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/endfield/ecf7fbcb-215c-4973-9fb2-19d45d9a7e3e.png",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_wulfgard",
+    "name": "Wulfgard",
+    "nameRu": "Вулфгард",
+    "nameNative": "",
+    "gender": "male",
+    "photo": "data/images/chars/endfield/cd0f9a79-7fdc-45a7-9886-e9f4cdae6e0f.png",
+    "voices": {
+      "JP": [
+        "a_u6ih2i29ybk8"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_xaihi",
+    "name": "Xaihi",
+    "nameRu": "Сайхи",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/endfield/26fa1e8b-c102-4e34-b74a-d1f7f05116cd.png",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_akekuri",
+    "name": "Akekuri",
+    "nameRu": "Акэкури",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/endfield/c7d3d2b5-4280-4a2a-87df-7d81911ae8e3.png",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_antal",
+    "name": "Antal",
+    "nameRu": "Антал",
+    "nameNative": "",
+    "gender": "male",
+    "photo": "data/images/chars/endfield/e4a3280d-9f97-44ac-8ba0-e6c7fc58bff4.png",
+    "voices": {
+      "JP": [
+        "a_sp_jp_lorin"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_catcher",
+    "name": "Catcher",
+    "nameRu": "Кэтчер",
+    "nameNative": "",
+    "gender": "male",
+    "photo": "data/images/chars/endfield/be3fc48b-9721-46c0-b550-cc6366dae140.png",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_estella",
+    "name": "Estella",
+    "nameRu": "Эстелла",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/endfield/fe8a18f9-6e3c-4f4b-9e4e-587c92bef8b6.png",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_fluorite",
+    "name": "Fluorite",
+    "nameRu": "Флюорит",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/endfield/a470a26c-f6f1-4875-a930-f90d04d3cba0.png",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_2hbtyvoafb8j",
+    "name": "Endministrator (male)",
+    "nameRu": "Эндминистратор (муж)",
+    "nameNative": "",
+    "gender": "male",
+    "photo": "data/images/chars/endfield/760273e0-302f-4c5d-ba99-e300166f2b0d.png",
+    "isNpc": false,
+    "voices": {}
+  },
+  {
+    "id": "c_2mypr015fjxo",
+    "name": "Endministrator (female)",
+    "nameRu": "Эндминистратор (жен)",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/endfield/41d9928c-952e-4cc9-a89f-d0e57fd9db8e.png",
+    "isNpc": false,
+    "voices": {}
+  },
+  {
+    "id": "c_f1g0hxu2z8fy",
+    "name": "Mi Fu",
+    "nameRu": "Ми Фу",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/endfield/39b31100-765c-484c-a03f-488ae6135032.png",
+    "isNpc": false,
+    "voices": {},
+    "names": {
+      "cn": "弭弗",
+      "jp": "ミ・フ",
+      "kr": "미브"
+    }
+  },
+  {
+    "id": "c_mim50u242bbx",
+    "name": "Camille",
+    "nameRu": "Камиль",
+    "nameNative": "",
+    "gender": "male",
+    "photo": "",
+    "isNpc": false,
+    "voices": {}
+  },
+  {
+    "id": "c_fs6eh4jl2r51",
+    "name": "Li Zhiyan",
+    "nameRu": "Ли Чжиянь",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "",
+    "isNpc": false,
+    "voices": {},
+    "names": {
+      "jp": "オクギ",
+      "cn": "诀",
+      "kr": "결"
+    }
+  }
+]

@@ -1,0 +1,2910 @@
+[
+  {
+    "id": "c_2b",
+    "name": "2B",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c810_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_4hdkzjsohetu"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_a2",
+    "name": "A2",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c811_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_ada",
+    "name": "Ada",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c840_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_ade",
+    "name": "Ade",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c310_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_ade_agent_bunny",
+    "name": "Ade: Agent Bunny",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c315_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_admi",
+    "name": "Admi",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c172_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_cwfpjgn84ib0"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_alice",
+    "name": "Alice",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c191_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_alice_wonderland_bunny",
+    "name": "Alice: Wonderland Bunny",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c195_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_anchor_innocent_maid",
+    "name": "Anchor: Innocent Maid",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c355_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_anis_sparkling_summer",
+    "name": "Anis: Sparkling Summer",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c015_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_anis_star",
+    "name": "Anis: Star",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c017_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_anne_miracle_fairy",
+    "name": "Anne: Miracle Fairy",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c121_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_arcana",
+    "name": "Arcana",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c581_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_arcana_fortune_mate",
+    "name": "Arcana: Fortune Mate",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c583_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_aria",
+    "name": "Aria",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c432_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_asuka",
+    "name": "Asuka",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c830_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_asuka_wille",
+    "name": "Asuka: WILLE",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c835_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_avistar",
+    "name": "Avistar",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c441_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_bay",
+    "name": "Bay",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c550_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_biscuit",
+    "name": "Biscuit",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c381_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_jopbe5hy3fmn"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_blanc",
+    "name": "Blanc",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c270_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_bready",
+    "name": "Bready",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c520_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_brid",
+    "name": "Brid",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c070_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_brid_silent_track",
+    "name": "Brid: Silent Track",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c073_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_centi",
+    "name": "Centi",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c080_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_r260s2krm9n9"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_chime",
+    "name": "Chime",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c331_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_chisato",
+    "name": "Chisato",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c860_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_sp_jp_cinderella"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_cinderella",
+    "name": "Cinderella",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c511_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_clay",
+    "name": "Clay",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c551_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_cocoa",
+    "name": "Cocoa",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c311_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_crow",
+    "name": "Crow",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c110_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_crown",
+    "name": "Crown",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c330_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_crust",
+    "name": "Crust",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c521_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_d",
+    "name": "D",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c040_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_d_killer_wife",
+    "name": "D: Killer Wife",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c043_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_delta_ninja_thief",
+    "name": "Delta: Ninja Thief",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c023_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_diesel",
+    "name": "Diesel",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c072_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_diesel_winter_sweets",
+    "name": "Diesel: Winter Sweets",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c075_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_dolla",
+    "name": "Dolla",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c202_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_dorothy",
+    "name": "Dorothy",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c233_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_dorothy_serendipity",
+    "name": "Dorothy: Serendipity",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c234_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_drake",
+    "name": "Drake",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c101_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_e_h",
+    "name": "E.H.",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c113_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_eve",
+    "name": "EVE",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c850_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_ein",
+    "name": "Ein",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c391_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_elegg",
+    "name": "Elegg",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c500_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_elegg_boom_and_shock",
+    "name": "Elegg: Boom and Shock",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c502_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_emilia",
+    "name": "Emilia",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c821_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_fv1h95pxacyg"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_emma",
+    "name": "Emma",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c090_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_179tgh45hosl",
+        "a_qa2k2vm050xg"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_emma_tactical_upgrade",
+    "name": "Emma: Tactical Upgrade",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c093_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_179tgh45hosl",
+        "a_qa2k2vm050xg"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_epinel",
+    "name": "Epinel",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c241_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_cwfpjgn84ib0"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_eunhwa",
+    "name": "Eunhwa",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c092_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_eunhwa_tactical_upgrade",
+    "name": "Eunhwa: Tactical Upgrade",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c095_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_exia",
+    "name": "Exia",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c210_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_flora",
+    "name": "Flora",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c411_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_folkwang",
+    "name": "Folkwang",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c242_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_frima",
+    "name": "Frima",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c142_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_grave",
+    "name": "Grave",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c514_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_m5cm04ujnzck"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_guillotine",
+    "name": "Guillotine",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c180_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_3ol3sq0whioo"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_guillotine_winter_slayer",
+    "name": "Guillotine: Winter Slayer",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c182_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_3ol3sq0whioo"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_guilty",
+    "name": "Guilty",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c400_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_harran",
+    "name": "Harran",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c230_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_e199yjqui6wr"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_helm",
+    "name": "Helm",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c352_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_m67ccqt83ypo"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_helm_aquamarine",
+    "name": "Helm: Aquamarine",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c353_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_m67ccqt83ypo"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_isabel",
+    "name": "Isabel",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c231_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_qat7yslz6w27"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_jackal",
+    "name": "Jackal",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c111_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_jill",
+    "name": "Jill",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c841_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_julia",
+    "name": "Julia",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c150_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_k",
+    "name": "K",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c041_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_08qtv9c2ju4i"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_kilo",
+    "name": "Kilo",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c361_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_label",
+    "name": "Label",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c582_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_laplace",
+    "name": "Laplace",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c100_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_leona",
+    "name": "Leona",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c382_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_liberalio",
+    "name": "Liberalio",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c262_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_1g3gux3i5h0i"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_liter",
+    "name": "Liter",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c082_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_zle7qhntmgpq"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_little_mermaid",
+    "name": "Little Mermaid",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c513_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_6gfxdgadntmf"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_ludmilla",
+    "name": "Ludmilla",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c190_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_ludmilla_winter_owner",
+    "name": "Ludmilla: Winter Owner",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c194_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_maiden",
+    "name": "Maiden",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c181_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_atgzhp1dejm2"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_maiden_ice_rose",
+    "name": "Maiden: Ice Rose",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c183_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_atgzhp1dejm2"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_makima",
+    "name": "Makima",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c800_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_sp_jp_tinsley"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_mana",
+    "name": "Mana",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c290_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_marciana",
+    "name": "Marciana",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c321_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_mari",
+    "name": "Mari",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c832_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_mary",
+    "name": "Mary",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c130_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_qi29bvs9ko23"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_mary_bay_goddess",
+    "name": "Mary: Bay Goddess",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c132_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_qi29bvs9ko23"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_mast",
+    "name": "Mast",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c350_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_mast_romantic_maid",
+    "name": "Mast: Romantic Maid",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c354_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_maxwell",
+    "name": "Maxwell",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c102_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_mica_snow_buddy",
+    "name": "Mica: Snow Buddy",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c062_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_mihara_bonding_chain",
+    "name": "Mihara: Bonding Chain",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c162_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_milk",
+    "name": "Milk",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c141_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_milk_blooming_bunny",
+    "name": "Milk: Blooming Bunny",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c143_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_miranda",
+    "name": "Miranda",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c032_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_atgzhp1dejm2"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_modernia",
+    "name": "Modernia",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c260_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_moran",
+    "name": "Moran",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c281_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_mori",
+    "name": "Mori",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c590_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_naga",
+    "name": "Naga",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c450_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_nayuta",
+    "name": "Nayuta",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c223_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_neon_blue_ocean",
+    "name": "Neon: Blue Ocean",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c014_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_lfuhp2roh7d7"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_neon_vision_eye",
+    "name": "Neon: Vision Eye",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c018_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_lfuhp2roh7d7"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_nero",
+    "name": "Nero",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c380_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_pig1x3rtll3v"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_nihilister",
+    "name": "Nihilister",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c261_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_noah",
+    "name": "Noah",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c232_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_l1rcqdiz4zww"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_noir",
+    "name": "Noir",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c271_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_noise",
+    "name": "Noise",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c430_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_novel",
+    "name": "Novel",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c212_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_pepper",
+    "name": "Pepper",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c131_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_uh7rsq5rgiri"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_phantom",
+    "name": "Phantom",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c580_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_poli",
+    "name": "Poli",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c030_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_power",
+    "name": "Power",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c801_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_sp_jp_cordelia"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_privaty",
+    "name": "Privaty",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c170_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_pig1x3rtll3v"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_privaty_unkind_maid",
+    "name": "Privaty: Unkind Maid",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c313_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_pig1x3rtll3v"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_quency",
+    "name": "Quency",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c402_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_quency_escape_queen",
+    "name": "Quency: Escape Queen",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c403_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_quiry",
+    "name": "Quiry",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c033_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_rapi_red_hood",
+    "name": "Rapi: Red Hood",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c016_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_4hdkzjsohetu"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_rapunzel",
+    "name": "Rapunzel",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c221_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_rapunzel_pure_grace",
+    "name": "Rapunzel: Pure Grace",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c226_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_raven",
+    "name": "Raven",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c851_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_red_hood",
+    "name": "Red Hood",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c470_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_rei",
+    "name": "Rei",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c392_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_rei_ayanami",
+    "name": "Rei Ayanami",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c831_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_rei_ayanami_tentative_name",
+    "name": "Rei Ayanami (Tentative Name)",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c834_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_rem",
+    "name": "Rem",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c820_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_lu3r64y9gms7"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_rosanna",
+    "name": "Rosanna",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c280_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_rqrwks9w51ed"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_rosanna_chic_ocean",
+    "name": "Rosanna: Chic Ocean",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c283_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_rqrwks9w51ed"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_rouge",
+    "name": "Rouge",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c272_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_rumani",
+    "name": "Rumani",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c240_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_rupee",
+    "name": "Rupee",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c200_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_rupee_winter_shopper",
+    "name": "Rupee: Winter Shopper",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c203_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_sakura",
+    "name": "Sakura",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c282_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_sakura_bloom_in_summer",
+    "name": "Sakura: Bloom in Summer",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c284_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_scarlet",
+    "name": "Scarlet",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c222_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_scarlet_black_shadow",
+    "name": "Scarlet: Black Shadow",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c225_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_signal",
+    "name": "Signal",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c022_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_sin",
+    "name": "Sin",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c401_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_zbll5b7doncd"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_snow_crane",
+    "name": "Snow Crane",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c620_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_snow_white",
+    "name": "Snow White",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c220_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_6bif7d9qqvfe"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_snow_white_heavy_arms",
+    "name": "Snow White: Heavy Arms",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c471_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_6bif7d9qqvfe"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_snow_white_innocent_days",
+    "name": "Snow White: Innocent Days",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c224_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_6bif7d9qqvfe"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_soda",
+    "name": "Soda",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c312_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_c133asiiiwmg"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_soda_twinkling_bunny",
+    "name": "Soda: Twinkling Bunny",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c314_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_c133asiiiwmg"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_soline",
+    "name": "Soline",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c071_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_lu3r64y9gms7"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_soline_frost_ticket",
+    "name": "Soline: Frost Ticket",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c074_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_lu3r64y9gms7"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_sora",
+    "name": "Sora",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c532_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_sugar",
+    "name": "Sugar",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c140_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_takina",
+    "name": "Takina",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c861_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_vr7vdlqnju5a"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_tia",
+    "name": "Tia",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c451_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_tove",
+    "name": "Tove",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c192_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_vr7vdlqnju5a"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_trina",
+    "name": "Trina",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c412_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_trony",
+    "name": "Trony",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c501_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_velvet",
+    "name": "Velvet",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c316_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_vesti",
+    "name": "Vesti",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c091_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_vesti_tactical_upgrade",
+    "name": "Vesti: Tactical Upgrade",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c094_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_viper",
+    "name": "Viper",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c112_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_sp_jp_tinsley"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_volume",
+    "name": "Volume",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c431_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_yan",
+    "name": "Yan",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c201_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_yulha",
+    "name": "Yulha",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c171_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_yuni",
+    "name": "Yuni",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c160_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_sp_jp_cynthia_ii"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_zwei",
+    "name": "Zwei",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c390_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_anchor",
+    "name": "Anchor",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c351_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_anis",
+    "name": "Anis",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c012_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_belorta",
+    "name": "Belorta",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c060_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_sp_jp_cordelia"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_claire",
+    "name": "Claire",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c842_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_delta",
+    "name": "Delta",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c020_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_ether",
+    "name": "Ether",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c291_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_himeno",
+    "name": "Himeno",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c802_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_kurumi",
+    "name": "Kurumi",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c862_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_lily",
+    "name": "Lily",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c852_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_mica",
+    "name": "Mica",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c061_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_mihara",
+    "name": "Mihara",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c161_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_misato",
+    "name": "Misato",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c833_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_n102",
+    "name": "N102",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c120_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_neon",
+    "name": "Neon",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c011_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_lfuhp2roh7d7"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_neve",
+    "name": "Neve",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c193_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_pascal",
+    "name": "Pascal",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c812_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_ram",
+    "name": "Ram",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c822_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_zowf85fmdgpk"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_rapi",
+    "name": "Rapi",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c010_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_4hdkzjsohetu"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_sakura_suzuhara",
+    "name": "Sakura Suzuhara",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c836_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_product_08",
+    "name": "Product 08",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c302_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_sp_jp_cynthia_ii"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_product_12",
+    "name": "Product 12",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c303_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_sp_jp_red_rose"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_product_23",
+    "name": "Product 23",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c307_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_sp_jp_red_rose"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_soldier_eg",
+    "name": "Soldier EG",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c300_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_soldier_fa",
+    "name": "Soldier FA",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c301_00_s.webp",
+    "voices": {
+      "JP": [
+        "a_sp_jp_cordelia"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_soldier_ow",
+    "name": "Soldier OW",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c306_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_idoll_flower",
+    "name": "iDoll Flower",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c304_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_idoll_ocean",
+    "name": "iDoll Ocean",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c305_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_idoll_sun",
+    "name": "iDoll Sun",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://static.dotgg.gg/nikke/characters/si_c308_00_s.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "",
+      "cn": ""
+    }
+  },
+  {
+    "id": "c_4mhl8i02bh6c",
+    "name": "Ingrid",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/nikke/c938765b-26a2-432a-8016-660a2b8f4a39.jpg",
+    "isNpc": true,
+    "voices": {
+      "JP": [
+        "a_qat7yslz6w27"
+      ]
+    }
+  },
+  {
+    "id": "c_0k95kcbs0wv8",
+    "name": "Andersen",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "male",
+    "photo": "data/images/chars/nikke/b25cd900-2a9e-411c-8f08-eed9f3924a39.jpg",
+    "isNpc": true,
+    "voices": {
+      "JP": [
+        "a_hl721pvxvufz"
+      ]
+    }
+  }
+]

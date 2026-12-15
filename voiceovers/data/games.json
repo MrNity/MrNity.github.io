@@ -1,0 +1,130 @@
+{
+  "version": 4,
+  "updatedAt": "2026-12-15T20:52:05.905Z",
+  "display": {
+    "gameIconSize": 50,
+    "actorAvatarSize": 80,
+    "charPhotoSize": 80
+  },
+  "shikimoriBaseUrl": "https://shikimori.io/",
+  "otherGenders": [],
+  "games": [
+    {
+      "id": "g_genshin",
+      "name": "Genshin Impact",
+      "icon": "data/images/f30d6c09-f4c5-46eb-8826-711ea23c84cc.webp",
+      "nameLanguages": [
+        "ru",
+        "en",
+        "jp",
+        "cn",
+        "kr"
+      ],
+      "imageFolder": "gi",
+      "slug": "genshin-impact"
+    },
+    {
+      "id": "g_hsr",
+      "name": "Honkai: Star Rail",
+      "icon": "data/images/1f4619a7-3bf4-4529-83ab-0c7d495186d9.png",
+      "nameLanguages": [
+        "ru",
+        "en",
+        "jp",
+        "cn",
+        "kr"
+      ],
+      "imageFolder": "hsr",
+      "slug": "honkai-star-rail"
+    },
+    {
+      "id": "g_zzz",
+      "name": "Zenless Zone Zero",
+      "icon": "data/images/dfe9f147-ae7b-46e3-82e7-b8c65efa83df.webp",
+      "nameLanguages": [
+        "ru",
+        "en",
+        "jp",
+        "cn",
+        "kr"
+      ],
+      "imageFolder": "zzz",
+      "slug": "zenless-zone-zero"
+    },
+    {
+      "id": "g_wuwa",
+      "name": "Wuthering Waves",
+      "icon": "data/images/799fbdd3-f531-4f52-89ee-d1c506417d03.jpg",
+      "nameLanguages": [
+        "en",
+        "ru",
+        "jp",
+        "cn",
+        "kr"
+      ],
+      "imageFolder": "ww",
+      "slug": "wuthering-waves"
+    },
+    {
+      "id": "g_nikke",
+      "name": "NIKKE",
+      "icon": "data/images/df27a39e-948b-4cb5-8a1a-24503d38e699.webp",
+      "nameLanguages": [
+        "en",
+        "jp",
+        "cn",
+        "kr"
+      ],
+      "imageFolder": "nikke",
+      "slug": "nikke"
+    },
+    {
+      "id": "g_gpf7snm3q1sb",
+      "name": "Honkai Impact 3rd",
+      "icon": "data/images/6843ecb9-5db8-4673-97a4-570cde8d1945.png",
+      "nameLanguages": [
+        "ru",
+        "en",
+        "cn",
+        "jp",
+        "kr"
+      ],
+      "imageFolder": "hi3rd",
+      "slug": "honkai-impact-3rd"
+    },
+    {
+      "id": "g_tgmfa23aq0sm",
+      "name": "Arknights: Endfield",
+      "icon": "data/images/db048154-6072-4947-acb2-b01590f20257.png",
+      "imageFolder": "endfield",
+      "nameLanguages": [
+        "ru",
+        "en",
+        "jp",
+        "cn",
+        "kr"
+      ],
+      "slug": "arknights-endfield"
+    },
+    {
+      "id": "g_6bgbug7k0zqk",
+      "name": "Neverness To Everness",
+      "icon": "data/images/7043b6fc-5548-4d15-81a8-ed1770b2262e.png",
+      "imageFolder": "nte",
+      "nameLanguages": [
+        "ru",
+        "en",
+        "jp",
+        "cn",
+        "kr"
+      ],
+      "slug": "neverness-to-everness"
+    },
+    {
+      "id": "g_nxio3dcfsfms",
+      "name": "Silver Palace",
+      "icon": "data/images/e90b0806-9978-48fc-97f1-68480f0466a9.webp",
+      "slug": "silver-palace"
+    }
+  ]
+}

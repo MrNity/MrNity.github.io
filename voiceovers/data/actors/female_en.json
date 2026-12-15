@@ -1,0 +1,35 @@
+[
+  {
+    "id": "a_drdjb0c5tpi7",
+    "name": "Zibei Yu (Astra: Song Vocals)",
+    "nameRu": "Цзибей Ю (Астра: Вокал)",
+    "nameNative": "于梓贝 (Astra: Song Vocals)",
+    "gender": "female",
+    "photo": "data/images/cv/d19d55e3-ec76-4d96-9163-22f37c5ac412.jpg",
+    "links": [
+      {
+        "type": "other",
+        "url": "https://music.youtube.com/channel/UCrmUeQW8aiKDi3FZD2fQA3g",
+        "label": "YouTube Music"
+      }
+    ]
+  },
+  {
+    "id": "a_corina_boettger",
+    "name": "Corina Boettger (1.0 - 5.7)",
+    "nameRu": "Корина Бёттгер (1.0 - 5.7)",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRi5IbtN1dkXGuA01cNb9Piw3yBJfKOI9UsNdXWzSbbgWh0PPjP81uro89wr_MudicLuDXChS-a7f5Zm83dbOSdeD_oaKADvD_SF8X6LA&s=10",
+    "links": [
+      {
+        "type": "imdb",
+        "url": "https://www.imdb.com/name/nm4640732/"
+      },
+      {
+        "type": "behindthevoiceactors",
+        "url": "https://www.behindthevoiceactors.com/Corina-Boettger/"
+      }
+    ]
+  }
+]

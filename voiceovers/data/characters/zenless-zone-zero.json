@@ -1,0 +1,993 @@
+[
+  {
+    "id": "c_alexandrina_sebastiane",
+    "name": "Alexandrina Sebastiane",
+    "nameRu": "Александрина Себастиан",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/65da9572-69df-4c45-963d-dafd4d1b456b.webp",
+    "voices": {
+      "JP": [
+        "a_q2ugoee9cjin"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "アレクサンドリナ・セバスチャン",
+      "cn": "亚历山德丽娜・莎芭丝缇安"
+    }
+  },
+  {
+    "id": "c_alice_thymefield",
+    "name": "Alice Thymefield",
+    "nameRu": "Элис Таймфилд",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/38a8bfa2-3bf4-4721-822c-4ec79e5b9cce.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "アリス・タイムフィールド",
+      "cn": "爱丽丝・泰姆菲尔德"
+    }
+  },
+  {
+    "id": "c_anby_demara",
+    "name": "Anby Demara",
+    "nameRu": "Энби Демара",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/001e01d0-aabf-47fa-98f3-00b112370a96.webp",
+    "voices": {
+      "JP": [
+        "a_zbll5b7doncd"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "アンビー・デマラ",
+      "cn": "安比・德玛拉"
+    }
+  },
+  {
+    "id": "c_anton_ivanov",
+    "name": "Anton Ivanov",
+    "nameRu": "Антон Иванов",
+    "nameNative": "",
+    "gender": "male",
+    "photo": "data/images/chars/zzz/0401a8cf-b809-435f-9f3a-6e6d24f27d76.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "アンドー・イワノフ",
+      "cn": "安东・伊万诺夫"
+    }
+  },
+  {
+    "id": "c_aria",
+    "name": "Aria",
+    "nameRu": "Ария",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/83ed10f0-7a9c-4797-8bda-8e7045c1b2d0.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "アリア",
+      "cn": "爱芮"
+    }
+  },
+  {
+    "id": "c_asaba_harumasa",
+    "name": "Asaba Harumasa",
+    "nameRu": "Асаба Харумаса",
+    "nameNative": "",
+    "gender": "male",
+    "photo": "data/images/chars/zzz/26549f75-2a54-464f-8b12-7ecc80c45c1a.webp",
+    "voices": {
+      "JP": [
+        "a_sbprqyiuf1zm"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "浅羽悠真",
+      "cn": "浅羽悠真"
+    }
+  },
+  {
+    "id": "c_astra_yao",
+    "name": "Astra Yao",
+    "nameRu": "Астра Яо",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/967c10fd-840f-4837-ab60-22512f49c3e9.webp",
+    "voices": {
+      "JP": [
+        "a_k85lx2ikshdl",
+        "a_drdjb0c5tpi7"
+      ],
+      "CN": [
+        "a_drdjb0c5tpi7"
+      ],
+      "EN": [
+        "a_drdjb0c5tpi7"
+      ],
+      "KR": [
+        "a_drdjb0c5tpi7"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "アストラ・ヤオ",
+      "cn": "耀嘉音"
+    }
+  },
+  {
+    "id": "c_banyue",
+    "name": "Banyue",
+    "nameRu": "Баньюэ",
+    "nameNative": "",
+    "gender": "male",
+    "photo": "data/images/chars/zzz/c623746d-cc9b-4703-b3b9-0806b2d81a38.webp",
+    "voices": {
+      "JP": [
+        "a_xdkm0f6l5ooy"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "盤岳",
+      "cn": "般岳"
+    }
+  },
+  {
+    "id": "c_ben_bigger",
+    "name": "Ben Bigger",
+    "nameRu": "Бен Биггер",
+    "nameNative": "",
+    "gender": "male",
+    "photo": "data/images/chars/zzz/10f28f12-a562-43db-87ef-14205a15c541.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "ベン・ビガー",
+      "cn": "本・比格"
+    }
+  },
+  {
+    "id": "c_billy_kid",
+    "name": "Billy Kid",
+    "nameRu": "Билли Кид",
+    "nameNative": "",
+    "gender": "male",
+    "photo": "data/images/chars/zzz/b618fa92-b44f-4f44-8b39-cd2969e35b5b.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "ビリー・キッド",
+      "cn": "比利・奇德"
+    }
+  },
+  {
+    "id": "c_burnice_white",
+    "name": "Burnice White",
+    "nameRu": "Бёрнис Уайт",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/2386a3e9-56e5-46c9-b9df-3ec581eb542a.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "バーニス・ホワイト",
+      "cn": "柏妮思・怀特"
+    }
+  },
+  {
+    "id": "c_caesar_king",
+    "name": "Caesar King",
+    "nameRu": "Цезарь Кинг",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/4fe79594-1852-40cd-95fe-48258e706494.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "キング・シーザー",
+      "cn": "凯撒・金"
+    }
+  },
+  {
+    "id": "c_cissia",
+    "name": "Cissia",
+    "nameRu": "Циссия",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/1b121d18-c1dd-47b2-85ca-01d3b1f285aa.webp",
+    "voices": {
+      "JP": [
+        "a_sp_jp_cordelia"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "シーシィア",
+      "cn": "希希芙"
+    }
+  },
+  {
+    "id": "c_corin_wickes",
+    "name": "Corin Wickes",
+    "nameRu": "Корин Уикс",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/9a1ebd7b-afc9-45cc-8c2f-4f21dfcdd06c.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "カリン・ウィクス",
+      "cn": "可琳・威克斯"
+    }
+  },
+  {
+    "id": "c_dialyn",
+    "name": "Dialyn",
+    "nameRu": "Диалинь",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/2a31b526-869c-4b9b-b1df-793774665569.webp",
+    "voices": {
+      "JP": [
+        "a_pig1x3rtll3v"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "ダイアリン",
+      "cn": "琉音"
+    }
+  },
+  {
+    "id": "c_ellen_joe",
+    "name": "Ellen Joe",
+    "nameRu": "Эллен Джо",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/a91f8df1-9cef-4fd2-a154-78d1361b0a11.webp",
+    "voices": {
+      "JP": [
+        "a_vr7vdlqnju5a"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "エレン・ジョー",
+      "cn": "艾莲・乔"
+    }
+  },
+  {
+    "id": "c_evelyn_chevalier",
+    "name": "Evelyn Chevalier",
+    "nameRu": "Эвелин Шевалье",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/9608628b-e495-4004-835a-54f6fe162f88.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "イヴリン・シェヴァリエ",
+      "cn": "伊芙琳・舒瓦利耶"
+    }
+  },
+  {
+    "id": "c_grace_howard",
+    "name": "Grace Howard",
+    "nameRu": "Грейс Ховард",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/faa3c059-537b-4126-b62d-7736dd607445.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "グレース・ハワード",
+      "cn": "格莉丝・霍华德"
+    }
+  },
+  {
+    "id": "c_hoshimi_miyabi",
+    "name": "Hoshimi Miyabi",
+    "nameRu": "Хосими Мияби",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/758dbe39-13ca-44e5-ab2b-bb62517dc654.webp",
+    "voices": {
+      "JP": [
+        "a_3ol3sq0whioo"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "星見雅",
+      "cn": "星见雅"
+    }
+  },
+  {
+    "id": "c_hugo_vlad",
+    "name": "Hugo Vlad",
+    "nameRu": "Хуго Влад",
+    "nameNative": "",
+    "gender": "male",
+    "photo": "data/images/chars/zzz/dda4ac71-5769-4f74-9c72-a1143dcae920.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "ヒューゴ・ヴラド",
+      "cn": "雨果・维拉德"
+    }
+  },
+  {
+    "id": "c_jane_doe",
+    "name": "Jane Doe",
+    "nameRu": "Джейн Доу",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/424a070d-838f-43fb-b692-6b0c19c63121.webp",
+    "voices": {
+      "JP": [
+        "a_6gfxdgadntmf"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "ジェーン・ドゥ",
+      "cn": "简・杜"
+    }
+  },
+  {
+    "id": "c_ju_fufu",
+    "name": "Ju Fufu",
+    "nameRu": "Цзюй Фуфу",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/250e8189-265e-4019-aa04-87eb1628023d.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "橘福福",
+      "cn": "橘福福"
+    }
+  },
+  {
+    "id": "c_koleda_belobog",
+    "name": "Koleda Belobog",
+    "nameRu": "Коляда Белобог",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/2a9f8bb8-3355-47f6-9c33-c30913160313.webp",
+    "voices": {
+      "JP": [
+        "a_zle7qhntmgpq"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "クレタ・ベロボーグ",
+      "cn": "珂蕾妲・贝洛伯格"
+    }
+  },
+  {
+    "id": "c_komano_manato",
+    "name": "Komano Manato",
+    "nameRu": "Комано Манато",
+    "nameNative": "",
+    "gender": "male",
+    "photo": "data/images/chars/zzz/8290efa4-4b55-46c0-b6d7-7dc16a12e34d.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "狛野真斗",
+      "cn": "狛野真斗"
+    }
+  },
+  {
+    "id": "c_lighter",
+    "name": "Lighter",
+    "nameRu": "Лайтер",
+    "nameNative": "",
+    "gender": "male",
+    "photo": "data/images/chars/zzz/3a76f706-8f42-4a1e-a93a-aebc804b7a8f.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "ライト",
+      "cn": "莱特"
+    }
+  },
+  {
+    "id": "c_lucia_elowen",
+    "name": "Lucia Elowen",
+    "nameRu": "Люсия Эловен",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/51bec22e-1191-4a3f-bfe5-1fd31d7b003f.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "��ュシア・エロウェン",
+      "cn": "卢西娅・艾���温"
+    }
+  },
+  {
+    "id": "c_luciana_de_montefio",
+    "name": "Luciana de Montefio",
+    "nameRu": "Люсиана Ауксизис Теодоро де Монтефио",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/76a37595-bda0-450b-8be1-f84792752112.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "ルシアーナ・オクシスィース・テオドロ・デ・モンテフィーノ",
+      "cn": "露西亚娜・奥克希斯・提奥��・德・蒙特夫"
+    }
+  },
+  {
+    "id": "c_nangong_yu",
+    "name": "Nangong Yu",
+    "nameRu": "Наньгун Юй",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/b4b8cc67-4fc1-49ed-be29-657e4bd4df30.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "南宮羽",
+      "cn": "南宫羽"
+    }
+  },
+  {
+    "id": "c_nekomiya_mana",
+    "name": "Nekomiya Mana",
+    "nameRu": "Нэкомия Мана",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/fcdb5f9f-9717-402c-975e-d98a1cd9e2c8.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "猫宮又奈",
+      "cn": "猫宫又奈"
+    }
+  },
+  {
+    "id": "c_nicole_demara",
+    "name": "Nicole Demara",
+    "nameRu": "Николь Демара",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/de6a7d92-ca5f-4090-8aa0-4939f91140b0.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "ニコ・デマラ",
+      "cn": "妮可・德玛拉"
+    }
+  },
+  {
+    "id": "c_orphie_magnusson_magus",
+    "name": "Orphie Magnusson & Magus",
+    "nameRu": "Орфея Магнуссон и Магус",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/c78ad4f4-fe47-4e2f-b439-de9e50c8aaa3.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "オルペウス・マグヌッソン＆「鬼火」",
+      "cn": "奥菲丝・马格努森& 「鬼火」"
+    }
+  },
+  {
+    "id": "c_pan_yinhu",
+    "name": "Pan Yinhu",
+    "nameRu": "Пань Иньху",
+    "nameNative": "",
+    "gender": "male",
+    "photo": "data/images/chars/zzz/5f3dea28-8283-4eef-b3b7-1b498bf5a3e5.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "潘引壺",
+      "cn": "潘引壶"
+    }
+  },
+  {
+    "id": "c_piper_wheel",
+    "name": "Piper Wheel",
+    "nameRu": "Пайпер Уил",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/1274518f-8e49-4d66-a5f6-8c5b12599399.webp",
+    "voices": {
+      "JP": [
+        "a_p7pthufdiok2"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "パイパー・ウィール",
+      "cn": "派派・韦尔"
+    }
+  },
+  {
+    "id": "c_pulchra_fellini",
+    "name": "Pulchra Fellini",
+    "nameRu": "Пульхра Феллини",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/e2d27a7c-7f94-43a4-96e5-fb962fe6ac8b.webp",
+    "voices": {
+      "JP": [
+        "a_sp_jp_grimm"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "プルクラ・フェリーニ",
+      "cn": "波可娜・费雷尼"
+    }
+  },
+  {
+    "id": "c_qingyi",
+    "name": "Qingyi",
+    "nameRu": "Цинъи",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/5de7b461-0be5-4c4d-8e99-60b494239d1f.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "青衣",
+      "cn": "青衣"
+    }
+  },
+  {
+    "id": "c_seed",
+    "name": "Seed",
+    "nameRu": "Сид",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/0d0fc81e-db94-473f-bec3-d09660036313.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "「シード」",
+      "cn": "「席德」"
+    }
+  },
+  {
+    "id": "c_seth_lowell",
+    "name": "Seth Lowell",
+    "nameRu": "Сет Лоуэлл",
+    "nameNative": "",
+    "gender": "male",
+    "photo": "data/images/chars/zzz/513ee8d7-2e24-4589-b459-fa0eb8e33900.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "セス・ローウェル",
+      "cn": "赛斯・洛威尔"
+    }
+  },
+  {
+    "id": "c_soldier_0_anby",
+    "name": "Soldier 0 - Anby",
+    "nameRu": "Солдат 0 Энби",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/40b214ff-021d-4828-ae0e-050b5814a7f5.webp",
+    "voices": {
+      "JP": [
+        "a_zbll5b7doncd"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "0号・アンビー",
+      "cn": "零号・安比"
+    }
+  },
+  {
+    "id": "c_soldier_11",
+    "name": "Soldier 11",
+    "nameRu": "Солдат 11",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/f12cdb52-96a0-4791-aa2d-5d3f99008eba.webp",
+    "voices": {
+      "JP": [
+        "a_dk3vyyj5pygz"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "「11号」",
+      "cn": "「11号」"
+    }
+  },
+  {
+    "id": "c_soukaku",
+    "name": "Soukaku",
+    "nameRu": "Сокаку",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/a1c4f578-1a39-487a-b907-272c40ecb7d2.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "蒼角",
+      "cn": "苍角"
+    }
+  },
+  {
+    "id": "c_sunna",
+    "name": "Sunna",
+    "nameRu": "Санна",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/9a14b271-01a1-494e-bb98-12b4e45a94aa.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "千夏",
+      "cn": "千夏"
+    }
+  },
+  {
+    "id": "c_trigger",
+    "name": "Trigger",
+    "nameRu": "Гашетка",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/98aea8f3-2aef-4542-a14a-140bec1cb96e.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "「トリガー」",
+      "cn": "「扳机」"
+    }
+  },
+  {
+    "id": "c_tsukishiro_yanagi",
+    "name": "Tsukishiro Yanagi",
+    "nameRu": "Цукисиро Янаги",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/46b2add1-24c6-4cd9-a9a5-63bc3b3536bc.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "月城柳",
+      "cn": "月城柳"
+    }
+  },
+  {
+    "id": "c_ukinami_yuzuha",
+    "name": "Ukinami Yuzuha",
+    "nameRu": "Укинами Юдзуха",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/a3971ba7-e5d0-4a2e-af50-36fdc3642c9c.webp",
+    "voices": {
+      "JP": [
+        "a_rqrwks9w51ed"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "浮波柚葉",
+      "cn": "浮波柚叶"
+    }
+  },
+  {
+    "id": "c_vivian_banshee",
+    "name": "Vivian Banshee",
+    "nameRu": "Вивиан Банши",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/137248d9-c779-424e-a25c-629aa4de068a.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "ビビアン・バンシー",
+      "cn": "薇薇安・班希"
+    }
+  },
+  {
+    "id": "c_von_lycaon",
+    "name": "Von Lycaon",
+    "nameRu": "Фон Ликаон",
+    "nameNative": "",
+    "gender": "male",
+    "photo": "data/images/chars/zzz/b9d91577-31ec-4b18-ab44-6645e32d17f5.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "フォン・ライカン",
+      "cn": "冯・莱卡恩"
+    }
+  },
+  {
+    "id": "c_ye_shunguang",
+    "name": "Ye Shunguang",
+    "nameRu": "Е Шун��гуан",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/1475ba89-887f-4684-b324-02baa9125e05.webp",
+    "voices": {
+      "JP": [
+        "a_6bif7d9qqvfe"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "葉瞬光",
+      "cn": "叶瞬光"
+    }
+  },
+  {
+    "id": "c_yidhari_murphy",
+    "name": "Yidhari Murphy",
+    "nameRu": "Йидхари Мёрфи",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/3dc80e54-022b-46a2-b458-89f5be6c4077.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "イドリー・マーフィー",
+      "cn": "伊德海莉・墨菲"
+    }
+  },
+  {
+    "id": "c_yixuan",
+    "name": "Yixuan",
+    "nameRu": "Исюань",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/9f73e20c-0e88-4967-8e6c-d250931a3a15.webp",
+    "voices": {
+      "JP": [
+        "a_179tgh45hosl",
+        "a_qa2k2vm050xg"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "儀玄",
+      "cn": "仪玄"
+    }
+  },
+  {
+    "id": "c_zhao",
+    "name": "Zhao",
+    "nameRu": "Чжао",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/901c63da-0315-467b-9f8b-d3a340ef4889.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "照",
+      "cn": "照"
+    }
+  },
+  {
+    "id": "c_zhu_yuan",
+    "name": "Zhu Yuan",
+    "nameRu": "Чжу Юань",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/e998a537-a248-4198-8b4a-4d599de940c7.webp",
+    "voices": {
+      "JP": [
+        "a_m67ccqt83ypo"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "朱鳶",
+      "cn": "朱鸢"
+    }
+  },
+  {
+    "id": "c_promeia",
+    "name": "Promeia",
+    "nameRu": "Промея",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/b9dcbd7b-dbda-4ac0-a626-52159165ecde.webp",
+    "voices": {
+      "JP": [
+        "a_uh7rsq5rgiri"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "プロメイア",
+      "cn": "普罗米娅"
+    }
+  },
+  {
+    "id": "c_pyrois",
+    "name": "Pyrois",
+    "nameRu": "Пироис",
+    "nameNative": "",
+    "gender": "other",
+    "photo": "data/images/chars/zzz/293ead84-8803-43c3-9ead-efb8ad3def3d.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "ピュロイス",
+      "cn": "佩洛伊斯",
+      "kr": "피로이스"
+    }
+  },
+  {
+    "id": "c_starlight_billy",
+    "name": "Starlight - Billy",
+    "nameRu": "Звёздный Билли",
+    "nameNative": "",
+    "gender": "male",
+    "photo": "data/images/chars/zzz/0ed89b10-11a2-45ed-89b2-58459aa87d34.webp",
+    "voices": {},
+    "isNpc": false,
+    "names": {
+      "jp": "スターライト・ビリー",
+      "cn": "星徽・比利",
+      "kr": "스타라이트・빌리 키드"
+    }
+  },
+  {
+    "id": "c_xqggnguf6vr4",
+    "name": "Velina Airgid",
+    "nameRu": "Велина Эйргид",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/48247852-1b79-4b0a-b0a8-51b1dcb8d78c.webp",
+    "isNpc": false,
+    "voices": {
+      "JP": [
+        "a_a3ha1dr65gcm"
+      ]
+    },
+    "names": {
+      "cn": "维琳娜・艾嘉德",
+      "jp": "ヴェリナ・エガード",
+      "kr": "벨리나 에어기드"
+    }
+  },
+  {
+    "id": "c_kw7zcxdk88cw",
+    "name": "Norma Hollowell",
+    "nameRu": "Норма Холоуэлл",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/60fff494-244a-47c5-bbc1-932a83070480.webp",
+    "isNpc": false,
+    "voices": {},
+    "names": {
+      "cn": "诺姆・霍洛维尔",
+      "jp": "ノルムー・ホローウェル",
+      "kr": "노르마 할로웰"
+    }
+  },
+  {
+    "id": "c_a3wwlwan897s",
+    "name": "Remielle Dan",
+    "nameRu": "Ремиэлла Дан",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/0e99a938-4293-4357-9ce0-e696f5535eb5.webp",
+    "isNpc": false,
+    "voices": {},
+    "names": {
+      "cn": "蕾米埃尔・丹",
+      "jp": "レミエール・ダン",
+      "kr": "레미엘 댄"
+    }
+  },
+  {
+    "id": "c_9b25vskz9rl2",
+    "name": "Claret",
+    "nameRu": "Кларет",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/74c13da4-b930-49f2-a10c-f9a2d793f9f1.webp",
+    "isNpc": false,
+    "voices": {
+      "JP": [
+        "a_08qtv9c2ju4i"
+      ]
+    }
+  },
+  {
+    "id": "c_dm5h5djgedhr",
+    "name": "\"Sunbringer\"",
+    "nameRu": "Рассвет",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "",
+    "isNpc": false,
+    "voices": {
+      "JP": [
+        "a_e199yjqui6wr"
+      ]
+    },
+    "names": {
+      "jp": "「サンブリンガー」",
+      "cn": "「挽昼」",
+      "kr": "「태양을 가져온 자」"
+    }
+  },
+  {
+    "id": "c_j5cb1qx8wawy",
+    "name": "Roxy",
+    "nameRu": "Рокси",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "",
+    "isNpc": false,
+    "voices": {}
+  },
+  {
+    "id": "c_0lkqm47jwf3r",
+    "name": "Sigrid de L'Azur",
+    "nameRu": "Сигрид де л'Азур",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/992e1e74-7554-4224-87e9-b918fdc2d07b.webp",
+    "isNpc": false,
+    "voices": {},
+    "names": {
+      "cn": "希格莉德・德拉叙尔",
+      "jp": "シグリッド・ドゥ・ラズール",
+      "kr": "시그리드・드라주르"
+    }
+  },
+  {
+    "id": "c_cmeihn3mwqdj",
+    "name": "Phoenix",
+    "nameRu": "Феникс",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/27e6db89-3e1a-4d12-8a91-09d4884d2d7c.webp",
+    "isNpc": false,
+    "voices": {}
+  },
+  {
+    "id": "c_afbnto9owx76",
+    "name": "Severian Lowell",
+    "nameRu": "Севериан Лоуэлл",
+    "nameNative": "",
+    "gender": "male",
+    "photo": "data/images/chars/zzz/6ec9bc64-90a8-49e8-b998-98e229646ef0.webp",
+    "isNpc": false,
+    "voices": {},
+    "names": {
+      "cn": "赛维里安・洛威尔",
+      "jp": "セヴェリアン・ローウェル",
+      "kr": "세베리안 로웰"
+    }
+  },
+  {
+    "id": "c_h45yq3voy7z4",
+    "name": "The Storyteller",
+    "nameRu": "",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "",
+    "isNpc": false,
+    "voices": {}
+  }
+]
