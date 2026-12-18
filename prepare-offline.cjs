@@ -9,6 +9,7 @@ for (const dir of projects) {
   if (!fs.existsSync(dir + '/index.html')) continue
   for (const name of fs.readdirSync(dir, { recursive: true })) {
     const path = dir + '/' + name.replaceAll('\\', '/')
+    if (/^everydaytasks\/(manage|settings)\/index\.html$/.test(path)) continue
     if (path.startsWith('voiceovers/data/images/') && /\.(webp|jpe?g|jfif|png)$/i.test(path)) {
       portraits.push('/' + path)
       continue
@@ -24,6 +25,13 @@ for (const file of files.filter(f => f.endsWith('.html'))) {
   if (!html.includes('/offline.js')) {
     fs.writeFileSync(file, html.replace('</head>', '  <script defer src="/offline.js"></script>\n</head>'))
   }
+}
+
+// GitHub Pages serves real directories on refresh, including deep links.
+for (const route of ['manage', 'settings']) {
+  const dir = 'everydaytasks/' + route
+  fs.mkdirSync(dir, { recursive: true })
+  fs.copyFileSync('everydaytasks/index.html', dir + '/index.html')
 }
 
 // Previously installed project workers must also handle offline navigation.

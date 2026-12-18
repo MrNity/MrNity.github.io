@@ -6,24 +6,79 @@ const images = 'mrnity-images-v1'
 const root = new URL(self.registration.scope).pathname === '/'
 const paths = new Set(FILES.map(file => new URL(file, self.location.origin).pathname))
 
+const tasks = '/everydaytasks/'
+const taskFiles = FILES.filter(path => path.startsWith(tasks) &&
+  !/\.(ttf|eot|woff)$|primeicons-.*\.svg$/.test(path))
+const scope = new URL(self.registration.scope).pathname
+const core = root
+  ? ['/offline.js', ...taskFiles]
+  : FILES.filter(path => path.startsWith(scope))
+
+// An unavailable file in another project must not block CheckTasks.
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
     const cache = await caches.open(cacheName)
-    const files = root ? FILES : FILES.filter(file =>
-      new URL(file, self.location.origin).href.startsWith(self.registration.scope))
-    await cache.addAll(files.map(file => new Request(file, { cache: 'reload' })))
+    await cache.addAll(core.map(file => new Request(file, {
+      cache: file.includes('/assets/') ? 'default' : 'no-cache'
+    })))
     await self.skipWaiting()
   })())
 })
 
-self.addEventListener('activate', event => {
-  event.waitUntil((async () => {
-    if (root) {
-      for (const key of await caches.keys()) {
-        if (key.startsWith(prefix) && key !== cacheName) await caches.delete(key)
-      }
+self.addEventListener('activate', event => event.waitUntil(self.clients.claim()))
+
+const loading = new Map()
+async function load(cache, path) {
+  const cached = await cache.match(path)
+  if (cached) return cached
+  if (!loading.has(path)) {
+    const work = (async () => {
+      const response = await fetch(path, { cache: 'no-cache', signal: AbortSignal.timeout(15000) })
+      if (response.ok) await cache.put(path, response.clone()).catch(() => {})
+      return response
+    })()
+    loading.set(path, work.finally(() => loading.delete(path)))
+  }
+  return (await loading.get(path)).clone()
+}
+
+let warming
+async function warm(cache, current) {
+  const existing = new Set((await cache.keys()).map(req => new URL(req.url).pathname))
+  const queue = [...paths].filter(path => !existing.has(path))
+  const priority = path => {
+    if (path.startsWith(current)) return 0
+    if (/^\/(index.html|styles\/|images\/)/.test(path)) return 1
+    return 2
+  }
+  queue.sort((a,b) => priority(a) - priority(b))
+  async function next() {
+    while (queue.length) {
+      try { await load(cache, queue.shift()) } catch { /* Retry on reconnect. */ }
     }
-    await self.clients.claim()
+  }
+  await Promise.all(Array.from({ length: 5 }, next))
+  // Retain the previous offline copy until the new version is complete.
+  if ((await cache.keys()).length >= paths.size) {
+    for (const key of await caches.keys()) {
+      if (key.startsWith(prefix) && key !== cacheName) await caches.delete(key)
+    }
+  }
+}
+
+self.addEventListener('message', event => {
+  if (event.data !== 'prepare-offline' || !root) return
+  event.waitUntil((async () => {
+    const cache = await caches.open(cacheName)
+    const folder = new URL(event.source.url).pathname.split('/')[1]
+    const current = folder ? '/' + folder + '/' : '/index.html'
+    if (current === tasks) {
+      const files = await Promise.all(core.map(path => cache.match(path)))
+      event.source.postMessage({ offline: files.every(Boolean) ? 'ready' : 'error' })
+    }
+    if (!self.navigator.onLine) return
+    if (!warming) warming = warm(cache, current).finally(() => { warming = null })
+    await warming
   })())
 })
 
@@ -54,6 +109,9 @@ self.addEventListener('fetch', event => {
   if (url.origin !== self.location.origin) return
   let path = url.pathname
   if (request.mode === 'navigate') {
+    if (/^\/everydaytasks\/(manage|settings)(\/index\.html|\/)?$/.test(path)) {
+      path = tasks + 'index.html'
+    }
     if (paths.has(path + '/index.html')) {
       event.respondWith(Response.redirect(new URL(path + '/' + url.search, url), 302))
       return
@@ -61,8 +119,18 @@ self.addEventListener('fetch', event => {
     if (path.endsWith('/')) path += 'index.html'
   }
   if (paths.has(path)) {
-    event.respondWith(caches.open(cacheName).then(async cache =>
-      (await cache.match(path)) || fetch(request)))
+    event.respondWith((async () => {
+      try {
+        return await load(await caches.open(cacheName), path)
+      } catch {
+        for (const key of await caches.keys()) {
+          if (!key.startsWith(prefix) || key === cacheName) continue
+          const fallback = await caches.match(path, { cacheName: key })
+          if (fallback) return fallback
+        }
+        return Response.error()
+      }
+    })())
   } else if (request.destination === 'image' && path.startsWith('/voiceovers/data/')) {
     event.respondWith((async () => {
       const cache = await caches.open(images)
