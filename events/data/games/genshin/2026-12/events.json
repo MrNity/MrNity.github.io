@@ -186,5 +186,61 @@
       "mora",
       "item-104003"
     ]
+  },
+  {
+    "id": "479",
+    "title": "В пламени горна: Битва умов",
+    "typeId": "event",
+    "description": "",
+    "start": {
+      "iso": "2026-12-15T23:00:00Z"
+    },
+    "end": {
+      "iso": "2027-01-26T23:00:00Z"
+    },
+    "sourceUrl": "",
+    "rewards": [
+      {
+        "rewardId": "item-107021",
+        "amount": 8000,
+        "kind": "maximum"
+      }
+    ]
+  },
+  {
+    "id": "477",
+    "title": "Исследование расхождений",
+    "typeId": "event",
+    "description": "Вернувшись в Фонтейн, вы встречаете двух старых знакомых из мира кино. Они изучают необычайно полезные принципы распознавания преступников...",
+    "start": {
+      "server": "2026-12-18T10:00:00"
+    },
+    "end": {
+      "server": "2026-12-28T03:59:59"
+    },
+    "sourceUrl": "",
+    "rewards": [
+      {
+        "rewardId": "gems",
+        "amount": 420,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-105003",
+        "amount": null
+      },
+      {
+        "rewardId": "item-104002",
+        "amount": null
+      },
+      {
+        "rewardId": "item-104013",
+        "amount": null
+      },
+      {
+        "rewardId": "mora",
+        "amount": null
+      }
+    ]
   }
 ]

@@ -216,5 +216,146 @@
     ],
     "bannerType": "Молитва хроник / Молитва света",
     "sourceUrl": ""
+  },
+  {
+    "id": "246",
+    "title": "Анастасия",
+    "typeId": "banner",
+    "bannerType": "Молитва персонажей",
+    "version": "7.3",
+    "featured": [
+      {
+        "name": "Анастасия",
+        "image": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6b21d489/20546c8ac9640ef7a6028c7619670c73.png",
+        "rarity": "5",
+        "kind": "character"
+      },
+      {
+        "name": "Алёша",
+        "image": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/faa96b61235674d245e3134c4175f684.png",
+        "rarity": "4",
+        "kind": "character"
+      },
+      {
+        "name": "Лайла",
+        "image": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/523506069469ad5f09b79daf6ed3a285.png",
+        "rarity": "4",
+        "kind": "character"
+      },
+      {
+        "name": "Сахароза",
+        "image": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/27ee1aba588f3e8e42800249fe1047e8.png",
+        "rarity": "4",
+        "kind": "character"
+      }
+    ],
+    "description": "",
+    "start": {
+      "iso": "2026-12-15T23:00:00Z"
+    },
+    "end": {
+      "server": "2027-01-05T17:59:00"
+    },
+    "sourceUrl": ""
+  },
+  {
+    "id": "247",
+    "title": "Даника",
+    "typeId": "banner",
+    "bannerType": "Молитва персонажей 2",
+    "version": "7.3",
+    "featured": [
+      {
+        "name": "Даника",
+        "image": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6b21d489/0f7dacc54bbdd8c7c7be3a81d383ef68.png",
+        "rarity": "5",
+        "kind": "character"
+      },
+      {
+        "name": "Алёша",
+        "image": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/faa96b61235674d245e3134c4175f684.png",
+        "rarity": "4",
+        "kind": "character"
+      },
+      {
+        "name": "Лайла",
+        "image": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/523506069469ad5f09b79daf6ed3a285.png",
+        "rarity": "4",
+        "kind": "character"
+      },
+      {
+        "name": "Сахароза",
+        "image": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/27ee1aba588f3e8e42800249fe1047e8.png",
+        "rarity": "4",
+        "kind": "character"
+      }
+    ],
+    "description": "",
+    "start": {
+      "iso": "2026-12-15T23:00:00Z"
+    },
+    "end": {
+      "server": "2027-01-05T17:59:00"
+    },
+    "sourceUrl": ""
+  },
+  {
+    "id": "248",
+    "title": "Серебряный рассвет · Вешнее половодье",
+    "typeId": "banner",
+    "bannerType": "Молитва оружия",
+    "version": "7.3",
+    "featured": [
+      {
+        "name": "Серебряный рассвет",
+        "image": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6b21d489/16afe78e6c6c74126f27372003b575d5.png",
+        "rarity": "5",
+        "kind": "weapon"
+      },
+      {
+        "name": "Вешнее половодье",
+        "image": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6b21d489/bd0c59964ed1ce800ff3a3b090c65458.png",
+        "rarity": "5",
+        "kind": "weapon"
+      },
+      {
+        "name": "Напевы нежного ветра",
+        "image": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6ab31686/59eed844cf69781f41f9f9f733b1bc4b.png",
+        "rarity": "4",
+        "kind": "weapon"
+      },
+      {
+        "name": "Драконий рык",
+        "image": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/85dbd526e5a6d0f20af4d0253be63ac0.png",
+        "rarity": "4",
+        "kind": "weapon"
+      },
+      {
+        "name": "Дождерез",
+        "image": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/de1e307e1104fbf7c8f7a7ef5cb143e1.png",
+        "rarity": "4",
+        "kind": "weapon"
+      },
+      {
+        "name": "Копьё Фавония",
+        "image": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/7db45b7a84bb80468aaf0f5f430e9bdc.png",
+        "rarity": "4",
+        "kind": "weapon"
+      },
+      {
+        "name": "Церемониальные мемуары",
+        "image": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/807ae55311a3a8382194a656e214e7b1.png",
+        "rarity": "4",
+        "kind": "weapon"
+      }
+    ],
+    "description": "",
+    "start": {
+      "iso": "2026-12-15T23:00:00Z"
+    },
+    "end": {
+      "server": "2027-01-05T17:59:00"
+    },
+    "sourceUrl": ""
   }
 ]

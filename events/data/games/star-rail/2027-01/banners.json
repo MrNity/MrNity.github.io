@@ -1,0 +1,84 @@
+[
+  {
+    "id": "111",
+    "title": "Авантюрин: Прибой",
+    "typeId": "banner",
+    "bannerType": "Персонажи",
+    "version": "4.8",
+    "featured": [
+      {
+        "name": "Авантюрин: Прибой",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/cd588bbe08baca8b793787a36e76302e.png",
+        "rarity": "5",
+        "kind": "character"
+      },
+      {
+        "name": "Наташа",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f5ee8fdeb5ff12212ea55296cb185fbf.png",
+        "rarity": "4",
+        "kind": "character"
+      },
+      {
+        "name": "Пела",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/84905d87444d6ff4eb55e03b61817f24.png",
+        "rarity": "4",
+        "kind": "character"
+      },
+      {
+        "name": "Ханья",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ad6046b107fae4fa04f7f24a45d89b99.png",
+        "rarity": "4",
+        "kind": "character"
+      }
+    ],
+    "description": "",
+    "start": {
+      "server": "2027-01-13T12:00:00"
+    },
+    "end": {
+      "server": "2027-01-31T20:59:00"
+    },
+    "sourceUrl": ""
+  },
+  {
+    "id": "112",
+    "title": "Лето в волнах",
+    "typeId": "banner",
+    "bannerType": "Световые конусы",
+    "version": "4.8",
+    "featured": [
+      {
+        "name": "Лето в волнах",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c7785430549efc872c80eaf92c36b674.png",
+        "rarity": "5",
+        "kind": "weapon"
+      },
+      {
+        "name": "Пусть мир не стихает",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b87c21fb1e1965b382cf5cac44193578.png",
+        "rarity": "4",
+        "kind": "weapon"
+      },
+      {
+        "name": "Решимость блестит подобно жемчужинам пота",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d8c13347cdc408a277f9a9e30e795675.png",
+        "rarity": "4",
+        "kind": "weapon"
+      },
+      {
+        "name": "Концерт для двоих",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ea6a6f9e1359b405434e471258099bba.png",
+        "rarity": "4",
+        "kind": "weapon"
+      }
+    ],
+    "description": "",
+    "start": {
+      "server": "2027-01-13T12:00:00"
+    },
+    "end": {
+      "server": "2027-01-31T20:59:00"
+    },
+    "sourceUrl": ""
+  }
+]

@@ -186,5 +186,181 @@
     ],
     "bannerType": "Световые конусы",
     "sourceUrl": ""
+  },
+  {
+    "id": "108",
+    "title": "Эллен · Астра Яо",
+    "typeId": "banner",
+    "bannerType": "Персонажи",
+    "version": "4.8",
+    "featured": [
+      {
+        "name": "Эллен",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/pre_webtool_cn/item_icon_u92cuc/c5b076a785620b7604fb3969d42006ab.png",
+        "rarity": "5",
+        "kind": "character"
+      },
+      {
+        "name": "Астра Яо",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/pre_webtool_cn/item_icon_u92cuc/1869d9fe44673dd2f6f0135a658a8023.png",
+        "rarity": "5",
+        "kind": "character"
+      },
+      {
+        "name": "Наташа",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f5ee8fdeb5ff12212ea55296cb185fbf.png",
+        "rarity": "4",
+        "kind": "character"
+      },
+      {
+        "name": "Пела",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/84905d87444d6ff4eb55e03b61817f24.png",
+        "rarity": "4",
+        "kind": "character"
+      },
+      {
+        "name": "Ханья",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ad6046b107fae4fa04f7f24a45d89b99.png",
+        "rarity": "4",
+        "kind": "character"
+      }
+    ],
+    "description": "",
+    "start": {
+      "iso": "2026-12-23T02:00:00Z"
+    },
+    "end": {
+      "server": "2027-01-31T20:59:00"
+    },
+    "sourceUrl": ""
+  },
+  {
+    "id": "107",
+    "title": "Зарянка: Яснопея",
+    "typeId": "banner",
+    "bannerType": "Персонажи",
+    "version": "4.8",
+    "featured": [
+      {
+        "name": "Зарянка: Яснопея",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2b8497b39c8e5f0e5a8ee56b30edfd81.png",
+        "rarity": "5",
+        "kind": "character"
+      },
+      {
+        "name": "Наташа",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f5ee8fdeb5ff12212ea55296cb185fbf.png",
+        "rarity": "4",
+        "kind": "character"
+      },
+      {
+        "name": "Пела",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/84905d87444d6ff4eb55e03b61817f24.png",
+        "rarity": "4",
+        "kind": "character"
+      },
+      {
+        "name": "Ханья",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ad6046b107fae4fa04f7f24a45d89b99.png",
+        "rarity": "4",
+        "kind": "character"
+      }
+    ],
+    "description": "",
+    "start": {
+      "iso": "2026-12-23T02:00:00Z"
+    },
+    "end": {
+      "server": "2027-01-13T11:59:00"
+    },
+    "sourceUrl": ""
+  },
+  {
+    "id": "110",
+    "title": "Встань и пой",
+    "typeId": "banner",
+    "bannerType": "Световые конусы",
+    "version": "4.8",
+    "featured": [
+      {
+        "name": "Встань и пой",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8ae41e7a2e0ed025a4f162c8da96c584.png",
+        "rarity": "5",
+        "kind": "weapon"
+      },
+      {
+        "name": "Пусть мир не стихает",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b87c21fb1e1965b382cf5cac44193578.png",
+        "rarity": "4",
+        "kind": "weapon"
+      },
+      {
+        "name": "Решимость блестит подобно жемчужинам пота",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d8c13347cdc408a277f9a9e30e795675.png",
+        "rarity": "4",
+        "kind": "weapon"
+      },
+      {
+        "name": "Концерт для двоих",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ea6a6f9e1359b405434e471258099bba.png",
+        "rarity": "4",
+        "kind": "weapon"
+      }
+    ],
+    "description": "",
+    "start": {
+      "iso": "2026-12-23T02:00:00Z"
+    },
+    "end": {
+      "server": "2027-01-13T11:59:00"
+    },
+    "sourceUrl": ""
+  },
+  {
+    "id": "109",
+    "title": "Никаких смен в дождь · Сияй как она",
+    "typeId": "banner",
+    "bannerType": "Световые конусы",
+    "version": "4.8",
+    "featured": [
+      {
+        "name": "Никаких смен в дождь",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/pre_webtool_cn/item_icon_u92cuc/0b2e08f6e3d8c55ac69becd6679c21be.png",
+        "rarity": "5",
+        "kind": "weapon"
+      },
+      {
+        "name": "Сияй как она",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/pre_webtool_cn/item_icon_u92cuc/d419a394cf6f45cc71f2927ee539ce43.png",
+        "rarity": "5",
+        "kind": "weapon"
+      },
+      {
+        "name": "Пусть мир не стихает",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b87c21fb1e1965b382cf5cac44193578.png",
+        "rarity": "4",
+        "kind": "weapon"
+      },
+      {
+        "name": "Решимость блестит подобно жемчужинам пота",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d8c13347cdc408a277f9a9e30e795675.png",
+        "rarity": "4",
+        "kind": "weapon"
+      },
+      {
+        "name": "Концерт для двоих",
+        "image": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ea6a6f9e1359b405434e471258099bba.png",
+        "rarity": "4",
+        "kind": "weapon"
+      }
+    ],
+    "description": "",
+    "start": {
+      "iso": "2026-12-23T02:00:00Z"
+    },
+    "end": {
+      "server": "2027-01-31T20:59:00"
+    },
+    "sourceUrl": ""
   }
 ]

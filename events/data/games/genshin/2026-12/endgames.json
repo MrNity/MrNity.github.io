@@ -171,5 +171,55 @@
     ],
     "description": "",
     "sourceUrl": ""
+  },
+  {
+    "id": "ActTypeTower-1797390000",
+    "title": "Лунная Спираль",
+    "typeId": "endgame",
+    "description": "",
+    "start": {
+      "server": "2026-12-16T04:00:00"
+    },
+    "end": {
+      "server": "2027-01-16T03:59:59"
+    },
+    "sourceUrl": "",
+    "rewards": [
+      {
+        "rewardId": "gems",
+        "amount": 800,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-117031",
+        "amount": 4,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-104003",
+        "amount": 24,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-117030",
+        "amount": 8,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-104002",
+        "amount": 42,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-104013",
+        "amount": 72,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "mora",
+        "amount": 585000,
+        "kind": "maximum"
+      }
+    ]
   }
 ]
