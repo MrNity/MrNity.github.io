@@ -6,6 +6,7 @@ export function register(project: Project, uid?: string): Promise<unknown>
 export interface AccountProfile {
   discordUsername?: string | null
 }
+export function accountRequest(path: 'me', method: 'PATCH', data: { discordUsername: string }, uid: string): Promise<AccountProfile>
 export function initProject(project: Project): Promise<AccountProfile | undefined>
 export function switchProfile(uid: string, project: Project): Promise<void>
 export const sleepDevice: 'mobile' | 'desktop'
