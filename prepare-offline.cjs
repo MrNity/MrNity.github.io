@@ -4,7 +4,7 @@ const crypto = require('node:crypto')
 const home = fs.readFileSync('index.html', 'utf8').replace(/<!--[\s\S]*?-->/g, '')
 const projects = [...home.matchAll(/href="\/([\w-]+)\/?"/g)].map(m => m[1])
 const portraits = []
-const files = ['index.html', 'styles/common.css', 'images/favicon.ico', 'images/nity-logo-625x.svg']
+const files = ['index.html', 'shared/identity.js', 'shared/profile.js', 'styles/common.css', 'images/favicon.ico', 'images/nity-logo-625x.svg']
 for (const dir of projects) {
   if (!fs.existsSync(dir + '/index.html')) continue
   for (const name of fs.readdirSync(dir, { recursive: true })) {
@@ -15,7 +15,7 @@ for (const dir of projects) {
       continue
     }
     if (!/\.(html|css|js|json|svg|ico|woff2?|ttf|eot|png|jpg|webp)$/i.test(path)) continue
-    if (/\/sw\.js$|\/backup-server\.json$|^voiceovers\/data\/images\//.test(path)) continue
+    if (/\/sw\.js$|^voiceovers\/data\/images\//.test(path)) continue
     files.push(path)
   }
 }

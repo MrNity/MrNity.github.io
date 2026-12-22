@@ -14,6 +14,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="styles/common.css">
+  <script type="module" src="/shared/profile.js"></script>
   <script defer src="/offline.js"></script>
 </head>
 
@@ -27,7 +28,54 @@
         <img src="images/nity-logo-625x.svg" alt="Nity Logo" class="main-logo" id="animationToggle"
           title="Нажмите чтобы включить/выключить анимацию фона">
       </div>
+      <button id="profile-open" class="profile-button">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <circle cx="12" cy="8" r="4"/><path d="M4 21a8 7 0 0 1 16 0"/>
+        </svg>
+        <span id="profile-label">Мой профиль</span>
+      </button>
     </header>
+
+    <dialog id="profile" aria-labelledby="profile-title">
+      <div class="profile-row">
+        <h2 id="profile-title">Мой профиль</h2>
+        <button id="profile-close" aria-label="Закрыть">✕</button>
+      </div>
+      <p id="profile-devices"></p>
+      <form id="profile-form">
+        <fieldset id="profile-fields" disabled>
+          <label>Имя для отображения<input id="profile-name" required maxlength="64" autocomplete="nickname"></label>
+          <label>Chat ID Telegram · необязательно<input id="profile-chat" placeholder="Например, 123456789" pattern="-?[1-9][0-9]{0,19}" maxlength="21"></label>
+          <button class="primary">Сохранить профиль</button>
+        </fieldset>
+      </form>
+      <section>
+        <h3>Единый UID</h3>
+        <p>Это ключ ко всем копиям. Храните его в секрете. Для переноса откройте профиль на другом устройстве и вставьте UID.</p>
+        <input id="profile-uid" aria-label="Текущий UID" type="password" readonly autocomplete="off">
+        <div class="profile-row">
+          <button id="profile-copy">Скопировать UID</button>
+          <button id="profile-show">Показать</button>
+        </div>
+      </section>
+      <details>
+        <summary>Подключить другой профиль</summary>
+        <input id="profile-input" type="password" placeholder="UID с другого устройства" aria-label="Другой UID" autocomplete="off">
+        <div class="profile-row">
+          <button id="profile-connect">Подключить</button>
+          <button id="profile-back" hidden>Вернуться к предыдущему</button>
+        </div>
+      </details>
+      <details>
+        <summary>Копии проектов</summary>
+        <p>Данные сна и ежедневника можно сохранить и загрузить в настройках каждого приложения.</p>
+        <p>Здесь можно перенести настройки и отметки календаря и фильтры БД сейю.</p>
+        <div class="profile-row">
+          <button id="prefs-save">Сохранить</button><button id="prefs-load">Восстановить</button>
+        </div>
+      </details>
+      <p role="status" id="profile-status"></p>
+    </dialog>
 
     <main class="projects-grid">
 
