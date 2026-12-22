@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updatedAt": "2026-12-15T20:52:05.905Z",
+  "updatedAt": "2026-12-22T20:26:45.007Z",
   "display": {
     "gameIconSize": 50,
     "actorAvatarSize": 80,
@@ -124,7 +124,36 @@
       "id": "g_nxio3dcfsfms",
       "name": "Silver Palace",
       "icon": "data/images/e90b0806-9978-48fc-97f1-68480f0466a9.webp",
+      "imageFolder": "sp",
       "slug": "silver-palace"
+    },
+    {
+      "id": "g_csdfd522b46i",
+      "name": "Petit Planet",
+      "icon": "data/images/d38c2ddb-b412-4920-9eac-d32d24ac1ccd.webp",
+      "nameLanguages": [
+        "ru",
+        "en",
+        "jp",
+        "cn",
+        "kr"
+      ],
+      "imageFolder": "pp",
+      "slug": "petit-planet"
+    },
+    {
+      "id": "g_k3cp5dhecbgh",
+      "name": "Azur Promilia",
+      "icon": "data/images/721a5dce-13c9-4054-a723-671bb18d7e10.webp",
+      "imageFolder": "ap",
+      "nameLanguages": [
+        "ru",
+        "en",
+        "jp",
+        "cn",
+        "kr"
+      ],
+      "slug": "azur-promilia"
     }
   ]
 }

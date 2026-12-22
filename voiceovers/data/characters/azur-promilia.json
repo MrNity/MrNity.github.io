@@ -1,0 +1,492 @@
+[
+  {
+    "id": "c_ap_starborn_female",
+    "name": "Starborn (female)",
+    "nameRu": "Звёздная странница (жен)",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/ap/fe4fe407-16ee-41f9-b6f1-af3155d78092.webp",
+    "isNpc": false,
+    "voices": {
+      "JP": [
+        "a_ap_jp_konomi_tamura"
+      ]
+    },
+    "names": {
+      "jp": "星臨者",
+      "cn": "星临者",
+      "kr": "성림자"
+    }
+  },
+  {
+    "id": "c_ap_starborn_male",
+    "name": "Starborn (male)",
+    "nameRu": "Звёздный странник (муж)",
+    "nameNative": "",
+    "gender": "male",
+    "photo": "data/images/chars/ap/6eae1cf2-b4d3-4ac7-94cf-f882aaff46fd.webp",
+    "isNpc": false,
+    "voices": {
+      "JP": [
+        "a_ap_jp_ayato_morinaga"
+      ]
+    },
+    "names": {
+      "jp": "星臨者",
+      "cn": "星临者",
+      "kr": "성림자"
+    }
+  },
+  {
+    "id": "c_ap_terara",
+    "name": "Terara",
+    "nameRu": "Терара",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/ap/ac9d53e5-a933-4df8-90a2-efa119daf7c6.png",
+    "isNpc": false,
+    "voices": {
+      "JP": [
+        "a_sp_jp_cordelia"
+      ]
+    },
+    "names": {
+      "jp": "テララ",
+      "cn": "忒拉拉",
+      "kr": "테라라"
+    }
+  },
+  {
+    "id": "c_ap_metsa",
+    "name": "Metsa",
+    "nameRu": "Меца",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/ap/1ba58d68-204a-4b32-a85a-89f6da2ee6b4.png",
+    "isNpc": false,
+    "voices": {
+      "JP": [
+        "a_1z5w0i6fvtbf"
+      ]
+    },
+    "names": {
+      "jp": "メーツァ",
+      "cn": "米砂",
+      "kr": "멧사"
+    }
+  },
+  {
+    "id": "c_ap_katalua",
+    "name": "Katalua",
+    "nameRu": "Каталуа",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/ap/f5db3429-5fe5-4577-9ec0-ab35bd048de1.png",
+    "isNpc": false,
+    "voices": {
+      "JP": [
+        "a_ap_jp_saki_miyashita"
+      ]
+    },
+    "names": {
+      "jp": "カタル",
+      "cn": "卡塔露",
+      "kr": "카타루"
+    }
+  },
+  {
+    "id": "c_ap_symphoria",
+    "name": "Symphoria",
+    "nameRu": "Симфория",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/ap/ce031865-be04-4cf3-959d-3b28b0486d7c.png",
+    "isNpc": false,
+    "voices": {
+      "JP": [
+        "a_sp_jp_feys"
+      ]
+    },
+    "names": {
+      "jp": "シンフォーリア",
+      "cn": "西芙莉雅",
+      "kr": "심포리아"
+    }
+  },
+  {
+    "id": "c_ap_mitty",
+    "name": "Mitty",
+    "nameRu": "Митти",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/ap/f03d5997-2fea-4726-ba53-417c62c7310b.png",
+    "isNpc": false,
+    "voices": {
+      "JP": [
+        "a_lfuhp2roh7d7"
+      ]
+    },
+    "names": {
+      "jp": "ミィティ",
+      "cn": "米蒂",
+      "kr": "미티"
+    }
+  },
+  {
+    "id": "c_ap_lily",
+    "name": "Lily",
+    "nameRu": "Лили",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/ap/c4f3a721-01ec-42e8-b5ad-a1e7ce154760.png",
+    "isNpc": false,
+    "voices": {
+      "JP": [
+        "a_m5cm04ujnzck"
+      ]
+    },
+    "names": {
+      "jp": "リリィ",
+      "cn": "莉莉",
+      "kr": "릴리"
+    }
+  },
+  {
+    "id": "c_ap_nono",
+    "name": "Nono",
+    "nameRu": "Ноно",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/ap/fbca4bc2-f45c-493c-a98a-9431cf53ff57.png",
+    "isNpc": false,
+    "voices": {
+      "JP": [
+        "a_ap_jp_emiri_iwai"
+      ]
+    },
+    "names": {
+      "jp": "ノノ",
+      "cn": "诺诺",
+      "kr": "노노"
+    }
+  },
+  {
+    "id": "c_ap_maple",
+    "name": "Maple",
+    "nameRu": "Мэйпл",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/ap/2f2b7777-5ccd-444d-af6c-3d63a559cd97.png",
+    "isNpc": false,
+    "voices": {
+      "JP": [
+        "a_ap_jp_miyu_kubota"
+      ]
+    },
+    "names": {
+      "jp": "メイプル",
+      "cn": "枫糖",
+      "kr": "메이플"
+    }
+  },
+  {
+    "id": "c_ap_han_youyou",
+    "name": "Han Youyou",
+    "nameRu": "Хань Юю",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/ap/f7260fda-773d-4a08-a88c-b36686bfabed.png",
+    "isNpc": false,
+    "voices": {
+      "JP": [
+        "a_uh7rsq5rgiri"
+      ]
+    },
+    "names": {
+      "jp": "寒悠悠",
+      "cn": "寒悠悠",
+      "kr": "한요요"
+    }
+  },
+  {
+    "id": "c_ap_cathbelle",
+    "name": "Cathbelle",
+    "nameRu": "Кэтбелл",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/ap/9c2c62db-da99-4684-9616-7fb4d7ff0abc.png",
+    "isNpc": false,
+    "voices": {
+      "JP": [
+        "a_3ol3sq0whioo"
+      ]
+    },
+    "names": {
+      "jp": "キャスベル",
+      "cn": "姬瑟贝露",
+      "kr": "캐시벨"
+    }
+  },
+  {
+    "id": "c_ap_luruka",
+    "name": "Luruka",
+    "nameRu": "Лурука",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/ap/6f54c68e-3436-468c-ac9a-080543dc4e52.png",
+    "isNpc": false,
+    "voices": {
+      "JP": [
+        "a_ap_jp_maria_sashide"
+      ]
+    },
+    "names": {
+      "jp": "ルルカ",
+      "cn": "璐璐卡",
+      "kr": "루루카"
+    }
+  },
+  {
+    "id": "c_ap_abby",
+    "name": "Abby",
+    "nameRu": "Эбби",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/ap/c2d026a5-ad18-4977-9192-bc8f31d77421.png",
+    "isNpc": false,
+    "voices": {
+      "JP": [
+        "a_jopbe5hy3fmn"
+      ]
+    },
+    "names": {
+      "jp": "アビィ",
+      "cn": "阿比",
+      "kr": "아비"
+    }
+  },
+  {
+    "id": "c_ap_morwyn",
+    "name": "Morwyn",
+    "nameRu": "Морвин",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/ap/90406c6a-e9d9-4605-aabc-e90296827c51.png",
+    "isNpc": false,
+    "voices": {
+      "JP": [
+        "a_ap_jp_ayane_sakura"
+      ]
+    },
+    "names": {
+      "jp": "モーレン",
+      "cn": "末音",
+      "kr": "모르윈"
+    }
+  },
+  {
+    "id": "c_ap_faridah",
+    "name": "Faridah",
+    "nameRu": "Фарида",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/ap/63ba1bc0-0c31-4aa3-ad2f-5a8d69958613.png",
+    "isNpc": false,
+    "voices": {
+      "JP": [
+        "a_ap_jp_hitomi_nabatame"
+      ]
+    },
+    "names": {
+      "jp": "ファランタ",
+      "cn": "法兰塔",
+      "kr": "파란타"
+    }
+  },
+  {
+    "id": "c_ap_anais",
+    "name": "Anais",
+    "nameRu": "Анаис",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/ap/9a7357a4-7de2-47ad-b5f2-3fa9a91e5bc4.png",
+    "isNpc": false,
+    "voices": {
+      "JP": [
+        "a_ap_jp_yuri_usui"
+      ]
+    },
+    "names": {
+      "jp": "アニス",
+      "cn": "艾妮丝",
+      "kr": "애니스"
+    }
+  },
+  {
+    "id": "c_ap_lan_xiangzi",
+    "name": "Lan Xiangzi",
+    "nameRu": "Лань Сянцзы",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/ap/2640131f-0cfb-42f3-aa33-5311cc772eae.png",
+    "isNpc": false,
+    "voices": {
+      "JP": [
+        "a_ap_jp_ayane_kudo"
+      ]
+    },
+    "names": {
+      "jp": "蘭香子",
+      "cn": "兰香子",
+      "kr": "난향자"
+    }
+  },
+  {
+    "id": "c_ap_shalle",
+    "name": "Shalle",
+    "nameRu": "Шалль",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/ap/d55a30f3-e8d0-4c1e-8bcb-69da0c0b7415.png",
+    "isNpc": false,
+    "voices": {
+      "JP": [
+        "a_ap_jp_saori_onishi"
+      ]
+    },
+    "names": {
+      "jp": "シャル",
+      "cn": "夏儿",
+      "kr": "샬레·엔시스"
+    }
+  },
+  {
+    "id": "c_ap_minamoto_chiyo",
+    "name": "Minamoto Chiyo",
+    "nameRu": "Минамото Тиё",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/ap/3db0bbad-9f22-4d30-8ceb-1a97cdc92911.png",
+    "isNpc": false,
+    "voices": {
+      "JP": [
+        "a_6bif7d9qqvfe"
+      ]
+    },
+    "names": {
+      "jp": "源千代",
+      "cn": "源千代",
+      "kr": "미나모토 치요"
+    }
+  },
+  {
+    "id": "c_ap_tushan_xiaoyu",
+    "name": "Tushan Xiaoyu",
+    "nameRu": "Тушань Сяоюй",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/ap/762d8e7d-1526-4c22-8493-578ff1c4365f.png",
+    "isNpc": false,
+    "voices": {
+      "JP": [
+        "a_cwfpjgn84ib0"
+      ]
+    },
+    "names": {
+      "jp": "塗山小玉",
+      "cn": "涂山小玉",
+      "kr": "도산소옥"
+    }
+  },
+  {
+    "id": "c_ap_pengpeng",
+    "name": "Pengpeng",
+    "nameRu": "Пэнпэн",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/ap/017b2a42-f420-4d2b-933c-1d44e0d6cddb.webp",
+    "isNpc": false,
+    "voices": {
+      "JP": [
+        "a_ap_jp_reo_osanai"
+      ]
+    },
+    "names": {
+      "jp": "ポンポン",
+      "cn": "芃芃",
+      "kr": "펭펭"
+    }
+  },
+  {
+    "id": "c_ap_peipei",
+    "name": "Peipei",
+    "nameRu": "Пэйпэй",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/ap/6f2f72f9-e074-41b5-bf78-99cf919cffa0.png",
+    "isNpc": false,
+    "voices": {
+      "JP": [
+        "a_ap_jp_reo_osanai"
+      ]
+    },
+    "names": {
+      "jp": "ペイペイ",
+      "cn": "佩佩",
+      "kr": "페페"
+    }
+  },
+  {
+    "id": "c_ap_ruby",
+    "name": "Ruby",
+    "nameRu": "Руби",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/ap/c2af054d-463a-41f8-8c2a-ce36bba62159.png",
+    "isNpc": false,
+    "voices": {
+      "JP": [
+        "a_ap_jp_nana_mizuki"
+      ]
+    },
+    "names": {
+      "jp": "ルビーナ",
+      "cn": "红宝石",
+      "kr": "루비"
+    }
+  },
+  {
+    "id": "c_ap_lumi",
+    "name": "Lumi",
+    "nameRu": "Люми",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/ap/102453e0-86fd-47b2-950f-fded29e6d5ae.png",
+    "isNpc": true,
+    "voices": {
+      "JP": [
+        "a_ap_jp_kana_yuki"
+      ]
+    },
+    "names": {
+      "jp": "ルミィ",
+      "cn": "露米",
+      "kr": "루미"
+    }
+  },
+  {
+    "id": "c_ap_luo_qing",
+    "name": "Luo Qing",
+    "nameRu": "Ло Цин",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/ap/41c1b3ab-63df-4772-bb1c-f6fcf96128fc.png",
+    "isNpc": false,
+    "voices": {},
+    "names": {
+      "jp": "洛卿",
+      "cn": "洛卿",
+      "kr": "뤄칭"
+    }
+  }
+]

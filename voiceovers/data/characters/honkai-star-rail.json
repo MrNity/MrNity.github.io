@@ -162,7 +162,11 @@
     "nameNative": "",
     "gender": "female",
     "photo": "data/images/chars/hsr/6ccb8d63-fe0e-4a05-9456-1302ac5d1984.webp",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_ap_jp_hitomi_nabatame"
+      ]
+    },
     "isNpc": false,
     "names": {
       "jp": "ブラックスワン",
@@ -460,7 +464,11 @@
     "nameNative": "",
     "gender": "male",
     "photo": "data/images/chars/hsr/6c33903d-d4a5-445c-8f7e-70409dac0d55.webp",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_pp_jp_makoto_furukawa"
+      ]
+    },
     "isNpc": false,
     "names": {
       "jp": "ジェパード",
@@ -644,7 +652,11 @@
     "nameNative": "",
     "gender": "female",
     "photo": "data/images/chars/hsr/518f6781-7dcf-411b-996c-c0a4ec1482b1.webp",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_ef_jp_houko_kuwashima"
+      ]
+    },
     "isNpc": false,
     "names": {
       "jp": "鏡ケイ流リュウ",
@@ -884,7 +896,11 @@
     "nameNative": "",
     "gender": "female",
     "photo": "data/images/chars/hsr/8241353c-03e7-4c85-89ec-f132f28cb4b3.webp",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_ap_jp_saori_onishi"
+      ]
+    },
     "isNpc": false,
     "names": {
       "jp": "ルアン・メェイ",
@@ -1103,16 +1119,12 @@
   },
   {
     "id": "c_trailblazer",
-    "name": "Trailblazer (female)",
-    "nameRu": "Первопроходец (жен)",
+    "name": "Trailblazer (male)",
+    "nameRu": "Первопроходец (муж)",
     "nameNative": "",
-    "gender": "female",
-    "photo": "data/images/chars/hsr/c18d9859-c1d5-49ec-a524-f457586dfcb8.webp",
-    "voices": {
-      "JP": [
-        "a_4hdkzjsohetu"
-      ]
-    },
+    "gender": "male",
+    "photo": "data/images/chars/hsr/2415a460-6e50-44e5-b663-64c2b441cf69.webp",
+    "voices": {},
     "isNpc": false,
     "names": {
       "jp": "開かい拓たく者しゃ",
@@ -1351,6 +1363,35 @@
       "cn": "星神★阿哈",
       "jp": "星神★アッハ",
       "kr": "에이언즈★아하"
+    }
+  },
+  {
+    "id": "c_gariy4xxy407",
+    "name": "",
+    "nameRu": "Астра Яо",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/hsr/de3bdcc7-ab14-45b2-8562-88f582403e6d.webp",
+    "isNpc": false,
+    "voices": {
+      "JP": [
+        "a_k85lx2ikshdl",
+        "a_drdjb0c5tpi7"
+      ]
+    }
+  },
+  {
+    "id": "c_vnabb3zky4je",
+    "name": "",
+    "nameRu": "Эллен Джо",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/hsr/3081fe14-0cdd-42e8-abf4-a53db972ae00.webp",
+    "isNpc": false,
+    "voices": {
+      "JP": [
+        "a_vr7vdlqnju5a"
+      ]
     }
   }
 ]

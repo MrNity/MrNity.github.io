@@ -176,7 +176,11 @@
     "nameNative": "",
     "gender": "female",
     "photo": "data/images/chars/zzz/2386a3e9-56e5-46c9-b9df-3ec581eb542a.webp",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_ef_jp_karin_takahashi"
+      ]
+    },
     "isNpc": false,
     "names": {
       "jp": "バーニス・ホワイト",
@@ -286,7 +290,11 @@
     "nameNative": "",
     "gender": "female",
     "photo": "data/images/chars/zzz/faa3c059-537b-4126-b62d-7736dd607445.webp",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_ef_jp_haruka_shiraishi"
+      ]
+    },
     "isNpc": false,
     "names": {
       "jp": "グレース・ハワード",
@@ -480,7 +488,11 @@
     "nameNative": "",
     "gender": "female",
     "photo": "data/images/chars/zzz/c78ad4f4-fe47-4e2f-b439-de9e50c8aaa3.webp",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_ef_jp_yume_miyamoto"
+      ]
+    },
     "isNpc": false,
     "names": {
       "jp": "オルペウス・マグヌッソン＆「鬼火」",
@@ -494,7 +506,11 @@
     "nameNative": "",
     "gender": "male",
     "photo": "data/images/chars/zzz/5f3dea28-8283-4eef-b3b7-1b498bf5a3e5.webp",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_pp_jp_ryota_takeuchi"
+      ]
+    },
     "isNpc": false,
     "names": {
       "jp": "潘引壺",
@@ -710,7 +726,11 @@
     "nameNative": "",
     "gender": "male",
     "photo": "data/images/chars/zzz/b9d91577-31ec-4b18-ab44-6645e32d17f5.webp",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_pp_jp_chikahiro_kobayashi"
+      ]
+    },
     "isNpc": false,
     "names": {
       "jp": "フォン・ライカン",
@@ -775,7 +795,11 @@
     "nameNative": "",
     "gender": "female",
     "photo": "data/images/chars/zzz/901c63da-0315-467b-9f8b-d3a340ef4889.webp",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_ef_jp_naomi_oozora"
+      ]
+    },
     "isNpc": false,
     "names": {
       "jp": "照",
@@ -890,7 +914,11 @@
     "gender": "female",
     "photo": "data/images/chars/zzz/0e99a938-4293-4357-9ce0-e696f5535eb5.webp",
     "isNpc": false,
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_ap_jp_saori_onishi"
+      ]
+    },
     "names": {
       "cn": "蕾米埃尔・丹",
       "jp": "レミエール・ダン",
@@ -909,6 +937,11 @@
       "JP": [
         "a_08qtv9c2ju4i"
       ]
+    },
+    "names": {
+      "jp": "クラレッタ",
+      "cn": "克拉蕾",
+      "kr": "클라렛"
     }
   },
   {
@@ -917,7 +950,7 @@
     "nameRu": "Рассвет",
     "nameNative": "",
     "gender": "female",
-    "photo": "",
+    "photo": "data/images/chars/zzz/54b8ff3c-471e-48f9-ad1c-28651c745407.webp",
     "isNpc": false,
     "voices": {
       "JP": [
@@ -936,9 +969,14 @@
     "nameRu": "Рокси",
     "nameNative": "",
     "gender": "female",
-    "photo": "",
+    "photo": "data/images/chars/zzz/b3935c71-4e62-43c9-8ba4-b5410ce62106.webp",
     "isNpc": false,
-    "voices": {}
+    "voices": {},
+    "names": {
+      "kr": "록시",
+      "jp": "ロクシー",
+      "cn": "洛克茜"
+    }
   },
   {
     "id": "c_0lkqm47jwf3r",
@@ -963,7 +1001,12 @@
     "gender": "female",
     "photo": "data/images/chars/zzz/27e6db89-3e1a-4d12-8a91-09d4884d2d7c.webp",
     "isNpc": false,
-    "voices": {}
+    "voices": {},
+    "names": {
+      "cn": "菲欧妮",
+      "jp": "フィオニー",
+      "kr": "피닉스"
+    }
   },
   {
     "id": "c_afbnto9owx76",
@@ -982,12 +1025,81 @@
   },
   {
     "id": "c_h45yq3voy7z4",
-    "name": "The Storyteller",
-    "nameRu": "",
+    "name": "The Storyteller (Jinni)",
+    "nameRu": "Рассказчица (Джинн)",
     "nameNative": "",
     "gender": "female",
     "photo": "",
     "isNpc": false,
-    "voices": {}
+    "voices": {},
+    "names": {
+      "cn": "「故事的讲述者」 (Jinni)",
+      "jp": "「語り手」 (Jinni)",
+      "kr": "「이야기를 전하는 자」 (Jinni)"
+    }
+  },
+  {
+    "id": "c_jxjkar3y2xmp",
+    "name": "Kafka",
+    "nameRu": "Кафка",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/d6c6762b-8589-40d2-8e9d-775ca9155827.webp",
+    "isNpc": false,
+    "voices": {
+      "JP": [
+        "a_1z5w0i6fvtbf"
+      ]
+    },
+    "names": {
+      "kr": "카프카",
+      "cn": "卡芙卡",
+      "jp": "カフカ"
+    }
+  },
+  {
+    "id": "c_zdkus7nf34bi",
+    "name": "Robin",
+    "nameRu": "Зарянка",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/11a080dd-ae86-484e-9708-76187cfde7ec.webp",
+    "isNpc": false,
+    "voices": {},
+    "names": {
+      "kr": "로빈",
+      "cn": "知更鸟",
+      "jp": "ロビン"
+    }
+  },
+  {
+    "id": "c_63qbe1mu3e53",
+    "name": "Secilia",
+    "nameRu": "Сесиллия",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/4dc81250-831e-4f4f-bae7-7a1ea45590bc.webp",
+    "isNpc": false,
+    "voices": {},
+    "names": {
+      "cn": "塞西莉亚"
+    }
+  },
+  {
+    "id": "c_9vjvetf3psb8",
+    "name": "Hugie",
+    "nameRu": "Хьюги",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/zzz/ac039a5e-74cc-4d93-ba36-e18f485d3922.webp",
+    "isNpc": false,
+    "voices": {
+      "JP": [
+        "a_bid73ge0mv6w"
+      ]
+    },
+    "names": {
+      "cn": "休琪"
+    }
   }
 ]

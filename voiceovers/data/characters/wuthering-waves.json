@@ -48,7 +48,11 @@
     "nameNative": "",
     "gender": "female",
     "photo": "data/images/chars/ww/684314b1-1408-480f-8dbd-61c3a1638f02.webp",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_ef_jp_asami_seto"
+      ]
+    },
     "isNpc": false,
     "names": {
       "jp": "白ビ���ク芷シ",
@@ -278,7 +282,11 @@
     "nameNative": "",
     "gender": "female",
     "photo": "data/images/chars/ww/b61ab749-ee91-4dce-87fa-3a0ac7a169eb.webp",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_ef_jp_lynn"
+      ]
+    },
     "isNpc": false,
     "names": {
       "jp": "ユーノ",
@@ -788,5 +796,140 @@
     "photo": "data/images/chars/ww/a89ab899-ba8e-4fd1-83d6-f1da198a9940.webp",
     "isNpc": false,
     "voices": {}
+  },
+  {
+    "id": "c_ww_1610",
+    "name": "Yangyang: Xuanling",
+    "nameRu": "Янгянг: Сюаньлин",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/ww/e8427c00-f651-4dae-9e51-b11f909d0f1d.webp",
+    "isNpc": false,
+    "voices": {},
+    "names": {
+      "jp": "秧秧・玄翎",
+      "cn": "秧秧·玄翎",
+      "kr": "양양 · 현령"
+    }
+  },
+  {
+    "id": "c_ww_1212",
+    "name": "Jingran",
+    "nameRu": "Цзинжань",
+    "nameNative": "",
+    "gender": "male",
+    "photo": "data/images/chars/ww/d1f24096-7a30-4ab1-a1e9-c73f6e577772.webp",
+    "isNpc": false,
+    "voices": {},
+    "names": {
+      "jp": "景燃",
+      "cn": "景燃",
+      "kr": "경연"
+    }
+  },
+  {
+    "id": "c_ww_1413",
+    "name": "Qingxiao",
+    "nameRu": "Цинсяо",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/ww/89069b93-932d-400f-a634-a3ad2a3b2c23.webp",
+    "isNpc": false,
+    "voices": {},
+    "names": {
+      "jp": "清宵",
+      "cn": "清宵",
+      "kr": "청초"
+    }
+  },
+  {
+    "id": "c_ww_1311",
+    "name": "Hsin",
+    "nameRu": "Синь",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/ww/70bee7cf-652f-49fb-9366-d7f6830f7bff.webp",
+    "isNpc": false,
+    "voices": {},
+    "names": {
+      "jp": "心",
+      "cn": "心",
+      "kr": "여우의 별자리"
+    }
+  },
+  {
+    "id": "c_ww_1312",
+    "name": "Suoming",
+    "nameRu": "Сомин",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/ww/870252b3-d467-4417-800a-41b1c07a4aa2.webp",
+    "isNpc": false,
+    "voices": {},
+    "names": {
+      "jp": "鎖暝",
+      "cn": "锁暝",
+      "kr": "쇄명"
+    }
+  },
+  {
+    "id": "c_ww_1512",
+    "name": "Lily",
+    "nameRu": "Лили",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/ww/b5281766-3548-4dce-b65a-254038fe3eaa.webp",
+    "isNpc": false,
+    "voices": {},
+    "names": {
+      "jp": "リリー",
+      "cn": "莉莉",
+      "kr": "릴리"
+    }
+  },
+  {
+    "id": "c_ww_1110",
+    "name": "Suisui",
+    "nameRu": "Суйсуй",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/ww/01566418-958e-4c18-b480-904ac1abaa0b.webp",
+    "isNpc": false,
+    "voices": {},
+    "names": {
+      "jp": "穂穂",
+      "cn": "穗穗",
+      "kr": "수수"
+    }
+  },
+  {
+    "id": "c_ww_1213",
+    "name": "Anna",
+    "nameRu": "Анна",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/ww/28aedcdf-6ef7-4dde-9199-235e4eb04f21.webp",
+    "isNpc": false,
+    "voices": {},
+    "names": {
+      "jp": "アンナ",
+      "cn": "安娜",
+      "kr": "안나"
+    }
+  },
+  {
+    "id": "c_ww_1513",
+    "name": "Lucielle",
+    "nameRu": "Люсьель",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/ww/728c1f38-220c-4cd0-acfa-2f62f7588191.webp",
+    "isNpc": false,
+    "voices": {},
+    "names": {
+      "jp": "ルシェル",
+      "cn": "露希尔",
+      "kr": "루시엘"
+    }
   }
 ]

@@ -5,7 +5,7 @@
     "nameRu": "Мунин",
     "nameNative": "",
     "gender": "female",
-    "photo": "data/images/chars/55bb43cc-b712-4a2f-9f33-1c513302a865.jpg",
+    "photo": "data/images/chars/sp/55bb43cc-b712-4a2f-9f33-1c513302a865.jpg",
     "voices": {
       "JP": [
         "a_rqrwks9w51ed"
@@ -27,7 +27,7 @@
     "nameRu": "Хугин",
     "nameNative": "",
     "gender": "male",
-    "photo": "data/images/chars/77f1b3d0-e844-4fae-a8cd-d55c94569a02.jpg",
+    "photo": "data/images/chars/sp/77f1b3d0-e844-4fae-a8cd-d55c94569a02.jpg",
     "voices": {
       "JP": [
         "a_sp_jp_hugin"
@@ -49,7 +49,7 @@
     "nameRu": "Грация",
     "nameNative": "",
     "gender": "female",
-    "photo": "data/images/chars/0b9be4d8-4a1a-4c3d-bfc6-8e168abcd189.jpg",
+    "photo": "data/images/chars/sp/0b9be4d8-4a1a-4c3d-bfc6-8e168abcd189.jpg",
     "voices": {
       "JP": [
         "a_bid73ge0mv6w"
@@ -71,7 +71,7 @@
     "nameRu": "Альф",
     "nameNative": "",
     "gender": "female",
-    "photo": "data/images/chars/62a9ffba-0a6e-41f7-bf32-e050bbd848bc.jpg",
+    "photo": "data/images/chars/sp/62a9ffba-0a6e-41f7-bf32-e050bbd848bc.jpg",
     "voices": {
       "JP": [
         "a_p7pthufdiok2"
@@ -93,7 +93,7 @@
     "nameRu": "Аргос",
     "nameNative": "",
     "gender": "male",
-    "photo": "data/images/chars/afb70384-1c44-40c3-92d9-1bcbaf50a709.jpg",
+    "photo": "data/images/chars/sp/afb70384-1c44-40c3-92d9-1bcbaf50a709.jpg",
     "voices": {
       "JP": [
         "a_sp_jp_argos"
@@ -115,7 +115,7 @@
     "nameRu": "Лорин",
     "nameNative": "",
     "gender": "male",
-    "photo": "data/images/chars/8715f379-3b38-4845-8ecf-58b2dd8eb17f.jpg",
+    "photo": "data/images/chars/sp/8715f379-3b38-4845-8ecf-58b2dd8eb17f.jpg",
     "voices": {
       "JP": [
         "a_sp_jp_lorin"
@@ -137,7 +137,7 @@
     "nameRu": "Фирто",
     "nameNative": "",
     "gender": "female",
-    "photo": "data/images/chars/88923790-3a7a-4437-9602-738aec410ffb.jpg",
+    "photo": "data/images/chars/sp/88923790-3a7a-4437-9602-738aec410ffb.jpg",
     "voices": {
       "JP": [
         "a_4hdkzjsohetu"
@@ -159,7 +159,7 @@
     "nameRu": "Капитан Кабум",
     "nameNative": "",
     "gender": "female",
-    "photo": "data/images/chars/32cb576e-0a62-442a-91f5-db609f7b17a1.jpg",
+    "photo": "data/images/chars/sp/32cb576e-0a62-442a-91f5-db609f7b17a1.jpg",
     "voices": {
       "JP": [
         "a_sp_jp_captain_kaboom"
@@ -181,7 +181,7 @@
     "nameRu": "Гуция",
     "nameNative": "",
     "gender": "female",
-    "photo": "data/images/chars/458b08e2-c350-4e3a-b03a-c716ea5c112d.jpg",
+    "photo": "data/images/chars/sp/458b08e2-c350-4e3a-b03a-c716ea5c112d.jpg",
     "voices": {
       "JP": [
         "a_vr7vdlqnju5a"
@@ -203,7 +203,7 @@
     "nameRu": "Бентам",
     "nameNative": "",
     "gender": "female",
-    "photo": "data/images/chars/fb73ee0e-6d86-41ab-abab-47ca170cb040.jpg",
+    "photo": "data/images/chars/sp/fb73ee0e-6d86-41ab-abab-47ca170cb040.jpg",
     "voices": {
       "JP": [
         "a_1z5w0i6fvtbf"
@@ -225,7 +225,7 @@
     "nameRu": "Гримм",
     "nameNative": "",
     "gender": "male",
-    "photo": "data/images/chars/5417bd34-aac1-4235-a932-6444e7008e2d.jpg",
+    "photo": "data/images/chars/sp/5417bd34-aac1-4235-a932-6444e7008e2d.jpg",
     "voices": {
       "JP": [
         "a_sp_jp_grimm"
@@ -247,7 +247,7 @@
     "nameRu": "Рекс",
     "nameNative": "",
     "gender": "male",
-    "photo": "data/images/chars/cc606a3f-eddb-4145-9bbb-40fa9420ac4b.webp",
+    "photo": "data/images/chars/sp/cc606a3f-eddb-4145-9bbb-40fa9420ac4b.webp",
     "voices": {
       "JP": [
         "a_sp_jp_rex"
@@ -269,7 +269,7 @@
     "nameRu": "Синтия II",
     "nameNative": "",
     "gender": "female",
-    "photo": "data/images/chars/7c026e00-a603-4f59-a1b6-f8b2c5ac31f2.jpg",
+    "photo": "data/images/chars/sp/7c026e00-a603-4f59-a1b6-f8b2c5ac31f2.jpg",
     "voices": {
       "JP": [
         "a_sp_jp_cynthia_ii"
@@ -291,7 +291,7 @@
     "nameRu": "Корделия",
     "nameNative": "",
     "gender": "female",
-    "photo": "data/images/chars/53faaf2f-754c-43ac-80a3-42fa5e6691ad.webp",
+    "photo": "data/images/chars/sp/53faaf2f-754c-43ac-80a3-42fa5e6691ad.webp",
     "voices": {
       "JP": [
         "a_sp_jp_cordelia"
@@ -313,7 +313,7 @@
     "nameRu": "Фейс",
     "nameNative": "",
     "gender": "female",
-    "photo": "data/images/chars/c89a48c2-bef7-45d8-921e-f49a08b628e0.webp",
+    "photo": "data/images/chars/sp/c89a48c2-bef7-45d8-921e-f49a08b628e0.webp",
     "voices": {
       "JP": [
         "a_sp_jp_feys"
@@ -335,7 +335,7 @@
     "nameRu": "Сьюзан",
     "nameNative": "",
     "gender": "female",
-    "photo": "data/images/chars/4d0928ad-f177-4a07-bc88-79986aa90542.webp",
+    "photo": "data/images/chars/sp/4d0928ad-f177-4a07-bc88-79986aa90542.webp",
     "voices": {
       "JP": [
         "a_sp_jp_susan"
@@ -357,7 +357,7 @@
     "nameRu": "Скинк",
     "nameNative": "",
     "gender": "male",
-    "photo": "data/images/chars/566d9a4f-d1c5-431c-8b84-f25e38210cb8.webp",
+    "photo": "data/images/chars/sp/566d9a4f-d1c5-431c-8b84-f25e38210cb8.webp",
     "voices": {
       "JP": [
         "a_sp_jp_skink"
@@ -379,7 +379,7 @@
     "nameRu": "Тинсли",
     "nameNative": "",
     "gender": "female",
-    "photo": "data/images/chars/7259ea59-759c-4603-ba83-91b362608803.webp",
+    "photo": "data/images/chars/sp/7259ea59-759c-4603-ba83-91b362608803.webp",
     "voices": {
       "JP": [
         "a_sp_jp_tinsley"
@@ -401,7 +401,7 @@
     "nameRu": "Моргана",
     "nameNative": "",
     "gender": "female",
-    "photo": "data/images/chars/9c9cd77b-a913-4255-9636-a40b0e98d3c0.webp",
+    "photo": "data/images/chars/sp/9c9cd77b-a913-4255-9636-a40b0e98d3c0.webp",
     "voices": {
       "JP": [
         "a_sp_jp_morgane"
@@ -423,7 +423,7 @@
     "nameRu": "Золушка",
     "nameNative": "",
     "gender": "female",
-    "photo": "data/images/chars/b8aaaff4-4a03-498b-a376-5c003435b0cc.webp",
+    "photo": "data/images/chars/sp/b8aaaff4-4a03-498b-a376-5c003435b0cc.webp",
     "voices": {
       "JP": [
         "a_sp_jp_cinderella"
@@ -445,7 +445,7 @@
     "nameRu": "Красная Роза",
     "nameNative": "",
     "gender": "female",
-    "photo": "data/images/chars/50d40e9f-87f5-4d10-baee-7a8b021eb3cb.webp",
+    "photo": "data/images/chars/sp/50d40e9f-87f5-4d10-baee-7a8b021eb3cb.webp",
     "voices": {
       "JP": [
         "a_sp_jp_red_rose"
@@ -467,7 +467,7 @@
     "nameRu": "Бунзен",
     "nameNative": "",
     "gender": "female",
-    "photo": "data/images/chars/99b60a26-1f3c-449c-ac86-ad7fdc651879.webp",
+    "photo": "data/images/chars/sp/99b60a26-1f3c-449c-ac86-ad7fdc651879.webp",
     "voices": {
       "JP": [
         "a_sp_jp_bunsen"

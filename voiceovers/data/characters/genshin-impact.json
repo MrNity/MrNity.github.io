@@ -391,7 +391,11 @@
     "nameNative": "",
     "gender": "female",
     "photo": "data/images/chars/gi/f1d99571-a577-4d80-9b47-77cc81b27fa7.webp",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_ef_jp_lynn"
+      ]
+    },
     "isNpc": false,
     "names": {
       "jp": "コロンビーナ",
@@ -433,7 +437,11 @@
     "nameNative": "",
     "gender": "female",
     "photo": "data/images/chars/gi/5e02bab0-82ee-4ebb-b46c-40a46654b319.webp",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_pp_jp_ayaka_fukuhara"
+      ]
+    },
     "isNpc": false,
     "names": {
       "jp": "ディシア",
@@ -461,7 +469,11 @@
     "nameNative": "",
     "gender": "female",
     "photo": "data/images/chars/gi/de7dc742-1166-4989-8bbf-fde6b89f33fe.webp",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_ef_jp_shiori_izawa"
+      ]
+    },
     "isNpc": false,
     "names": {
       "jp": "ディオナ",
@@ -639,7 +651,11 @@
     "nameNative": "",
     "gender": "male",
     "photo": "data/images/chars/gi/55ffbf7f-bf84-4469-90d0-9164a37f99ca.webp",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_pp_jp_shohei_komatsu"
+      ]
+    },
     "isNpc": false,
     "names": {
       "jp": "嘉ガ明ミン",
@@ -699,7 +715,11 @@
     "nameNative": "",
     "gender": "female",
     "photo": "data/images/chars/gi/fec3022d-30e6-4a27-b310-a42b97730a2f.webp",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_ef_jp_ayaka_ohashi"
+      ]
+    },
     "isNpc": false,
     "names": {
       "jp": "イアンサ",
@@ -925,7 +945,11 @@
     "nameNative": "",
     "gender": "female",
     "photo": "data/images/chars/gi/682a046a-9ff9-4ecf-be4d-64e4f273da8b.webp",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_pp_jp_misaki_kuno"
+      ]
+    },
     "isNpc": false,
     "names": {
       "jp": "クレー",
@@ -939,7 +963,11 @@
     "nameNative": "",
     "gender": "female",
     "photo": "data/images/chars/gi/cc93e299-8e6d-4a24-b9f2-cca516bf7bec.webp",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_ef_jp_asami_seto"
+      ]
+    },
     "isNpc": false,
     "names": {
       "jp": "九条裟羅",
@@ -985,7 +1013,11 @@
     "nameNative": "",
     "gender": "female",
     "photo": "data/images/chars/gi/0647dcd1-54a8-41d6-975e-fdf1255defea.webp",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_ef_jp_houko_kuwashima"
+      ]
+    },
     "isNpc": false,
     "names": {
       "jp": "ラウマ",
@@ -1017,7 +1049,11 @@
     "nameNative": "",
     "gender": "female",
     "photo": "data/images/chars/gi/c4b0bd64-cb44-4e11-aaf9-63f6b0fce709.webp",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_ef_jp_haruka_shiraishi"
+      ]
+    },
     "isNpc": false,
     "names": {
       "jp": "リンネア",
@@ -1181,7 +1217,11 @@
     "nameNative": "",
     "gender": "female",
     "photo": "data/images/chars/gi/7c304015-4d4f-44fb-a0c7-6024ac846e46.webp",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_ap_jp_nana_mizuki"
+      ]
+    },
     "isNpc": false,
     "names": {
       "jp": "ネフェル",
@@ -1319,7 +1359,11 @@
     "nameNative": "",
     "gender": "female",
     "photo": "data/images/chars/gi/8111e10d-e2a1-48d6-945e-ca4f858c9b7d.webp",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_nte_jp_ai_kakuma"
+      ]
+    },
     "isNpc": false,
     "names": {
       "jp": "ロサリア",
@@ -1570,23 +1614,17 @@
   },
   {
     "id": "c_wonderland_manekin",
-    "name": "Manekina",
-    "nameRu": "Манекина",
+    "name": "Manekin",
+    "nameRu": "Манекен",
     "nameNative": "",
-    "gender": "female",
-    "photo": "data/images/chars/gi/8f5cc34c-2409-444c-8827-1e226e299a75.webp",
-    "voices": {
-      "JP": [
-        "a_atgzhp1dejm2",
-        "a_lu3r64y9gms7",
-        "a_m5cm04ujnzck"
-      ]
-    },
+    "gender": "male",
+    "photo": "data/images/chars/gi/651e30fb-f248-4d83-ba2f-5d78cf271d72.webp",
+    "voices": {},
     "isNpc": false,
     "names": {
-      "jp": "ドール（女）",
-      "cn": "奇偶·女性",
-      "kr": "별인형·여성"
+      "jp": "ドール（男）",
+      "cn": "奇偶·男性",
+      "kr": "별인형·남성"
     }
   },
   {
@@ -1702,7 +1740,11 @@
     "nameNative": "",
     "gender": "female",
     "photo": "data/images/chars/gi/7c048ec1-e815-407f-99a2-a59c3be8ba87.webp",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_ap_jp_ayane_sakura"
+      ]
+    },
     "isNpc": false,
     "names": {
       "jp": "八重神子",
@@ -1886,7 +1928,11 @@
     "nameNative": "",
     "gender": "female",
     "photo": "data/images/chars/gi/82e1bbf0-42ea-47ef-a1b7-389f4612f27f.webp",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_ef_jp_aoi_nagatsuki"
+      ]
+    },
     "isNpc": false,
     "names": {
       "jp": "プルーネ",
@@ -1916,7 +1962,11 @@
     "gender": "female",
     "photo": "data/images/chars/gi/e7c16bb2-8515-4157-a0cd-1736e8446f35.webp",
     "isNpc": false,
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_pp_jp_sumire_uesaka"
+      ]
+    },
     "names": {
       "jp": "オデット",
       "cn": "奥黛塔",
@@ -1995,7 +2045,11 @@
     "gender": "male",
     "photo": "data/images/chars/gi/a029a65e-a861-4860-ba56-2f6abfd483cf.webp",
     "isNpc": false,
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_pp_jp_makoto_furukawa"
+      ]
+    },
     "names": {
       "jp": "バレリー",
       "cn": "瓦列里",
@@ -2023,7 +2077,7 @@
     "nameRu": "Анастасия Фёдоровна Снежная | Царица",
     "nameNative": "",
     "gender": "female",
-    "photo": "",
+    "photo": "data/images/chars/gi/7d61dbc0-0a4f-45d4-820c-5e07671f8979.webp",
     "isNpc": false,
     "voices": {},
     "names": {
@@ -2038,7 +2092,7 @@
     "nameRu": "Даника",
     "nameNative": "",
     "gender": "female",
-    "photo": "",
+    "photo": "data/images/chars/gi/2db32041-ebf9-44c3-b737-0d476af1d2b3.webp",
     "isNpc": false,
     "voices": {},
     "names": {
@@ -2143,6 +2197,45 @@
       "cn": "艾莉丝",
       "jp": "アリス",
       "kr": "앨리스"
+    }
+  },
+  {
+    "id": "c_nhr24a9837ra",
+    "name": "Pingmo",
+    "nameRu": "Пинг Мо",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/gi/25dab0fd-1d2c-4e42-ac96-d467e3483702.webp",
+    "isNpc": false,
+    "voices": {}
+  },
+  {
+    "id": "c_1yndje7438c1",
+    "name": "Qingping",
+    "nameRu": "Цинь Пинь",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/gi/7e0a277c-40ca-4d36-ac4e-886a5e61b8e2.webp",
+    "isNpc": false,
+    "voices": {}
+  },
+  {
+    "id": "c_jv80bb5un4jy",
+    "name": "Cacucu",
+    "nameRu": "Какуку",
+    "nameNative": "",
+    "gender": "male",
+    "photo": "data/images/chars/gi/886aa3a3-d815-4756-b0cf-2a06d9828f65.webp",
+    "isNpc": true,
+    "voices": {
+      "JP": [
+        "a_pp_jp_shohei_komatsu"
+      ]
+    },
+    "names": {
+      "cn": "咔库库",
+      "jp": "カクーク",
+      "kr": "카쿠쿠"
     }
   }
 ]

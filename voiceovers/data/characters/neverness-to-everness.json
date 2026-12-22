@@ -13,8 +13,9 @@
     },
     "isNpc": false,
     "names": {
-      "jp": "",
-      "cn": ""
+      "jp": "アドレー",
+      "cn": "阿德勒",
+      "kr": "아들러"
     }
   },
   {
@@ -32,7 +33,8 @@
     "isNpc": false,
     "names": {
       "jp": "白蔵",
-      "cn": "白藏"
+      "cn": "白藏",
+      "kr": "백장"
     }
   },
   {
@@ -50,7 +52,8 @@
     "isNpc": false,
     "names": {
       "jp": "ちぃちゃん",
-      "cn": "小吱"
+      "cn": "小吱",
+      "kr": "치즈"
     }
   },
   {
@@ -67,8 +70,9 @@
     },
     "isNpc": false,
     "names": {
-      "jp": "",
-      "cn": ""
+      "jp": "ダフォディール",
+      "cn": "达芙蒂尔",
+      "kr": "다포딜"
     }
   },
   {
@@ -85,14 +89,15 @@
     },
     "isNpc": false,
     "names": {
-      "jp": "",
-      "cn": ""
+      "jp": "エドガー",
+      "cn": "埃德嘉",
+      "kr": "에드가"
     }
   },
   {
     "id": "c_esper_zero",
     "name": "Zero (male)",
-    "nameRu": "Оценщик (муж)",
+    "nameRu": "Ноль (Оценщик, муж)",
     "nameNative": "",
     "gender": "male",
     "photo": "data/images/chars/nte/04da74fa-995d-4e9e-8947-f62f7b86ff4b.png",
@@ -103,14 +108,15 @@
     },
     "isNpc": false,
     "names": {
-      "jp": "",
-      "cn": ""
+      "jp": "「零」",
+      "cn": "「零」",
+      "kr": "「제로」"
     }
   },
   {
-    "id": "c_esper_zero",
+    "id": "c_esper_zero_female",
     "name": "Zero (female)",
-    "nameRu": "Оценщик (жен)",
+    "nameRu": "Ноль (Оценщик, жен)",
     "nameNative": "",
     "gender": "female",
     "photo": "data/images/chars/nte/d323b011-52e7-43b9-89b5-82c866082ba3.png",
@@ -121,8 +127,9 @@
     },
     "isNpc": false,
     "names": {
-      "jp": "",
-      "cn": ""
+      "jp": "「零」",
+      "cn": "「零」",
+      "kr": "「제로」"
     }
   },
   {
@@ -139,8 +146,9 @@
     },
     "isNpc": false,
     "names": {
-      "jp": "",
-      "cn": ""
+      "jp": "ファルディーヤ",
+      "cn": "法帝娅",
+      "kr": "파디아"
     }
   },
   {
@@ -157,8 +165,9 @@
     },
     "isNpc": false,
     "names": {
-      "jp": "",
-      "cn": ""
+      "jp": "ハニア",
+      "cn": "哈尼娅",
+      "kr": "하니엘"
     }
   },
   {
@@ -175,8 +184,9 @@
     },
     "isNpc": false,
     "names": {
-      "jp": "",
-      "cn": ""
+      "jp": "ハソール",
+      "cn": "哈索尔",
+      "kr": "하토르"
     }
   },
   {
@@ -194,7 +204,8 @@
     "isNpc": false,
     "names": {
       "jp": "潯",
-      "cn": "浔"
+      "cn": "浔",
+      "kr": "호토리"
     }
   },
   {
@@ -211,8 +222,9 @@
     },
     "isNpc": false,
     "names": {
-      "jp": "",
-      "cn": ""
+      "jp": "九原",
+      "cn": "九原",
+      "kr": "구원"
     }
   },
   {
@@ -229,8 +241,9 @@
     },
     "isNpc": false,
     "names": {
-      "jp": "",
-      "cn": ""
+      "jp": "ミント",
+      "cn": "薄荷",
+      "kr": "민트"
     }
   },
   {
@@ -248,7 +261,8 @@
     "isNpc": false,
     "names": {
       "jp": "ナナリ",
-      "cn": "娜娜莉"
+      "cn": "娜娜莉",
+      "kr": "나나리"
     }
   },
   {
@@ -265,8 +279,9 @@
     },
     "isNpc": false,
     "names": {
-      "jp": "",
-      "cn": ""
+      "jp": "早霧",
+      "cn": "早雾",
+      "kr": "사키리"
     }
   },
   {
@@ -283,8 +298,9 @@
     },
     "isNpc": false,
     "names": {
-      "jp": "",
-      "cn": ""
+      "jp": "翳",
+      "cn": "翳",
+      "kr": "스키아"
     }
   },
   {
@@ -299,6 +315,11 @@
       "JP": [
         "a_jopbe5hy3fmn"
       ]
+    },
+    "names": {
+      "jp": "レクイエム",
+      "cn": "安魂曲",
+      "kr": "라크리모사"
     }
   },
   {
@@ -313,6 +334,11 @@
       "JP": [
         "a_7p7tw2xx3jna"
       ]
+    },
+    "names": {
+      "jp": "カオス",
+      "cn": "卡厄斯",
+      "kr": "카오스"
     }
   },
   {
@@ -327,6 +353,11 @@
       "JP": [
         "a_lezxprdfcx38"
       ]
+    },
+    "names": {
+      "jp": "真紅",
+      "cn": "真红",
+      "kr": "신쿠"
     }
   },
   {
@@ -341,6 +372,11 @@
       "JP": [
         "a_lfuhp2roh7d7"
       ]
+    },
+    "names": {
+      "jp": "イロヒ",
+      "cn": "伊洛伊",
+      "kr": "일로이"
     }
   },
   {
@@ -426,8 +462,228 @@
     "nameRu": "Элимс",
     "nameNative": "",
     "gender": "female",
+    "photo": "data/images/chars/nte/476e6a6a-557c-452c-a996-5fa7875c9f17.webp",
+    "isNpc": false,
+    "voices": {
+      "JP": [
+        "a_ef_jp_sora_amamiya"
+      ]
+    },
+    "names": {
+      "jp": "イェルム",
+      "cn": "曳尔沐",
+      "kr": "엘림"
+    }
+  },
+  {
+    "id": "c_nte_aurelia",
+    "name": "Aurelia",
+    "nameRu": "Аурелия",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "",
+    "voices": {
+      "JP": [
+        "a_ef_jp_karin_takahashi"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "海月",
+      "cn": "海月",
+      "kr": "우미츠키"
+    }
+  },
+  {
+    "id": "c_efiekrioxo20",
+    "name": "Exe",
+    "nameRu": "Экзе",
+    "nameNative": "",
+    "gender": "male",
+    "photo": "data/images/chars/nte/584eb880-04d4-44ee-b5e4-122065945c75.webp",
+    "isNpc": false,
+    "voices": {
+      "JP": [
+        "a_ubpcptrnk2gs"
+      ]
+    },
+    "names": {
+      "jp": "Exe",
+      "cn": "Exe",
+      "kr": "Exe"
+    }
+  },
+  {
+    "id": "c_52kktw4jy40w",
+    "name": "Nitsa",
+    "nameRu": "Ница",
+    "nameNative": "",
+    "gender": "female",
     "photo": "",
     "isNpc": false,
-    "voices": {}
+    "voices": {
+      "JP": [
+        "a_vr7vdlqnju5a"
+      ]
+    },
+    "names": {
+      "jp": "ニーシャ",
+      "cn": "妮夏",
+      "kr": "니샤"
+    }
+  },
+  {
+    "id": "c_u20gyyfby6f6",
+    "name": "Ellie",
+    "nameRu": "Элли",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "",
+    "isNpc": false,
+    "voices": {
+      "JP": [
+        "a_nte_jp_ai_kakuma"
+      ]
+    },
+    "names": {
+      "jp": "エリ",
+      "cn": "绘莉",
+      "kr": "앨리"
+    }
+  },
+  {
+    "id": "c_930mxnah2yjx",
+    "name": "Sinclair",
+    "nameRu": "Синклер",
+    "nameNative": "",
+    "gender": "male",
+    "photo": "",
+    "isNpc": false,
+    "voices": {},
+    "names": {
+      "jp": "シグレイ",
+      "cn": "辛刻莱",
+      "kr": "싱클레어"
+    }
+  },
+  {
+    "id": "c_3mrnfqqh39iv",
+    "name": "Nemo",
+    "nameRu": "Немо",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "",
+    "isNpc": false,
+    "voices": {},
+    "names": {
+      "jp": "ニーモ",
+      "kr": "네모",
+      "cn": "霓默"
+    }
+  },
+  {
+    "id": "c_h3btgalq3c97",
+    "name": "Maliya",
+    "nameRu": "Малия",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "",
+    "isNpc": false,
+    "voices": {},
+    "names": {
+      "jp": "マリア",
+      "kr": "마리아",
+      "cn": "玛利亚"
+    }
+  },
+  {
+    "id": "c_y8npot5x3elc",
+    "name": "Ria",
+    "nameRu": "Риа",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "",
+    "isNpc": false,
+    "voices": {},
+    "names": {
+      "jp": "梨愛",
+      "kr": "리아",
+      "cn": "梨爱"
+    }
+  },
+  {
+    "id": "c_gi39bgub3hvo",
+    "name": "Carmen",
+    "nameRu": "Кармен",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "",
+    "isNpc": false,
+    "voices": {},
+    "names": {
+      "jp": "カルメン",
+      "kr": "카르멘",
+      "cn": "卡门"
+    }
+  },
+  {
+    "id": "c_4yxb4hp43m0c",
+    "name": "Lisieux",
+    "nameRu": "Лисиё",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "",
+    "isNpc": false,
+    "voices": {},
+    "names": {
+      "jp": "リシュー",
+      "kr": "리지외",
+      "cn": "莉雪"
+    }
+  },
+  {
+    "id": "c_usfvg6pt3o78",
+    "name": "Yao",
+    "nameRu": "Яо",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "",
+    "isNpc": false,
+    "voices": {},
+    "names": {
+      "jp": "ヨウヨウ",
+      "kr": "도요",
+      "cn": "夭夭"
+    }
+  },
+  {
+    "id": "c_nsrcc9u33qly",
+    "name": "Ailin",
+    "nameRu": "Айлин",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "",
+    "isNpc": false,
+    "voices": {},
+    "names": {
+      "jp": "アイリン",
+      "kr": "아이린",
+      "cn": "艾凛"
+    }
+  },
+  {
+    "id": "c_zcq7n9ed3tsc",
+    "name": "Nemi",
+    "nameRu": "Неми",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "",
+    "isNpc": false,
+    "voices": {},
+    "names": {
+      "jp": "ネミ",
+      "kr": "네미",
+      "cn": "涅米"
+    }
   }
 ]

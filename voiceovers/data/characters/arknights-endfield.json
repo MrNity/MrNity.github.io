@@ -42,11 +42,16 @@
     "nameNative": "",
     "gender": "female",
     "photo": "data/images/chars/endfield/ec17516f-0e52-4d8c-86af-5bdd8b1d5821.png",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_ef_jp_ayaka_ohashi"
+      ]
+    },
     "isNpc": false,
     "names": {
-      "jp": "",
-      "cn": ""
+      "jp": "ギルベルタ",
+      "cn": "洁尔佩塔",
+      "kr": "질베르타"
     }
   },
   {
@@ -74,11 +79,16 @@
     "nameNative": "",
     "gender": "female",
     "photo": "data/images/chars/endfield/1d8e27e1-d632-471c-8bcb-5f4961e3ba76.png",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_ef_jp_haruka_shiraishi"
+      ]
+    },
     "isNpc": false,
     "names": {
-      "jp": "",
-      "cn": ""
+      "jp": "ラストライト",
+      "cn": "别礼",
+      "kr": "라스트 라이트"
     }
   },
   {
@@ -88,11 +98,16 @@
     "nameNative": "",
     "gender": "male",
     "photo": "data/images/chars/endfield/fa37fc26-923a-4f7a-a15e-9e5d0017f225.png",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_ef_jp_hiiro_ishibashi"
+      ]
+    },
     "isNpc": false,
     "names": {
-      "jp": "",
-      "cn": ""
+      "jp": "リーフォン",
+      "cn": "黎风",
+      "kr": "여풍"
     }
   },
   {
@@ -156,11 +171,16 @@
     "nameNative": "",
     "gender": "female",
     "photo": "data/images/chars/endfield/9f299afd-630a-4ea8-8c1f-bc4eaaa0018f.png",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_ef_jp_sora_amamiya"
+      ]
+    },
     "isNpc": false,
     "names": {
-      "jp": "",
-      "cn": ""
+      "jp": "イヴォンヌ",
+      "cn": "伊冯",
+      "kr": "이본"
     }
   },
   {
@@ -170,11 +190,16 @@
     "nameNative": "",
     "gender": "female",
     "photo": "data/images/chars/endfield/1d5ef9ab-f52e-4a64-90de-34e4688830ff.png",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_ef_jp_houko_kuwashima"
+      ]
+    },
     "isNpc": false,
     "names": {
-      "jp": "",
-      "cn": ""
+      "jp": "ゾアン・ファンイ",
+      "cn": "庄方宜",
+      "kr": "장방이"
     }
   },
   {
@@ -184,11 +209,16 @@
     "nameNative": "",
     "gender": "male",
     "photo": "data/images/chars/endfield/45bae0e6-a893-43e0-89a1-dec665d9beea.png",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_ef_jp_masaya_matsukaze"
+      ]
+    },
     "isNpc": false,
     "names": {
-      "jp": "",
-      "cn": ""
+      "jp": "アレッシュ",
+      "cn": "阿列什",
+      "kr": "알레쉬"
     }
   },
   {
@@ -252,11 +282,16 @@
     "nameNative": "",
     "gender": "male",
     "photo": "data/images/chars/endfield/cb95db41-6671-4539-9524-3398906ea403.png",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_ef_jp_rikiya_koyama"
+      ]
+    },
     "isNpc": false,
     "names": {
-      "jp": "",
-      "cn": ""
+      "jp": "ダパン",
+      "cn": "大潘",
+      "kr": "판"
     }
   },
   {
@@ -284,11 +319,16 @@
     "nameNative": "",
     "gender": "female",
     "photo": "data/images/chars/endfield/ecf7fbcb-215c-4973-9fb2-19d45d9a7e3e.png",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_ef_jp_satomi_akesaka"
+      ]
+    },
     "isNpc": false,
     "names": {
-      "jp": "",
-      "cn": ""
+      "jp": "スノーシャイン",
+      "cn": "昼雪",
+      "kr": "스노우샤인"
     }
   },
   {
@@ -316,11 +356,16 @@
     "nameNative": "",
     "gender": "female",
     "photo": "data/images/chars/endfield/26fa1e8b-c102-4e34-b74a-d1f7f05116cd.png",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_ef_jp_yume_miyamoto"
+      ]
+    },
     "isNpc": false,
     "names": {
-      "jp": "",
-      "cn": ""
+      "jp": "ザイヒ",
+      "cn": "赛希",
+      "kr": "자이히"
     }
   },
   {
@@ -330,11 +375,16 @@
     "nameNative": "",
     "gender": "female",
     "photo": "data/images/chars/endfield/c7d3d2b5-4280-4a2a-87df-7d81911ae8e3.png",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_ef_jp_aoi_nagatsuki"
+      ]
+    },
     "isNpc": false,
     "names": {
-      "jp": "",
-      "cn": ""
+      "jp": "アケクリ",
+      "cn": "秋栗",
+      "kr": "아케쿠리"
     }
   },
   {
@@ -362,11 +412,16 @@
     "nameNative": "",
     "gender": "male",
     "photo": "data/images/chars/endfield/be3fc48b-9721-46c0-b550-cc6366dae140.png",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_ef_jp_ryuichi_kijima"
+      ]
+    },
     "isNpc": false,
     "names": {
-      "jp": "",
-      "cn": ""
+      "jp": "キャッチャー",
+      "cn": "卡契尔",
+      "kr": "카치르"
     }
   },
   {
@@ -376,11 +431,16 @@
     "nameNative": "",
     "gender": "female",
     "photo": "data/images/chars/endfield/fe8a18f9-6e3c-4f4b-9e4e-587c92bef8b6.png",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_ef_jp_karin_takahashi"
+      ]
+    },
     "isNpc": false,
     "names": {
-      "jp": "",
-      "cn": ""
+      "jp": "エステーラ",
+      "cn": "埃特拉",
+      "kr": "에스텔라"
     }
   },
   {
@@ -390,11 +450,16 @@
     "nameNative": "",
     "gender": "female",
     "photo": "data/images/chars/endfield/a470a26c-f6f1-4875-a930-f90d04d3cba0.png",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_ef_jp_you_taichi"
+      ]
+    },
     "isNpc": false,
     "names": {
-      "jp": "",
-      "cn": ""
+      "jp": "フローライト",
+      "cn": "萤石",
+      "kr": "플루라이트"
     }
   },
   {
@@ -405,7 +470,16 @@
     "gender": "male",
     "photo": "data/images/chars/endfield/760273e0-302f-4c5d-ba99-e300166f2b0d.png",
     "isNpc": false,
-    "voices": {}
+    "voices": {
+      "JP": [
+        "a_ef_jp_takuya_tsuda"
+      ]
+    },
+    "names": {
+      "jp": "管理人",
+      "cn": "管理员",
+      "kr": "관리자"
+    }
   },
   {
     "id": "c_2mypr015fjxo",
@@ -415,7 +489,16 @@
     "gender": "female",
     "photo": "data/images/chars/endfield/41d9928c-952e-4cc9-a89f-d0e57fd9db8e.png",
     "isNpc": false,
-    "voices": {}
+    "voices": {
+      "JP": [
+        "a_ef_jp_azusa_tachibana"
+      ]
+    },
+    "names": {
+      "jp": "管理人",
+      "cn": "管理员",
+      "kr": "관리자"
+    }
   },
   {
     "id": "c_f1g0hxu2z8fy",
@@ -425,7 +508,11 @@
     "gender": "female",
     "photo": "data/images/chars/endfield/39b31100-765c-484c-a03f-488ae6135032.png",
     "isNpc": false,
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_ef_jp_akeno_watanabe"
+      ]
+    },
     "names": {
       "cn": "弭弗",
       "jp": "ミ・フ",
@@ -438,23 +525,169 @@
     "nameRu": "Камиль",
     "nameNative": "",
     "gender": "male",
-    "photo": "",
+    "photo": "data/images/chars/endfield/fc627cfe-8c7a-4649-8a43-2e597fcd92cb.webp",
     "isNpc": false,
-    "voices": {}
+    "voices": {
+      "JP": [
+        "a_ubpcptrnk2gs"
+      ]
+    },
+    "names": {
+      "jp": "カミーユ",
+      "cn": "卡缪",
+      "kr": "카뮤"
+    }
   },
   {
     "id": "c_fs6eh4jl2r51",
-    "name": "Li Zhiyan",
-    "nameRu": "Ли Чжиянь",
+    "name": "Arcane",
+    "nameRu": "Премудрость",
     "nameNative": "",
     "gender": "female",
-    "photo": "",
+    "photo": "data/images/chars/endfield/bd96950d-64af-46d2-b2de-1174cb53486c.webp",
     "isNpc": false,
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_ef_jp_lynn"
+      ]
+    },
     "names": {
       "jp": "オクギ",
       "cn": "诀",
       "kr": "결"
+    }
+  },
+  {
+    "id": "c_ef_kay",
+    "name": "Kay",
+    "nameRu": "Кей",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/endfield/4485ad92-c8f2-4898-b972-4e92a36d5e08.webp",
+    "voices": {
+      "JP": [
+        "a_ef_jp_asami_seto"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "ケーちゃん",
+      "cn": "小刻",
+      "kr": "케르"
+    }
+  },
+  {
+    "id": "c_ef_mimino",
+    "name": "Mimino",
+    "nameRu": "Мимино",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/endfield/1afb0164-f935-4aea-9499-8b0509c1c3d5.webp",
+    "voices": {
+      "JP": [
+        "a_ef_jp_hana_hishikawa"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "ミミノ",
+      "cn": "米米诺",
+      "kr": "미미노"
+    }
+  },
+  {
+    "id": "c_ef_liino",
+    "name": "Liino",
+    "nameRu": "Лиино",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/endfield/4897ec9c-5d98-47c5-b0d3-371b605988c4.webp",
+    "voices": {
+      "JP": [
+        "a_ef_jp_rico_sasaki"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "リーノ",
+      "cn": "梨诺",
+      "kr": "리노"
+    }
+  },
+  {
+    "id": "c_ef_purrchena",
+    "name": "Purrchena",
+    "nameRu": "Муррчена",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/endfield/173471d9-62cd-475b-a509-c37a83836a04.webp",
+    "voices": {
+      "JP": [
+        "a_ef_jp_shiori_izawa"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "プチエナ",
+      "cn": "噗切娜",
+      "kr": "푸치나"
+    }
+  },
+  {
+    "id": "c_ef_typhoeus",
+    "name": "Typhoeus",
+    "nameRu": "Тифея",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/endfield/861ca771-85b7-42ce-9425-a8755e1e827c.webp",
+    "voices": {
+      "JP": [
+        "a_ef_jp_naomi_oozora"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "ティフォロス",
+      "cn": "提弗洛斯",
+      "kr": "티프로스"
+    }
+  },
+  {
+    "id": "c_ef_argent_flow",
+    "name": "Argent Flow",
+    "nameRu": "Серебристый Поток",
+    "nameNative": "",
+    "gender": "male",
+    "photo": "data/images/chars/endfield/f02224a4-f680-4283-8593-be3d6cfb30fa.webp",
+    "voices": {
+      "JP": [
+        "a_y0u2xhmnanxu"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "ミンホ",
+      "cn": "明河",
+      "kr": "명하"
+    }
+  },
+  {
+    "id": "c_ef_si",
+    "name": "Si",
+    "nameRu": "Си",
+    "nameNative": "",
+    "gender": "female",
+    "photo": "data/images/chars/endfield/e71ae3d3-776d-4737-8f34-4d88a1cd52c7.webp",
+    "voices": {
+      "JP": [
+        "a_zbll5b7doncd"
+      ]
+    },
+    "isNpc": false,
+    "names": {
+      "jp": "スー",
+      "cn": "祀",
+      "kr": "사"
     }
   }
 ]

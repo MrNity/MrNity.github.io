@@ -512,7 +512,7 @@
         "label": "YouTube Music"
       }
     ],
-    "famousWorks": ""
+    "famousWorks": "data/images/cv/3950ec7e-4ad7-43ec-ac75-65e1c5afe9a1.webp"
   },
   {
     "id": "a_sp_jp_argos",
@@ -553,7 +553,7 @@
         "label": "YouTube Music"
       }
     ],
-    "famousWorks": ""
+    "famousWorks": "data/images/cv/efe14338-ec88-4e3b-99d4-5cbb78635c82.jpg"
   },
   {
     "id": "a_sp_jp_lorin",
@@ -588,7 +588,7 @@
         "url": "https://www.imdb.com/name/nm7523501/"
       }
     ],
-    "famousWorks": ""
+    "famousWorks": "data/images/cv/bda4aa15-bf5c-46c4-b223-dd5a70451eda.jfif"
   },
   {
     "id": "a_sp_jp_rex",
@@ -633,7 +633,7 @@
         "label": "YouTube Music"
       }
     ],
-    "famousWorks": ""
+    "famousWorks": "data/images/cv/3cb4bed9-9321-4fc7-a1f4-9639de7fe431.jpg"
   },
   {
     "id": "a_sp_jp_skink",
@@ -664,6 +664,401 @@
         "url": "https://www.imdb.com/name/nm1787616/"
       }
     ],
+    "famousWorks": "data/images/cv/d44a0ca9-1929-4841-9870-25ae483c05fd.jpeg"
+  },
+  {
+    "id": "a_ef_jp_hiiro_ishibashi",
+    "name": "Hiiro Ishibashi",
+    "nameRu": "Хииро Исибаси",
+    "nameNative": "石橋 陽彩",
+    "gender": "male",
+    "photo": "data/images/cv/7e6d3856-df97-4e0a-b903-1888744bf14a.jpg",
+    "links": [
+      {
+        "type": "shikimori",
+        "url": "shiki:people/51431-hiiro-ishibashi"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hiiro_Ishibashi"
+      },
+      {
+        "type": "behindthevoiceactors",
+        "url": "https://www.behindthevoiceactors.com/Hiiro-Ishibashi/"
+      },
+      {
+        "type": "myanimelist",
+        "url": "https://myanimelist.net/people/51431/Hiiro_Ishibashi"
+      },
+      {
+        "type": "imdb",
+        "url": "https://www.imdb.com/name/nm10562494/"
+      },
+      {
+        "type": "other",
+        "url": "https://www.youtube.com/channel/UC5T3GAsxqgl7FAkCfmtHERQ",
+        "label": "YouTube"
+      },
+      {
+        "type": "other",
+        "url": "https://music.youtube.com/channel/UCu-gwq9c2MbV1KIkhMYNw-w",
+        "label": "YouTube Music"
+      }
+    ],
+    "famousWorks": "data/images/cv/09c93de1-249b-4d22-8350-32ea3748b9e7.jfif"
+  },
+  {
+    "id": "a_ef_jp_masaya_matsukaze",
+    "name": "Masaya Matsukaze",
+    "nameRu": "Масая Мацукадзэ",
+    "nameNative": "松風 雅也",
+    "gender": "male",
+    "photo": "data/images/cv/28e454f2-3a8b-438f-9a03-6a71b74283ba.jpg",
+    "links": [
+      {
+        "type": "shikimori",
+        "url": "shiki:people/42-masaya-matsukaze"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Masaya_Matsukaze"
+      },
+      {
+        "type": "behindthevoiceactors",
+        "url": "https://www.behindthevoiceactors.com/Masaya-Matsukaze/"
+      },
+      {
+        "type": "myanimelist",
+        "url": "https://myanimelist.net/people/42/Masaya_Matsukaze"
+      },
+      {
+        "type": "imdb",
+        "url": "https://www.imdb.com/name/nm0648768/"
+      },
+      {
+        "type": "other",
+        "url": "https://www.youtube.com/channel/UC0S0LVlQcILIm2Xe5JIMN_A",
+        "label": "YouTube"
+      }
+    ],
+    "famousWorks": "data/images/cv/c17b7664-8ba7-40c4-8660-1cc803415872.webp"
+  },
+  {
+    "id": "a_ef_jp_rikiya_koyama",
+    "name": "Rikiya Koyama",
+    "nameRu": "Рикия Кояма",
+    "nameNative": "小山 力也",
+    "gender": "male",
+    "photo": "data/images/cv/c9251c5f-2f1e-4d08-a559-59b640e27d9c.jpg",
+    "links": [
+      {
+        "type": "shikimori",
+        "url": "shiki:people/113-rikiya-koyama"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rikiya_Koyama"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D1%8F%D0%BC%D0%B0,_%D0%A0%D0%B8%D0%BA%D0%B8%D1%8F"
+      },
+      {
+        "type": "behindthevoiceactors",
+        "url": "https://www.behindthevoiceactors.com/Rikiya-Koyama/"
+      },
+      {
+        "type": "myanimelist",
+        "url": "https://myanimelist.net/people/113/Rikiya_Koyama"
+      },
+      {
+        "type": "imdb",
+        "url": "https://www.imdb.com/name/nm0468711/"
+      }
+    ],
+    "famousWorks": "data/images/cv/863ed58d-8448-49c1-843f-e581d062d5ed.jfif"
+  },
+  {
+    "id": "a_ef_jp_ryuichi_kijima",
+    "name": "Ryuichi Kijima",
+    "nameRu": "Рюити Кидзима",
+    "nameNative": "木島 隆一",
+    "gender": "male",
+    "photo": "data/images/cv/753c494f-22df-4291-83e6-2eb65e950742.jpg",
+    "links": [
+      {
+        "type": "shikimori",
+        "url": "shiki:people/11407-ryuuichi-kijima"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ryuichi_Kijima"
+      },
+      {
+        "type": "behindthevoiceactors",
+        "url": "https://www.behindthevoiceactors.com/Ryuichi-Kijima/"
+      },
+      {
+        "type": "myanimelist",
+        "url": "https://myanimelist.net/people/11407/Ryuuichi_Kijima"
+      },
+      {
+        "type": "imdb",
+        "url": "https://www.imdb.com/name/nm5045078/"
+      },
+      {
+        "type": "other",
+        "url": "https://www.youtube.com/channel/UC_Y7zV4LzTo-Hnwv9qVZLvw",
+        "label": "YouTube"
+      }
+    ],
+    "famousWorks": "data/images/cv/3d36e255-fd78-4840-83ec-1f5bcee59b1d.jpg"
+  },
+  {
+    "id": "a_ef_jp_takuya_tsuda",
+    "name": "Takuya Tsuda",
+    "nameRu": "Такуя Цуда",
+    "nameNative": "津田 拓也",
+    "gender": "male",
+    "photo": "data/images/cv/6bb4a69d-bfa1-45ad-987f-8106b0ab07e4.jpg",
+    "links": [
+      {
+        "type": "shikimori",
+        "url": "shiki:people/56370-takuya-tsuda"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E7%94%B0%E6%8B%93%E4%B9%9F_(%E5%A3%B0%E5%84%AA)"
+      },
+      {
+        "type": "behindthevoiceactors",
+        "url": "https://www.behindthevoiceactors.com/Takuya-Tsuda/"
+      },
+      {
+        "type": "myanimelist",
+        "url": "https://myanimelist.net/people/56370/Takuya_Tsuda"
+      },
+      {
+        "type": "imdb",
+        "url": "https://www.imdb.com/name/nm13919437/"
+      }
+    ],
+    "famousWorks": "data/images/cv/4a1b7c00-93b5-4b33-9c96-fd5940f8a5c9.jpg"
+  },
+  {
+    "id": "a_pp_jp_chikahiro_kobayashi",
+    "name": "Chikahiro Kobayashi",
+    "nameRu": "Тикахиро Кобаяси",
+    "nameNative": "小林 親弘",
+    "gender": "male",
+    "photo": "data/images/cv/ed297a80-9cb0-4009-b304-e3152391cecd.jpg",
+    "links": [
+      {
+        "type": "shikimori",
+        "url": "shiki:people/34615-chikahiro-kobayashi"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chikahiro_Kobayashi"
+      },
+      {
+        "type": "behindthevoiceactors",
+        "url": "https://www.behindthevoiceactors.com/Chikahiro-Kobayashi/"
+      },
+      {
+        "type": "myanimelist",
+        "url": "https://myanimelist.net/people/34615/Chikahiro_Kobayashi"
+      },
+      {
+        "type": "imdb",
+        "url": "https://www.imdb.com/name/nm6257123/"
+      }
+    ],
+    "famousWorks": "data/images/cv/b79c8e77-f430-4bc4-a209-d95a9b33283a.jfif"
+  },
+  {
+    "id": "a_pp_jp_makoto_furukawa",
+    "name": "Makoto Furukawa",
+    "nameRu": "Макото Фурукава",
+    "nameNative": "古川 慎",
+    "gender": "male",
+    "photo": "data/images/cv/e6a73138-b9d7-4037-99ee-0a11e4c7efdf.jpg",
+    "links": [
+      {
+        "type": "shikimori",
+        "url": "shiki:people/17635-makoto-furukawa"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Makoto_Furukawa"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://ru.wikipedia.org/wiki/%D0%A4%D1%83%D1%80%D1%83%D0%BA%D0%B0%D0%B2%D0%B0,_%D0%9C%D0%B0%D0%BA%D0%BE%D1%82%D0%BE"
+      },
+      {
+        "type": "behindthevoiceactors",
+        "url": "https://www.behindthevoiceactors.com/Makoto-Furukawa/"
+      },
+      {
+        "type": "myanimelist",
+        "url": "https://myanimelist.net/people/17635/Makoto_Furukawa"
+      },
+      {
+        "type": "imdb",
+        "url": "https://www.imdb.com/name/nm4646711/"
+      },
+      {
+        "type": "other",
+        "url": "https://music.youtube.com/channel/UC7dhQ2ElJ-KyXbZfDmT0kMQ",
+        "label": "YouTube Music"
+      }
+    ],
+    "famousWorks": "data/images/cv/84343e79-3639-4f56-86ec-3becbe24ce8a.jfif"
+  },
+  {
+    "id": "a_pp_jp_shinnosuke_tokudome",
+    "name": "Shinnosuke Tokudome",
+    "nameRu": "Синносукэ Токудомэ",
+    "nameNative": "徳留 慎乃佑",
+    "gender": "male",
+    "photo": "data/images/cv/416d8f1a-f14b-4e1c-9758-454787277ac6.jpg",
+    "links": [
+      {
+        "type": "shikimori",
+        "url": "shiki:people/48814-shinnosuke-tokudome"
+      },
+      {
+        "type": "behindthevoiceactors",
+        "url": "https://www.behindthevoiceactors.com/Shinnosuke-Tokudome/"
+      },
+      {
+        "type": "myanimelist",
+        "url": "https://myanimelist.net/people/48814/Shinnosuke_Tokudome"
+      },
+      {
+        "type": "imdb",
+        "url": "https://www.imdb.com/name/nm10270207/"
+      }
+    ],
+    "famousWorks": "data/images/cv/6bd81e8b-0592-41b7-98e7-eb995b813bd1.jfif"
+  },
+  {
+    "id": "a_pp_jp_ryota_takeuchi",
+    "name": "Ryota Takeuchi",
+    "nameRu": "Рёта ТакэутиRyota Takeuchi",
+    "nameNative": "竹内 良太",
+    "gender": "male",
+    "photo": "data/images/cv/505daa82-d545-44f3-96ea-fee2047bbc55.jpg",
+    "links": [
+      {
+        "type": "shikimori",
+        "url": "shiki:people/12615-ryouta-takeuchi"
+      },
+      {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ry%C5%8Dta_Takeuchi"
+      },
+      {
+        "type": "behindthevoiceactors",
+        "url": "https://www.behindthevoiceactors.com/Ryota-Takeuchi/"
+      },
+      {
+        "type": "myanimelist",
+        "url": "https://myanimelist.net/people/12615/Ryouta_Takeuchi"
+      },
+      {
+        "type": "imdb",
+        "url": "https://www.imdb.com/name/nm3491015/"
+      }
+    ],
+    "famousWorks": "data/images/cv/3c3fa5f6-3518-4fd8-9a01-9a7d4357d40f.jfif"
+  },
+  {
+    "id": "a_pp_jp_futo_hamagami",
+    "name": "Futo Hamagami",
+    "nameRu": "Футо Хамагами",
+    "nameNative": "濱上 風音",
+    "gender": "male",
+    "photo": "data/images/cv/80cdb497-c7d0-424e-b9e4-f0ba4551a015.jpg",
+    "links": [
+      {
+        "type": "shikimori",
+        "url": "shiki:people/95847-fuuto-hamagami"
+      },
+      {
+        "type": "behindthevoiceactors",
+        "url": "https://www.behindthevoiceactors.com/Futo-Hamagami/"
+      },
+      {
+        "type": "myanimelist",
+        "url": "https://myanimelist.net/people/95847/Fuuto_Hamagami"
+      },
+      {
+        "type": "other",
+        "url": "https://arise-pj.co.jp/talent/futo-hamagami/",
+        "label": "ARISE PROJECT"
+      }
+    ],
     "famousWorks": ""
+  },
+  {
+    "id": "a_pp_jp_shohei_komatsu",
+    "name": "Shohei Komatsu",
+    "nameRu": "Сёхэй Комацу",
+    "nameNative": "小松 昌平",
+    "gender": "male",
+    "photo": "data/images/cv/f0409c91-e0e7-476c-ae72-affbe9534541.jpg",
+    "links": [
+      {
+        "type": "shikimori",
+        "url": "shiki:people/46590-shouhei-komatsu"
+      },
+      {
+        "type": "behindthevoiceactors",
+        "url": "https://www.behindthevoiceactors.com/Shohei-Komatsu/"
+      },
+      {
+        "type": "myanimelist",
+        "url": "https://myanimelist.net/people/46590/Shouhei_Komatsu"
+      },
+      {
+        "type": "imdb",
+        "url": "https://www.imdb.com/name/nm9006711/"
+      },
+      {
+        "type": "other",
+        "url": "https://www.youtube.com/channel/UCv3sfT0CVfNTDFmB8AKgrHQ",
+        "label": "YouTube"
+      }
+    ],
+    "famousWorks": "data/images/cv/705c4c4c-e2bd-4be2-9dfe-7bc12731a9b9.jfif"
+  },
+  {
+    "id": "a_ap_jp_ayato_morinaga",
+    "name": "Ayato Morinaga",
+    "nameRu": "Аято Моринага",
+    "nameNative": "森永 彩斗",
+    "gender": "male",
+    "photo": "data/images/cv/ead86896-f1d4-4867-8bca-dcd1e32e8693.jpg",
+    "links": [
+      {
+        "type": "shikimori",
+        "url": "shiki:people/56372-ayato-morinaga"
+      },
+      {
+        "type": "behindthevoiceactors",
+        "url": "https://www.behindthevoiceactors.com/Ayato-Morinaga/"
+      },
+      {
+        "type": "myanimelist",
+        "url": "https://myanimelist.net/people/56372/Ayato_Morinaga"
+      },
+      {
+        "type": "imdb",
+        "url": "https://www.imdb.com/name/nm13680494/"
+      }
+    ],
+    "famousWorks": "data/images/cv/35a7e6de-6fe9-4ac6-8d7f-0fc990274a0c.jpg"
   }
 ]

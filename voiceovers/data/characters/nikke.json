@@ -312,7 +312,11 @@
     "nameNative": "",
     "gender": "female",
     "photo": "https://static.dotgg.gg/nikke/characters/si_c520_00_s.webp",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_ef_jp_naomi_oozora"
+      ]
+    },
     "isNpc": false,
     "names": {
       "jp": "",
@@ -432,7 +436,11 @@
     "nameNative": "",
     "gender": "female",
     "photo": "https://static.dotgg.gg/nikke/characters/si_c311_00_s.webp",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_pp_jp_misaki_kuno"
+      ]
+    },
     "isNpc": false,
     "names": {
       "jp": "",
@@ -446,7 +454,11 @@
     "nameNative": "",
     "gender": "female",
     "photo": "https://static.dotgg.gg/nikke/characters/si_c110_00_s.webp",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_ef_jp_sora_amamiya"
+      ]
+    },
     "isNpc": false,
     "names": {
       "jp": "",
@@ -558,7 +570,11 @@
     "nameNative": "",
     "gender": "female",
     "photo": "https://static.dotgg.gg/nikke/characters/si_c202_00_s.webp",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_ap_jp_ayane_sakura"
+      ]
+    },
     "isNpc": false,
     "names": {
       "jp": "",
@@ -600,7 +616,11 @@
     "nameNative": "",
     "gender": "female",
     "photo": "https://static.dotgg.gg/nikke/characters/si_c101_00_s.webp",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_pp_jp_sumire_uesaka"
+      ]
+    },
     "isNpc": false,
     "names": {
       "jp": "",
@@ -628,7 +648,11 @@
     "nameNative": "",
     "gender": "female",
     "photo": "https://static.dotgg.gg/nikke/characters/si_c850_00_s.webp",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_ef_jp_asami_seto"
+      ]
+    },
     "isNpc": false,
     "names": {
       "jp": "",
@@ -786,7 +810,11 @@
     "nameNative": "",
     "gender": "female",
     "photo": "https://static.dotgg.gg/nikke/characters/si_c210_00_s.webp",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_pp_jp_sumire_uesaka"
+      ]
+    },
     "isNpc": false,
     "names": {
       "jp": "",
@@ -814,7 +842,11 @@
     "nameNative": "",
     "gender": "female",
     "photo": "https://static.dotgg.gg/nikke/characters/si_c242_00_s.webp",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_ef_jp_haruka_shiraishi"
+      ]
+    },
     "isNpc": false,
     "names": {
       "jp": "",
@@ -1010,7 +1042,11 @@
     "nameNative": "",
     "gender": "female",
     "photo": "https://static.dotgg.gg/nikke/characters/si_c150_00_s.webp",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_ap_jp_ayane_sakura"
+      ]
+    },
     "isNpc": false,
     "names": {
       "jp": "",
@@ -1070,7 +1106,11 @@
     "nameNative": "",
     "gender": "female",
     "photo": "https://static.dotgg.gg/nikke/characters/si_c100_00_s.webp",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_nte_jp_ai_kakuma"
+      ]
+    },
     "isNpc": false,
     "names": {
       "jp": "",
@@ -1152,7 +1192,11 @@
     "nameNative": "",
     "gender": "female",
     "photo": "https://static.dotgg.gg/nikke/characters/si_c190_00_s.webp",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_nte_jp_ai_kakuma"
+      ]
+    },
     "isNpc": false,
     "names": {
       "jp": "",
@@ -1166,7 +1210,11 @@
     "nameNative": "",
     "gender": "female",
     "photo": "https://static.dotgg.gg/nikke/characters/si_c194_00_s.webp",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_nte_jp_ai_kakuma"
+      ]
+    },
     "isNpc": false,
     "names": {
       "jp": "",
@@ -1340,7 +1388,11 @@
     "nameNative": "",
     "gender": "female",
     "photo": "https://static.dotgg.gg/nikke/characters/si_c102_00_s.webp",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_ef_jp_sora_amamiya"
+      ]
+    },
     "isNpc": false,
     "names": {
       "jp": "",
@@ -1552,7 +1604,11 @@
     "nameNative": "",
     "gender": "female",
     "photo": "https://static.dotgg.gg/nikke/characters/si_c261_00_s.webp",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_ap_jp_hitomi_nabatame"
+      ]
+    },
     "isNpc": false,
     "names": {
       "jp": "",
@@ -1966,7 +2022,11 @@
     "nameNative": "",
     "gender": "female",
     "photo": "https://static.dotgg.gg/nikke/characters/si_c200_00_s.webp",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_ef_jp_haruka_shiraishi"
+      ]
+    },
     "isNpc": false,
     "names": {
       "jp": "",
@@ -1980,7 +2040,11 @@
     "nameNative": "",
     "gender": "female",
     "photo": "https://static.dotgg.gg/nikke/characters/si_c203_00_s.webp",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_ef_jp_haruka_shiraishi"
+      ]
+    },
     "isNpc": false,
     "names": {
       "jp": "",
@@ -2564,7 +2628,11 @@
     "nameNative": "",
     "gender": "female",
     "photo": "https://static.dotgg.gg/nikke/characters/si_c862_00_s.webp",
-    "voices": {},
+    "voices": {
+      "JP": [
+        "a_pp_jp_misaki_kuno"
+      ]
+    },
     "isNpc": false,
     "names": {
       "jp": "",
