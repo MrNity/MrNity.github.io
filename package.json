@@ -4,8 +4,9 @@
   "description": "Monorepo for MrNity GitHub Pages projects",
   "scripts": {
     "deploy:sleeptracker": "node deploy-local.js",
-    "build:sleeptracker": "cd dev/sleep-tracker && npm run build",
-    "build:tasks": "npm --prefix dev/CheckTasks run build -- --outDir ../../everydaytasks --emptyOutDir && npm run offline",
+    "build:sleeptracker": "npm --prefix dev/sleep-tracker run build && node prepare-offline.cjs --apps",
+    "build:sync": "npm --prefix dev/sleep-tracker run build && npm run build:tasks",
+    "build:tasks": "npm --prefix dev/CheckTasks run build -- --outDir ../../everydaytasks --emptyOutDir && node prepare-offline.cjs --apps",
     "offline": "node prepare-offline.cjs"
   },
   "repository": {

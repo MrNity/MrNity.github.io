@@ -1,4 +1,6 @@
-importScripts('/offline-files.js')
+const release = new URL(self.location.href).searchParams.get('v')
+const releaseQuery = release ? '?v=' + encodeURIComponent(release) : ''
+importScripts('/offline-files.js' + releaseQuery)
 
 const prefix = 'mrnity-pages-'
 const cacheName = prefix + VERSION
@@ -18,9 +20,10 @@ const core = root
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
     const cache = await caches.open(cacheName)
-    await cache.addAll(core.map(file => new Request(file, {
-      cache: file.includes('/assets/') ? 'default' : 'no-cache'
-    })))
+    await Promise.all(core.map(async path => {
+      const response = await load(cache, path)
+      if (!response.ok || !(await cache.match(path))) throw new Error('Offline file unavailable: ' + path)
+    }))
     await self.skipWaiting()
   })())
 })
@@ -33,7 +36,9 @@ async function load(cache, path) {
   if (cached) return cached
   if (!loading.has(path)) {
     const work = (async () => {
-      const response = await fetch(path, { cache: 'no-cache', signal: AbortSignal.timeout(15000) })
+      // Give mutable URLs the same release ID as the manifest, even behind a CDN.
+      const versioned = path.endsWith('.html') || path === '/offline.js' || path.startsWith('/shared/')
+      const response = await fetch(versioned ? path + releaseQuery : path, { cache: 'no-cache', signal: AbortSignal.timeout(15000) })
       if (response.ok) await cache.put(path, response.clone()).catch(() => {})
       return response
     })()
@@ -108,6 +113,7 @@ self.addEventListener('fetch', event => {
   const url = new URL(request.url)
   if (url.origin !== self.location.origin) return
   let path = url.pathname
+  if (path === '/offline.js' && url.searchParams.has('v') && url.searchParams.get('v') !== release) return
   if (request.mode === 'navigate') {
     if (/^\/everydaytasks\/(manage|settings)(\/index\.html|\/)?$/.test(path)) {
       path = tasks + 'index.html'
@@ -121,6 +127,17 @@ self.addEventListener('fetch', event => {
   if (paths.has(path)) {
     event.respondWith((async () => {
       try {
+        // A cached entry page would keep registering its old worker forever.
+        // Discover the latest build online, keeping the complete offline copy intact.
+        const entry = ['/index.html', '/sleeptracker/index.html', '/everydaytasks/index.html'].includes(path)
+        if (root && entry && request.mode === 'navigate' && self.navigator.onLine) {
+          try {
+            const response = await fetch(path + '?check=' + Math.floor(Date.now() / 60000), {
+              cache: 'no-store', signal: AbortSignal.timeout(3000)
+            })
+            if (response.ok && response.headers.get('content-type')?.includes('text/html')) return response
+          } catch { /* Fall back to the installed release. */ }
+        }
         return await load(await caches.open(cacheName), path)
       } catch {
         for (const key of await caches.keys()) {

@@ -1,5 +1,5 @@
 // The UID is a private bearer credential. A device ID only distinguishes browsers.
-const api = import.meta.env?.DEV ? '/v1/' : 'https://api.nyanpa.su/v1/'
+export const apiBase = import.meta.env?.DEV ? '/v1/' : 'https://api.nyanpa.su/v1/'
 const uidKey = 'nyanpasu-uid'
 const sleepKey = 'sleep-tracker-user-uid'
 const deviceKey = 'nyanpasu-device'
@@ -22,11 +22,18 @@ export function isValidUID(uid) {
 
 export function getUserUID() {
   const stored = localStorage.getItem(uidKey)
-  if (isValidUID(stored)) return stored
   const previous = localStorage.getItem(sleepKey)
-  const uid = isValidUID(previous) ? previous : Math.floor(Date.now() / 1000) + '_' + randomId() + '_01'
-  localStorage.setItem(uidKey, uid)
-  localStorage.setItem(sleepKey, uid)
+  const uid = isValidUID(stored) ? stored : isValidUID(previous) ? previous
+    : Math.floor(Date.now() / 1000) + '_' + randomId() + '_01'
+  if (stored !== uid) localStorage.setItem(uidKey, uid)
+  if (previous !== uid) {
+    // Older builds read only the Sleep Tracker key. Preserve access to a conflicting profile.
+    if (isValidUID(previous)) {
+      localStorage.setItem('nyanpasu-previous', previous)
+      localStorage.setItem('sleep-tracker-cloud-save-enabled', 'false')
+    }
+    localStorage.setItem(sleepKey, uid)
+  }
   return uid
 }
 
@@ -36,7 +43,7 @@ export function accountRequest(path, method, data, uid = getUserUID()) {
 
 async function request(path, method, data, uid, optional = false) {
   if (!isValidUID(uid)) throw new Error('Проверьте формат UID.')
-  const response = await fetch(api + path, {
+  const response = await fetch(apiBase + path, {
     method, redirect: 'error', cache: 'no-store', signal: AbortSignal.timeout(12000),
     headers: { Authorization: 'Bearer ' + uid, 'Content-Type': 'application/json' },
     body: JSON.stringify(data)
@@ -64,12 +71,18 @@ export async function register(project, uid = getUserUID()) {
 }
 
 export function initProject(project) {
+  const active = getUserUID()
   const sync = () => register(project).catch(() => { /* Keep the same UID offline. */ })
   void sync()
   window.addEventListener('online', sync)
+  const checkProfile = () => {
+    const current = localStorage.getItem(uidKey)
+    if (current && current !== active) location.reload()
+  }
   window.addEventListener('storage', event => {
-    if (event.key === uidKey && event.oldValue && event.oldValue !== event.newValue) location.reload()
+    if (event.key === uidKey) checkProfile()
   })
+  window.addEventListener('pageshow', checkProfile)
 }
 
 function readLocal() {

@@ -5,12 +5,17 @@ function offlineStatus(state) {
 
 if ('serviceWorker' in navigator) {
   const workers = navigator.serviceWorker
+  const release = new URL(document.currentScript.src).searchParams.get('v')
+  const script = release ? '/sw.js?v=' + encodeURIComponent(release) : '/sw.js'
   function prepare() {
     workers.controller?.postMessage('prepare-offline')
   }
   function register() {
     prepare()
-    workers.register('/sw.js', { updateViaCache: 'none' })
+    // An unversioned page must not downgrade an existing root worker.
+    const registration = release ? workers.register(script, { updateViaCache: 'none' })
+      : workers.getRegistration('/').then(current => current || workers.register(script, { updateViaCache: 'none' }))
+    registration
       .then(reg => {
         reg.active?.postMessage('prepare-offline')
         const worker = reg.installing
