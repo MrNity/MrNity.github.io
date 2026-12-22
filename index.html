@@ -15,7 +15,7 @@
     rel="stylesheet">
   <link rel="stylesheet" href="styles/common.css">
   <script type="module" src="/shared/profile.js"></script>
-  <script defer src="/offline.js?v=d55201c707112c73"></script>
+  <script defer src="/offline.js?v=a75895415914b646"></script>
 </head>
 
 <body>
@@ -45,6 +45,7 @@
       <form id="profile-form">
         <fieldset id="profile-fields" disabled>
           <label>Имя для отображения<input id="profile-name" required maxlength="64" autocomplete="nickname"></label>
+          <label>Логин Discord · необязательно<input id="profile-discord" placeholder="@username" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="33" pattern="@?(?!.*[.][.])[a-zA-Z0-9_.]{2,32}" title="От 2 до 32 латинских букв, цифр, точек или подчёркиваний. Две точки подряд недопустимы."></label>
           <label>Chat ID Telegram · необязательно<input id="profile-chat" placeholder="Например, 123456789" pattern="-?[1-9][0-9]{0,19}" maxlength="21"></label>
           <button class="primary">Сохранить профиль</button>
         </fieldset>
@@ -68,7 +69,7 @@
       </details>
       <details>
         <summary>Копии проектов</summary>
-        <p>Данные сна и ежедневника можно сохранить и загрузить в настройках каждого приложения.</p>
+        <p>Трекер сна, ежедневник и калькулятор цен используют общий UID. В калькуляторе автоматически сохраняются корзина, выбранная игра и период графика.</p>
         <p>Здесь можно перенести настройки и отметки календаря и фильтры БД сейю.</p>
         <div class="profile-row">
           <button id="prefs-save">Сохранить</button><button id="prefs-load">Восстановить</button>

@@ -1,5 +1,30 @@
 // The UID is a private bearer credential. A device ID only distinguishes browsers.
 export const apiBase = import.meta.env?.DEV ? '/v1/' : 'https://api.nyanpa.su/v1/'
+// Use a stable device type. Rotating a phone or resizing a desktop tab
+// should not switch its cloud settings.
+const browser = globalThis.navigator
+const mobile = browser?.userAgentData?.mobile || /Android|iPhone|iPad|iPod|Mobile/i.test(browser?.userAgent || '') ||
+  (browser?.maxTouchPoints > 1 && (browser.platform === 'MacIntel' ||
+    globalThis.matchMedia?.('(pointer: coarse) and (hover: none)')?.matches))
+export const sleepDevice = mobile ? 'mobile' : 'desktop'
+export const sleepPath = 'sleep-tracker/backup?device=' + sleepDevice
+
+// Treat backups without a device tag as desktop exports.
+export function sleepSnapshot(backup) {
+  const values = { ...backup.data }
+  if ((backup.device || 'desktop') !== sleepDevice) {
+    delete values['theme-config']
+    delete values['theme-preference']
+    if (values['clock-settings']) {
+      const clock = JSON.parse(values['clock-settings'])
+      values['clock-settings'] = JSON.stringify({
+        twelveHour: clock.twelveHour, seconds: clock.seconds, milliseconds: clock.milliseconds
+      })
+    }
+  }
+  return values
+}
+
 const uidKey = 'nyanpasu-uid'
 const sleepKey = 'sleep-tracker-user-uid'
 const deviceKey = 'nyanpasu-device'
@@ -7,9 +32,9 @@ const oldTaskKey = 'checktasks-backup-key'
 export const preferenceKeys = ['game-calendar:preferences:v1', 'game-calendar:completed:v1', 'voiceovers-filters']
 const sleepFields = ['data', 'theme-config', 'theme-preference', 'last-viewed', 'clock-settings']
 const localKeys = [
-  'nyanpasu-legacy-task-key', 'nityflow-tasks', 'nityflow-tasks-backup', 'checktasks-autosave', 'checktasks-pending', oldTaskKey,
-  ...sleepFields.map(name => 'sleep-tracker-' + name), 'sleep-tracker-cloud-save-enabled',
-  ...preferenceKeys
+  'nyanpasu-legacy-task-key', 'nityflow-tasks', 'nityflow-tasks-backup', 'checktasks-autosave', 'checktasks-pending', 'checktasks-sync-base', oldTaskKey,
+  ...sleepFields.map(name => 'sleep-tracker-' + name), 'sleep-tracker-cloud-save-enabled', 'sleep-tracker-visual-device',
+  'rate-chart-days', ...preferenceKeys
 ]
 
 function randomId() {
@@ -39,6 +64,10 @@ export function getUserUID() {
 
 export function accountRequest(path, method, data, uid = getUserUID()) {
   return request('users/' + path, method, data, uid)
+}
+
+export function pricesRequest(uid, changes) {
+  return request('prices/backup', changes ? 'PATCH' : 'GET', changes, uid)
 }
 
 async function request(path, method, data, uid, optional = false) {
@@ -73,7 +102,7 @@ export async function register(project, uid = getUserUID()) {
 export function initProject(project) {
   const active = getUserUID()
   const sync = () => register(project).catch(() => { /* Keep the same UID offline. */ })
-  void sync()
+  const registration = sync()
   window.addEventListener('online', sync)
   const checkProfile = () => {
     const current = localStorage.getItem(uidKey)
@@ -83,6 +112,7 @@ export function initProject(project) {
     if (event.key === uidKey) checkProfile()
   })
   window.addEventListener('pageshow', checkProfile)
+  return registration
 }
 
 function readLocal() {
@@ -106,16 +136,21 @@ export async function switchProfile(uid, project) {
     // Read all copies before changing any local data. Older profiles may only have a sleep backup.
     const read = path => request(path, 'GET', undefined, uid, true)
     const [user, sleep, tasks, preferences] = await Promise.all([
-      read('users/me'), read('sleep-tracker/backup'), read('checktasks/backup'), read('users/preferences')
+      read('users/me'), read(sleepPath), read('checktasks/backup'), read('users/preferences')
     ])
     if (!user && !sleep && !tasks) throw new Error('Профиль не найден. Проверьте UID.')
     if (sleep) {
+      const snapshot = sleepSnapshot(sleep)
+      next['sleep-tracker-visual-device'] = sleepDevice
       for (const field of sleepFields) {
-        const value = sleep.data[field]
+        const value = snapshot[field]
         if (typeof value === 'string') next['sleep-tracker-' + field] = value
       }
     }
-    if (tasks && Array.isArray(tasks.tasks)) next['nityflow-tasks'] = JSON.stringify(tasks)
+    if (tasks && Array.isArray(tasks.tasks)) {
+      next['nityflow-tasks'] = JSON.stringify(tasks)
+      next['checktasks-sync-base'] = JSON.stringify(tasks.tasks)
+    }
     for (const key of preferenceKeys) if (typeof preferences?.[key] === 'string') next[key] = preferences[key]
   }
   await register(project, uid)

@@ -5,6 +5,7 @@ const dialog = el('profile')
 const uid = getUserUID()
 const name = el('profile-name')
 const chat = el('profile-chat')
+const discord = el('profile-discord')
 const status = el('profile-status')
 const previous = localStorage.getItem('nyanpasu-previous')
 el('profile-uid').value = uid
@@ -20,6 +21,7 @@ dialog.onclose = () => {
 function show(user) {
   name.value = user.username
   chat.value = user.telegramChatId || ''
+  discord.value = user.discordUsername || ''
   el('profile-label').textContent = user.username
   el('profile-devices').textContent = 'Браузеров в профиле — ' + user.deviceCount
   el('profile-fields').disabled = false
@@ -62,7 +64,11 @@ el('profile-copy').onclick = async () => {
 el('profile-form').onsubmit = event => {
   event.preventDefault()
   void run(async () => {
-    show(await accountRequest('me', 'PATCH', { username: name.value.trim(), telegramChatId: chat.value.trim() || null }))
+    show(await accountRequest('me', 'PATCH', {
+      username: name.value.trim(),
+      discordUsername: discord.value.trim() || null,
+      telegramChatId: chat.value.trim() || null
+    }))
     return 'Изменения сохранены'
   })
 }

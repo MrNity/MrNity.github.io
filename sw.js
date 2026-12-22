@@ -133,7 +133,7 @@ self.addEventListener('fetch', event => {
         if (root && entry && request.mode === 'navigate' && self.navigator.onLine) {
           try {
             const response = await fetch(path + '?check=' + Math.floor(Date.now() / 60000), {
-              cache: 'no-store', signal: AbortSignal.timeout(3000)
+              cache: 'no-store', signal: AbortSignal.timeout(path === '/index.html' ? 3000 : 1200)
             })
             if (response.ok && response.headers.get('content-type')?.includes('text/html')) return response
           } catch { /* Fall back to the installed release. */ }

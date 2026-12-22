@@ -5,7 +5,8 @@
   "scripts": {
     "deploy:sleeptracker": "node deploy-local.js",
     "build:sleeptracker": "npm --prefix dev/sleep-tracker run build && node prepare-offline.cjs --apps",
-    "build:sync": "npm --prefix dev/sleep-tracker run build && npm run build:tasks",
+    "build:prices": "npm --prefix dev/prices run build",
+    "build:sync": "npm --prefix dev/sleep-tracker run build && npm run build:prices && npm run build:tasks",
     "build:tasks": "npm --prefix dev/CheckTasks run build -- --outDir ../../everydaytasks --emptyOutDir && node prepare-offline.cjs --apps",
     "offline": "node prepare-offline.cjs"
   },
