@@ -221,5 +221,48 @@
         "kind": "maximum"
       }
     ]
+  },
+  {
+    "id": "475",
+    "title": "Мрачный натиск",
+    "typeId": "endgame",
+    "description": "Удивительная флуктуация артерий земли появилась вновь, на этот раз в Солёных землях Ли Юэ. Остановить её беспорядки можно, только пройдя испытание подземелья и победив сильных врагов. Конечно, там, где подстерегает опасность, сокрыты и необыкновенные сокровища...",
+    "start": {
+      "server": "2026-12-23T10:00:00"
+    },
+    "end": {
+      "server": "2027-01-26T03:59:59"
+    },
+    "sourceUrl": "",
+    "rewards": [
+      {
+        "rewardId": "gems",
+        "amount": 450,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-105006",
+        "amount": 3,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-341002",
+        "amount": 1,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-341001",
+        "amount": 1,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-104003",
+        "amount": null
+      },
+      {
+        "rewardId": "mora",
+        "amount": null
+      }
+    ]
   }
 ]

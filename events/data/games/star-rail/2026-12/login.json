@@ -19,5 +19,30 @@
       }
     ],
     "sourceUrl": ""
+  },
+  {
+    "id": "305",
+    "title": "Подарок кометы",
+    "typeId": "login",
+    "version": "4.8",
+    "description": "",
+    "start": {
+      "iso": "2026-12-22T03:00:00Z"
+    },
+    "end": {
+      "server": "2027-01-31T03:59:59"
+    },
+    "sourceUrl": "",
+    "rewards": [
+      {
+        "rewardId": "pass",
+        "amount": 10,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-251006",
+        "amount": null
+      }
+    ]
   }
 ]

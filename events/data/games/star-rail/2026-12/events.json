@@ -203,5 +203,60 @@
     "version": "4.7",
     "description": "Во время события получайте вдвое больше наград за прохождение испытаний Пещеры коррозии.",
     "sourceUrl": ""
+  },
+  {
+    "id": "306",
+    "title": "Грёзы Двумернии",
+    "typeId": "event",
+    "version": "4.8",
+    "description": "Отпуск, который должен был стать безмятежным, обернулся нежданным бедствием: эфемеры захлестнули утопию, а путницы из дальних краёв и их эн-некающие товарищи случайно угодили на вышедшую из-под контроля сцену. Вот-вот зазвучит симфония, соединяющая миры...",
+    "start": {
+      "iso": "2026-12-21T03:00:00Z"
+    },
+    "end": {
+      "iso": "2027-01-31T19:59:59Z"
+    },
+    "sourceUrl": "",
+    "rewards": [
+      {
+        "rewardId": "gems",
+        "amount": 1360,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-236",
+        "amount": 1,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-241",
+        "amount": 2,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-227023",
+        "amount": null
+      },
+      {
+        "rewardId": "item-213",
+        "amount": null
+      },
+      {
+        "rewardId": "item-223",
+        "amount": null
+      },
+      {
+        "rewardId": "item-233",
+        "amount": null
+      },
+      {
+        "rewardId": "item-110112",
+        "amount": null
+      },
+      {
+        "rewardId": "credit",
+        "amount": null
+      }
+    ]
   }
 ]

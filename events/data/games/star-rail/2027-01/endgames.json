@@ -1,0 +1,102 @@
+[
+  {
+    "id": "2029",
+    "title": "Чистый вымысел · Разрисованное царство смертных",
+    "typeId": "endgame",
+    "description": "",
+    "start": {
+      "server": "2027-01-11T04:00:00"
+    },
+    "end": {
+      "server": "2027-02-22T04:00:00"
+    },
+    "sourceUrl": "",
+    "rewards": [
+      {
+        "rewardId": "gems",
+        "amount": 900,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-262",
+        "amount": 600,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-213",
+        "amount": 24,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-223",
+        "amount": 12,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-233",
+        "amount": 24,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-261",
+        "amount": 96,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "credit",
+        "amount": 360000,
+        "kind": "maximum"
+      }
+    ]
+  },
+  {
+    "id": "1038",
+    "title": "Зал забвения · Лотос мира иного",
+    "typeId": "endgame",
+    "description": "",
+    "start": {
+      "server": "2027-01-25T04:00:00"
+    },
+    "end": {
+      "server": "2027-03-08T04:00:00"
+    },
+    "sourceUrl": "",
+    "rewards": [
+      {
+        "rewardId": "gems",
+        "amount": 900,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-262",
+        "amount": 600,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-213",
+        "amount": 24,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-223",
+        "amount": 12,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-233",
+        "amount": 24,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "item-261",
+        "amount": 96,
+        "kind": "maximum"
+      },
+      {
+        "rewardId": "credit",
+        "amount": 360000,
+        "kind": "maximum"
+      }
+    ]
+  }
+]
