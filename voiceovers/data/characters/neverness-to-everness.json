@@ -481,7 +481,7 @@
     "nameRu": "Аурелия",
     "nameNative": "",
     "gender": "female",
-    "photo": "",
+    "photo": "data/images/chars/nte/9780736f-d3d7-4f7c-bc73-c95d33d82f7e.webp",
     "voices": {
       "JP": [
         "a_ef_jp_karin_takahashi"
@@ -519,7 +519,7 @@
     "nameRu": "Ница",
     "nameNative": "",
     "gender": "female",
-    "photo": "",
+    "photo": "data/images/chars/nte/b3e76dbb-069a-4340-90ce-98f90cc01754.webp",
     "isNpc": false,
     "voices": {
       "JP": [
@@ -538,7 +538,7 @@
     "nameRu": "Элли",
     "nameNative": "",
     "gender": "female",
-    "photo": "",
+    "photo": "data/images/chars/nte/e1e0eabf-04db-4bdc-9b1f-a36c6f7cd612.webp",
     "isNpc": false,
     "voices": {
       "JP": [
