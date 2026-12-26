@@ -14,8 +14,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="styles/common.css">
-  <script type="module" src="/shared/profile.js"></script>
-  <script defer src="/offline.js?v=a75895415914b646"></script>
+  <script type="module" src="/shared/profile.js?v=hub2"></script>
+  <script defer src="/offline.js?v=e7ed19d77d8f42d8"></script>
 </head>
 
 <body>
@@ -50,6 +50,16 @@
           <button class="primary">Сохранить профиль</button>
         </fieldset>
       </form>
+      <details id="hub-pair">
+        <summary>Подключить Nyanpasu.Hub</summary>
+        <p>Проверь имя и контакты. Перед выдачей кода сайт сохранит изменения. Вставь код в разделе «Профиль» приложения в течение пяти минут.</p>
+        <p>Код даёт доступ к профилю, его UID и истории. Никому его не передавай.</p>
+        <div class="profile-row">
+          <button type="button" id="hub-issue" disabled>Сохранить и получить код</button>
+          <button type="button" id="hub-copy" disabled>Скопировать код</button>
+        </div>
+        <input id="hub-code" readonly hidden aria-label="Одноразовый код Hub" autocomplete="off">
+      </details>
       <section>
         <h3>Единый UID</h3>
         <p>Это ключ ко всем копиям. Храните его в секрете. Для переноса откройте профиль на другом устройстве и вставьте UID.</p>
@@ -114,7 +124,7 @@
 
       <a href="/sleeptracker" class="project-card">
         <div class="project-icon sleeptracker-icon">😴</div>
-        <h2 class="project-title">Трекер сна</h2>
+        <h2 class="project-title">Сон</h2>
         <p class="project-description">
           Приложение для отслеживания качества и продолжительности сна. Ведите дневник сна,
           анализируйте паттерны и получайте рекомендации для улучшения режима отдыха.
@@ -127,6 +137,14 @@
         <p class="project-description">
           Математически точный анализ удачи в гача-играх. Рассчитывает уровень везения для Genshin Impact, HSR, ZZZ и
           Wuthering Waves.
+        </p>
+      </a>
+
+      <a href="/tracker" class="project-card">
+        <div class="project-icon luckiness-icon">🎮</div>
+        <h2 class="project-title">Трекер круток</h2>
+        <p class="project-description">
+          Единый трекер игровых круток для Genshin Impact, HSR, ZZZ, WuWa, NTE и Silver Palace.
         </p>
       </a>
 
