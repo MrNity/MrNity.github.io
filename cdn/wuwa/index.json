@@ -1,0 +1,630 @@
+{
+  "game": "wuwa",
+  "source": "https://ww.nanoka.cc/character",
+  "version": "4.0",
+  "characters": [
+    {
+      "id": "1102",
+      "name": "Sanhua",
+      "media": [
+        "avatar/sanhua.webp",
+        "splash/sanhua.webp",
+        "portrait/sanhua.webp",
+        "portrait/sanhua-81011102.webp",
+        "costume/sanhua-81011102.webp"
+      ]
+    },
+    {
+      "id": "1103",
+      "name": "Baizhi",
+      "media": [
+        "avatar/baizhi.webp",
+        "splash/baizhi.webp",
+        "portrait/baizhi.webp"
+      ]
+    },
+    {
+      "id": "1104",
+      "name": "Lingyang",
+      "media": [
+        "avatar/lingyang.webp",
+        "splash/lingyang.webp",
+        "portrait/lingyang.webp"
+      ]
+    },
+    {
+      "id": "1105",
+      "name": "Zhezhi",
+      "media": [
+        "avatar/zhezhi.webp",
+        "splash/zhezhi.webp",
+        "portrait/zhezhi.webp"
+      ]
+    },
+    {
+      "id": "1106",
+      "name": "Youhu",
+      "media": [
+        "avatar/youhu.webp",
+        "splash/youhu.webp",
+        "portrait/youhu.webp"
+      ]
+    },
+    {
+      "id": "1107",
+      "name": "Carlotta",
+      "media": [
+        "avatar/carlotta.webp",
+        "splash/carlotta.webp",
+        "portrait/carlotta.webp",
+        "costume/carlotta-81011107.webp"
+      ]
+    },
+    {
+      "id": "1108",
+      "name": "Hiyuki",
+      "media": [
+        "avatar/hiyuki.webp",
+        "splash/hiyuki.webp",
+        "portrait/hiyuki.webp",
+        "costume/hiyuki-81011108.webp"
+      ]
+    },
+    {
+      "id": "1109",
+      "name": "Lucilla",
+      "media": [
+        "avatar/lucilla.webp",
+        "splash/lucilla.webp",
+        "portrait/lucilla.webp"
+      ]
+    },
+    {
+      "id": "1110",
+      "name": "Suisui",
+      "media": [
+        "avatar/suisui.webp",
+        "splash/suisui.webp",
+        "portrait/suisui.webp"
+      ]
+    },
+    {
+      "id": "1202",
+      "name": "Chixia",
+      "media": [
+        "avatar/chixia.webp",
+        "splash/chixia.webp",
+        "portrait/chixia.webp"
+      ]
+    },
+    {
+      "id": "1203",
+      "name": "Encore",
+      "media": [
+        "avatar/encore.webp",
+        "splash/encore.webp",
+        "portrait/encore.webp"
+      ]
+    },
+    {
+      "id": "1204",
+      "name": "Mortefi",
+      "media": [
+        "avatar/mortefi.webp",
+        "splash/mortefi.webp",
+        "portrait/mortefi.webp"
+      ]
+    },
+    {
+      "id": "1205",
+      "name": "Changli",
+      "media": [
+        "avatar/changli.webp",
+        "splash/changli.webp",
+        "portrait/changli.webp",
+        "costume/changli-81011205.webp"
+      ]
+    },
+    {
+      "id": "1206",
+      "name": "Brant",
+      "media": [
+        "avatar/brant.webp",
+        "splash/brant.webp",
+        "portrait/brant.webp"
+      ]
+    },
+    {
+      "id": "1207",
+      "name": "Lupa",
+      "media": [
+        "avatar/lupa.webp",
+        "splash/lupa.webp",
+        "portrait/lupa.webp"
+      ]
+    },
+    {
+      "id": "1208",
+      "name": "Galbrena",
+      "media": [
+        "avatar/galbrena.webp",
+        "splash/galbrena.webp",
+        "portrait/galbrena.webp"
+      ]
+    },
+    {
+      "id": "1209",
+      "name": "Mornye",
+      "media": [
+        "avatar/mornye.webp",
+        "splash/mornye.webp",
+        "portrait/mornye.webp",
+        "costume/mornye-81011209.webp"
+      ]
+    },
+    {
+      "id": "1210",
+      "name": "Aemeath",
+      "media": [
+        "avatar/aemeath.webp",
+        "splash/aemeath.webp",
+        "portrait/aemeath.webp"
+      ]
+    },
+    {
+      "id": "1211",
+      "name": "Denia",
+      "media": [
+        "avatar/denia.webp",
+        "splash/denia.webp",
+        "portrait/denia.webp"
+      ]
+    },
+    {
+      "id": "1212",
+      "name": "Jingran",
+      "media": [
+        "avatar/jingran.webp",
+        "splash/jingran.webp",
+        "portrait/jingran.webp"
+      ]
+    },
+    {
+      "id": "1213",
+      "name": "Anna",
+      "media": [
+        "avatar/anna.webp",
+        "splash/anna.webp",
+        "portrait/anna.webp"
+      ]
+    },
+    {
+      "id": "1301",
+      "name": "Calcharo",
+      "media": [
+        "avatar/calcharo.webp",
+        "splash/calcharo.webp",
+        "portrait/calcharo.webp"
+      ]
+    },
+    {
+      "id": "1302",
+      "name": "Yinlin",
+      "media": [
+        "avatar/yinlin.webp",
+        "splash/yinlin.webp",
+        "portrait/yinlin.webp"
+      ]
+    },
+    {
+      "id": "1303",
+      "name": "Yuanwu",
+      "media": [
+        "avatar/yuanwu.webp",
+        "splash/yuanwu.webp",
+        "portrait/yuanwu.webp"
+      ]
+    },
+    {
+      "id": "1304",
+      "name": "Jinhsi",
+      "media": [
+        "avatar/jinhsi.webp",
+        "splash/jinhsi.webp",
+        "portrait/jinhsi.webp",
+        "portrait/jinhsi-81011304.webp",
+        "costume/jinhsi-81011304.webp"
+      ]
+    },
+    {
+      "id": "1305",
+      "name": "Xiangli Yao",
+      "media": [
+        "avatar/xiangli-yao.webp",
+        "splash/xiangli-yao.webp",
+        "portrait/xiangli-yao.webp"
+      ]
+    },
+    {
+      "id": "1306",
+      "name": "Augusta",
+      "media": [
+        "avatar/augusta.webp",
+        "splash/augusta.webp",
+        "portrait/augusta.webp"
+      ]
+    },
+    {
+      "id": "1307",
+      "name": "Buling",
+      "media": [
+        "avatar/buling.webp",
+        "splash/buling.webp",
+        "portrait/buling.webp"
+      ]
+    },
+    {
+      "id": "1308",
+      "name": "Rebecca",
+      "media": [
+        "avatar/rebecca.webp",
+        "splash/rebecca.webp",
+        "portrait/rebecca.webp"
+      ]
+    },
+    {
+      "id": "1309",
+      "name": "Rover (male)",
+      "media": [
+        "avatar/rover-male.webp",
+        "splash/rover-male.webp",
+        "portrait/rover-male.webp",
+        "portrait/rover-male-81011309.webp",
+        "costume/rover-male-81011309.webp"
+      ]
+    },
+    {
+      "id": "1310",
+      "name": "Rover (female)",
+      "media": [
+        "avatar/rover-female.webp",
+        "splash/rover-female.webp",
+        "portrait/rover-female.webp",
+        "costume/rover-female-81011310.webp"
+      ]
+    },
+    {
+      "id": "1311",
+      "name": "Hsin",
+      "media": [
+        "avatar/hsin.webp",
+        "splash/hsin.webp",
+        "portrait/hsin.webp"
+      ]
+    },
+    {
+      "id": "1312",
+      "name": "Suoming",
+      "media": [
+        "avatar/suoming.webp",
+        "splash/suoming.webp",
+        "portrait/suoming.webp"
+      ]
+    },
+    {
+      "id": "1402",
+      "name": "Yangyang",
+      "media": [
+        "avatar/yangyang.webp",
+        "splash/yangyang.webp",
+        "portrait/yangyang.webp"
+      ]
+    },
+    {
+      "id": "1403",
+      "name": "Aalto",
+      "media": [
+        "avatar/aalto.webp",
+        "splash/aalto.webp",
+        "portrait/aalto.webp"
+      ]
+    },
+    {
+      "id": "1404",
+      "name": "Jiyan",
+      "media": [
+        "avatar/jiyan.webp",
+        "splash/jiyan.webp",
+        "portrait/jiyan.webp"
+      ]
+    },
+    {
+      "id": "1405",
+      "name": "Jianxin",
+      "media": [
+        "avatar/jianxin.webp",
+        "splash/jianxin.webp",
+        "portrait/jianxin.webp"
+      ]
+    },
+    {
+      "id": "1406",
+      "name": "Rover (male)",
+      "media": [
+        "avatar/rover-male.webp",
+        "splash/rover-male.webp",
+        "portrait/rover-male-81011309.webp",
+        "costume/rover-male-81011309.webp"
+      ]
+    },
+    {
+      "id": "1407",
+      "name": "Ciaccona",
+      "media": [
+        "avatar/ciaccona.webp",
+        "splash/ciaccona.webp",
+        "portrait/ciaccona.webp"
+      ]
+    },
+    {
+      "id": "1408",
+      "name": "Rover (female)",
+      "media": [
+        "avatar/rover-female.webp",
+        "splash/rover-female.webp",
+        "portrait/rover-female.webp",
+        "costume/rover-female-81011310.webp"
+      ]
+    },
+    {
+      "id": "1409",
+      "name": "Cartethyia",
+      "media": [
+        "avatar/cartethyia.webp",
+        "splash/cartethyia.webp",
+        "portrait/cartethyia.webp"
+      ]
+    },
+    {
+      "id": "1410",
+      "name": "Iuno",
+      "media": [
+        "avatar/iuno.webp",
+        "splash/iuno.webp",
+        "portrait/iuno.webp"
+      ]
+    },
+    {
+      "id": "1411",
+      "name": "Qiuyuan",
+      "media": [
+        "avatar/qiuyuan.webp",
+        "splash/qiuyuan.webp",
+        "portrait/qiuyuan.webp"
+      ]
+    },
+    {
+      "id": "1412",
+      "name": "Sigrika",
+      "media": [
+        "avatar/sigrika.webp",
+        "splash/sigrika.webp",
+        "portrait/sigrika.webp"
+      ]
+    },
+    {
+      "id": "1413",
+      "name": "Qingxiao",
+      "media": [
+        "avatar/qingxiao.webp",
+        "splash/qingxiao.webp",
+        "portrait/qingxiao.webp"
+      ]
+    },
+    {
+      "id": "1501",
+      "name": "Rover (male)",
+      "media": [
+        "avatar/rover-male.webp",
+        "splash/rover-male.webp",
+        "portrait/rover-male-81011309.webp",
+        "costume/rover-male-81011309.webp"
+      ]
+    },
+    {
+      "id": "1502",
+      "name": "Rover (female)",
+      "media": [
+        "avatar/rover-female.webp",
+        "splash/rover-female.webp",
+        "portrait/rover-female.webp",
+        "costume/rover-female-81011310.webp"
+      ]
+    },
+    {
+      "id": "1503",
+      "name": "Verina",
+      "media": [
+        "avatar/verina.webp",
+        "splash/verina.webp",
+        "portrait/verina.webp"
+      ]
+    },
+    {
+      "id": "1504",
+      "name": "Lumi",
+      "media": [
+        "avatar/lumi.webp",
+        "splash/lumi.webp",
+        "portrait/lumi.webp"
+      ]
+    },
+    {
+      "id": "1505",
+      "name": "Shorekeeper",
+      "media": [
+        "avatar/shorekeeper.webp",
+        "splash/shorekeeper.webp",
+        "portrait/shorekeeper.webp"
+      ]
+    },
+    {
+      "id": "1506",
+      "name": "Phoebe",
+      "media": [
+        "avatar/phoebe.webp",
+        "splash/phoebe.webp",
+        "portrait/phoebe.webp"
+      ]
+    },
+    {
+      "id": "1507",
+      "name": "Zani",
+      "media": [
+        "avatar/zani.webp",
+        "splash/zani.webp",
+        "portrait/zani.webp",
+        "costume/zani-81011507.webp"
+      ]
+    },
+    {
+      "id": "1508",
+      "name": "Chisa",
+      "media": [
+        "avatar/chisa.webp",
+        "splash/chisa.webp",
+        "portrait/chisa.webp",
+        "costume/chisa-81011508.webp"
+      ]
+    },
+    {
+      "id": "1509",
+      "name": "Lynae",
+      "media": [
+        "avatar/lynae.webp",
+        "splash/lynae.webp",
+        "portrait/lynae.webp",
+        "costume/lynae-81011509.webp"
+      ]
+    },
+    {
+      "id": "1510",
+      "name": "Luuk Herssen",
+      "media": [
+        "avatar/luuk-herssen.webp",
+        "splash/luuk-herssen.webp",
+        "portrait/luuk-herssen.webp"
+      ]
+    },
+    {
+      "id": "1511",
+      "name": "Lucy",
+      "media": [
+        "avatar/lucy.webp",
+        "splash/lucy.webp",
+        "portrait/lucy.webp"
+      ]
+    },
+    {
+      "id": "1512",
+      "name": "Lily",
+      "media": [
+        "avatar/lily.webp",
+        "splash/lily.webp",
+        "portrait/lily.webp"
+      ]
+    },
+    {
+      "id": "1513",
+      "name": "Lucielle",
+      "media": [
+        "avatar/lucielle.webp",
+        "splash/lucielle.webp",
+        "portrait/lucielle.webp"
+      ]
+    },
+    {
+      "id": "1601",
+      "name": "Taoqi",
+      "media": [
+        "avatar/taoqi.webp",
+        "splash/taoqi.webp",
+        "portrait/taoqi.webp"
+      ]
+    },
+    {
+      "id": "1602",
+      "name": "Danjin",
+      "media": [
+        "avatar/danjin.webp",
+        "splash/danjin.webp",
+        "portrait/danjin.webp"
+      ]
+    },
+    {
+      "id": "1603",
+      "name": "Camellya",
+      "media": [
+        "avatar/camellya.webp",
+        "splash/camellya.webp",
+        "portrait/camellya.webp"
+      ]
+    },
+    {
+      "id": "1604",
+      "name": "Rover (female)",
+      "media": [
+        "avatar/rover-female.webp",
+        "splash/rover-female.webp",
+        "portrait/rover-female.webp",
+        "costume/rover-female-81011310.webp"
+      ]
+    },
+    {
+      "id": "1605",
+      "name": "Rover (male)",
+      "media": [
+        "avatar/rover-male.webp",
+        "splash/rover-male.webp",
+        "portrait/rover-male-81011309.webp",
+        "costume/rover-male-81011309.webp"
+      ]
+    },
+    {
+      "id": "1606",
+      "name": "Roccia",
+      "media": [
+        "avatar/roccia.webp",
+        "splash/roccia.webp",
+        "portrait/roccia.webp"
+      ]
+    },
+    {
+      "id": "1607",
+      "name": "Cantarella",
+      "media": [
+        "avatar/cantarella.webp",
+        "splash/cantarella.webp",
+        "portrait/cantarella.webp"
+      ]
+    },
+    {
+      "id": "1608",
+      "name": "Phrolova",
+      "media": [
+        "avatar/phrolova.webp",
+        "splash/phrolova.webp",
+        "portrait/phrolova.webp"
+      ]
+    },
+    {
+      "id": "1610",
+      "name": "Yangyang: Xuanling",
+      "media": [
+        "avatar/yangyang-xuanling.webp",
+        "splash/yangyang-xuanling.webp",
+        "portrait/yangyang-xuanling.webp"
+      ]
+    }
+  ]
+}

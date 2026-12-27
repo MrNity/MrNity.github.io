@@ -1,0 +1,830 @@
+{
+  "game": "zzz",
+  "source": "https://zzz.nanoka.cc/character",
+  "version": "3.5.3+21449960",
+  "characters": [
+    {
+      "id": "1011",
+      "name": "Anby",
+      "fullName": "Anby Demara",
+      "media": [
+        "avatar/anby.webp",
+        "splash/anby.webp",
+        "general/anby.webp",
+        "select/anby.webp",
+        "inter-knot/anby.webp"
+      ]
+    },
+    {
+      "id": "1021",
+      "name": "Nekomata",
+      "fullName": "Nekomiya Mana",
+      "media": [
+        "avatar/nekomata.webp",
+        "splash/nekomata.webp",
+        "general/nekomata.webp",
+        "select/nekomata.webp",
+        "inter-knot/nekomata.webp"
+      ]
+    },
+    {
+      "id": "1031",
+      "name": "Nicole",
+      "fullName": "Nicole Demara",
+      "media": [
+        "avatar/nicole.webp",
+        "splash/nicole.webp",
+        "general/nicole.webp",
+        "select/nicole.webp",
+        "inter-knot/nicole.webp",
+        "costume/nicole-3110311.webp"
+      ]
+    },
+    {
+      "id": "1041",
+      "name": "Soldier 11",
+      "fullName": "Soldier 11",
+      "media": [
+        "avatar/soldier-11.webp",
+        "splash/soldier-11.webp",
+        "general/soldier-11.webp",
+        "select/soldier-11.webp",
+        "inter-knot/soldier-11.webp"
+      ]
+    },
+    {
+      "id": "1051",
+      "name": "Yidhari",
+      "fullName": "Yidhari Murphy",
+      "media": [
+        "avatar/yidhari.webp",
+        "splash/yidhari.webp",
+        "general/yidhari.webp",
+        "select/yidhari.webp",
+        "inter-knot/yidhari.webp"
+      ]
+    },
+    {
+      "id": "1061",
+      "name": "Corin",
+      "fullName": "Corin Wickes",
+      "media": [
+        "avatar/corin.webp",
+        "splash/corin.webp",
+        "general/corin.webp",
+        "select/corin.webp",
+        "inter-knot/corin.webp"
+      ]
+    },
+    {
+      "id": "1071",
+      "name": "Caesar",
+      "fullName": "Caesar King",
+      "media": [
+        "avatar/caesar.webp",
+        "splash/caesar.webp",
+        "general/caesar.webp",
+        "select/caesar.webp",
+        "inter-knot/caesar.webp"
+      ]
+    },
+    {
+      "id": "1081",
+      "name": "Billy",
+      "fullName": "Billy Kid",
+      "media": [
+        "avatar/billy.webp",
+        "splash/billy.webp",
+        "general/billy.webp",
+        "select/billy.webp",
+        "inter-knot/billy.webp"
+      ]
+    },
+    {
+      "id": "1091",
+      "name": "Miyabi",
+      "fullName": "Hoshimi Miyabi",
+      "media": [
+        "avatar/miyabi.webp",
+        "splash/miyabi.webp",
+        "general/miyabi.webp",
+        "select/miyabi.webp",
+        "inter-knot/miyabi.webp",
+        "costume/miyabi-3110911.webp"
+      ]
+    },
+    {
+      "id": "1101",
+      "name": "Koleda",
+      "fullName": "Koleda Belobog",
+      "media": [
+        "avatar/koleda.webp",
+        "splash/koleda.webp",
+        "general/koleda.webp",
+        "select/koleda.webp",
+        "inter-knot/koleda.webp"
+      ]
+    },
+    {
+      "id": "1111",
+      "name": "Anton",
+      "fullName": "Anton Ivanov",
+      "media": [
+        "avatar/anton.webp",
+        "splash/anton.webp",
+        "general/anton.webp",
+        "select/anton.webp",
+        "inter-knot/anton.webp"
+      ]
+    },
+    {
+      "id": "1121",
+      "name": "Ben",
+      "fullName": "Ben Bigger",
+      "media": [
+        "avatar/ben.webp",
+        "splash/ben.webp",
+        "general/ben.webp",
+        "select/ben.webp",
+        "inter-knot/ben.webp"
+      ]
+    },
+    {
+      "id": "1131",
+      "name": "Soukaku",
+      "fullName": "Soukaku",
+      "media": [
+        "avatar/soukaku.webp",
+        "splash/soukaku.webp",
+        "general/soukaku.webp",
+        "select/soukaku.webp",
+        "inter-knot/soukaku.webp"
+      ]
+    },
+    {
+      "id": "1141",
+      "name": "Lycaon",
+      "fullName": "Von Lycaon",
+      "media": [
+        "avatar/lycaon.webp",
+        "splash/lycaon.webp",
+        "general/lycaon.webp",
+        "select/lycaon.webp",
+        "inter-knot/lycaon.webp"
+      ]
+    },
+    {
+      "id": "1151",
+      "name": "Lucy",
+      "fullName": "Luciana de Montefio",
+      "media": [
+        "avatar/lucy.webp",
+        "splash/lucy.webp",
+        "general/lucy.webp",
+        "select/lucy.webp",
+        "inter-knot/lucy.webp",
+        "costume/lucy-3111511.webp"
+      ]
+    },
+    {
+      "id": "1161",
+      "name": "Lighter",
+      "fullName": "Lighter",
+      "media": [
+        "avatar/lighter.webp",
+        "splash/lighter.webp",
+        "general/lighter.webp",
+        "select/lighter.webp",
+        "inter-knot/lighter.webp"
+      ]
+    },
+    {
+      "id": "1171",
+      "name": "Burnice",
+      "fullName": "Burnice White",
+      "media": [
+        "avatar/burnice.webp",
+        "splash/burnice.webp",
+        "general/burnice.webp",
+        "select/burnice.webp",
+        "inter-knot/burnice.webp"
+      ]
+    },
+    {
+      "id": "1181",
+      "name": "Grace",
+      "fullName": "Grace Howard",
+      "media": [
+        "avatar/grace.webp",
+        "splash/grace.webp",
+        "general/grace.webp",
+        "select/grace.webp",
+        "inter-knot/grace.webp"
+      ]
+    },
+    {
+      "id": "1191",
+      "name": "Ellen",
+      "fullName": "Ellen Joe",
+      "media": [
+        "avatar/ellen.webp",
+        "splash/ellen.webp",
+        "general/ellen.webp",
+        "select/ellen.webp",
+        "inter-knot/ellen.webp",
+        "costume/ellen-3111911.webp"
+      ]
+    },
+    {
+      "id": "1201",
+      "name": "Harumasa",
+      "fullName": "Asaba Harumasa",
+      "media": [
+        "avatar/harumasa.webp",
+        "splash/harumasa.webp",
+        "general/harumasa.webp",
+        "select/harumasa.webp",
+        "inter-knot/harumasa.webp"
+      ]
+    },
+    {
+      "id": "1211",
+      "name": "Rina",
+      "fullName": "Alexandrina Sebastiane",
+      "media": [
+        "avatar/rina.webp",
+        "splash/rina.webp",
+        "general/rina.webp",
+        "select/rina.webp",
+        "inter-knot/rina.webp"
+      ]
+    },
+    {
+      "id": "1221",
+      "name": "Yanagi",
+      "fullName": "Tsukishiro Yanagi",
+      "media": [
+        "avatar/yanagi.webp",
+        "splash/yanagi.webp",
+        "general/yanagi.webp",
+        "select/yanagi.webp",
+        "inter-knot/yanagi.webp"
+      ]
+    },
+    {
+      "id": "1241",
+      "name": "Zhu Yuan",
+      "fullName": "Zhu Yuan",
+      "media": [
+        "avatar/zhu-yuan.webp",
+        "splash/zhu-yuan.webp",
+        "general/zhu-yuan.webp",
+        "select/zhu-yuan.webp",
+        "inter-knot/zhu-yuan.webp"
+      ]
+    },
+    {
+      "id": "1251",
+      "name": "Qingyi",
+      "fullName": "Qingyi",
+      "media": [
+        "avatar/qingyi.webp",
+        "splash/qingyi.webp",
+        "general/qingyi.webp",
+        "select/qingyi.webp",
+        "inter-knot/qingyi.webp"
+      ]
+    },
+    {
+      "id": "1261",
+      "name": "Jane",
+      "fullName": "Jane Doe",
+      "media": [
+        "avatar/jane.webp",
+        "splash/jane.webp",
+        "general/jane.webp",
+        "select/jane.webp",
+        "inter-knot/jane.webp",
+        "costume/jane-3112611.webp"
+      ]
+    },
+    {
+      "id": "1271",
+      "name": "Seth",
+      "fullName": "Seth Lowell",
+      "media": [
+        "avatar/seth.webp",
+        "splash/seth.webp",
+        "general/seth.webp",
+        "select/seth.webp",
+        "inter-knot/seth.webp"
+      ]
+    },
+    {
+      "id": "1281",
+      "name": "Piper",
+      "fullName": "Piper",
+      "media": [
+        "avatar/piper.webp",
+        "splash/piper.webp",
+        "general/piper.webp",
+        "select/piper.webp",
+        "inter-knot/piper.webp"
+      ]
+    },
+    {
+      "id": "1291",
+      "name": "Hugo",
+      "fullName": "Hugo Vlad",
+      "media": [
+        "avatar/hugo.webp",
+        "splash/hugo.webp",
+        "general/hugo.webp",
+        "select/hugo.webp",
+        "inter-knot/hugo.webp"
+      ]
+    },
+    {
+      "id": "1301",
+      "name": "Orphie & Magus",
+      "fullName": "Orphie Magnusson & Magus",
+      "media": [
+        "avatar/orphie-magus.webp",
+        "splash/orphie-magus.webp",
+        "general/orphie-magus.webp",
+        "select/orphie-magus.webp",
+        "inter-knot/orphie-magus.webp"
+      ]
+    },
+    {
+      "id": "1311",
+      "name": "Astra Yao",
+      "fullName": "Astra Yao",
+      "media": [
+        "avatar/astra-yao.webp",
+        "splash/astra-yao.webp",
+        "general/astra-yao.webp",
+        "select/astra-yao.webp",
+        "inter-knot/astra-yao.webp",
+        "costume/astra-yao-3113111.webp"
+      ]
+    },
+    {
+      "id": "1321",
+      "name": "Evelyn",
+      "fullName": "Evelyn Chevalier",
+      "media": [
+        "avatar/evelyn.webp",
+        "splash/evelyn.webp",
+        "general/evelyn.webp",
+        "select/evelyn.webp",
+        "inter-knot/evelyn.webp"
+      ]
+    },
+    {
+      "id": "1331",
+      "name": "Vivian",
+      "fullName": "Vivian Banshee",
+      "media": [
+        "avatar/vivian.webp",
+        "splash/vivian.webp",
+        "general/vivian.webp",
+        "select/vivian.webp",
+        "inter-knot/vivian.webp",
+        "costume/vivian-3113311.webp"
+      ]
+    },
+    {
+      "id": "1341",
+      "name": "Zhao",
+      "fullName": "Zhao",
+      "media": [
+        "avatar/zhao.webp",
+        "splash/zhao.webp",
+        "general/zhao.webp",
+        "select/zhao.webp",
+        "inter-knot/zhao.webp"
+      ]
+    },
+    {
+      "id": "1351",
+      "name": "Pulchra",
+      "fullName": "Pulchra Fellini",
+      "media": [
+        "avatar/pulchra.webp",
+        "splash/pulchra.webp",
+        "general/pulchra.webp",
+        "select/pulchra.webp",
+        "inter-knot/pulchra.webp"
+      ]
+    },
+    {
+      "id": "1361",
+      "name": "Trigger",
+      "fullName": "Trigger",
+      "media": [
+        "avatar/trigger.webp",
+        "splash/trigger.webp",
+        "general/trigger.webp",
+        "select/trigger.webp",
+        "inter-knot/trigger.webp"
+      ]
+    },
+    {
+      "id": "1371",
+      "name": "Yixuan",
+      "fullName": "Yixuan",
+      "media": [
+        "avatar/yixuan.webp",
+        "splash/yixuan.webp",
+        "general/yixuan.webp",
+        "select/yixuan.webp",
+        "inter-knot/yixuan.webp",
+        "costume/yixuan-3113711.webp"
+      ]
+    },
+    {
+      "id": "1381",
+      "name": "Soldier 0 - Anby",
+      "media": [
+        "avatar/soldier-0-anby.webp",
+        "splash/soldier-0-anby.webp",
+        "general/soldier-0-anby.webp",
+        "select/soldier-0-anby.webp",
+        "inter-knot/soldier-0-anby.webp"
+      ]
+    },
+    {
+      "id": "1391",
+      "name": "Ju Fufu",
+      "fullName": "Ju Fufu",
+      "media": [
+        "avatar/ju-fufu.webp",
+        "splash/ju-fufu.webp",
+        "general/ju-fufu.webp",
+        "select/ju-fufu.webp",
+        "inter-knot/ju-fufu.webp"
+      ]
+    },
+    {
+      "id": "1401",
+      "name": "Alice",
+      "fullName": "Alice Thymefield",
+      "media": [
+        "avatar/alice.webp",
+        "splash/alice.webp",
+        "general/alice.webp",
+        "select/alice.webp",
+        "inter-knot/alice.webp",
+        "costume/alice-3114011.webp"
+      ]
+    },
+    {
+      "id": "1411",
+      "name": "Yuzuha",
+      "fullName": "Ukinami Yuzuha",
+      "media": [
+        "avatar/yuzuha.webp",
+        "splash/yuzuha.webp",
+        "general/yuzuha.webp",
+        "select/yuzuha.webp",
+        "inter-knot/yuzuha.webp",
+        "costume/yuzuha-3114111.webp"
+      ]
+    },
+    {
+      "id": "1421",
+      "name": "Pan Yinhu",
+      "fullName": "Pan Yinhu",
+      "media": [
+        "avatar/pan-yinhu.webp",
+        "splash/pan-yinhu.webp",
+        "general/pan-yinhu.webp",
+        "select/pan-yinhu.webp",
+        "inter-knot/pan-yinhu.webp",
+        "costume/pan-yinhu-3114211.webp"
+      ]
+    },
+    {
+      "id": "1431",
+      "name": "Ye Shunguang",
+      "fullName": "Ye Shunguang",
+      "media": [
+        "avatar/ye-shunguang.webp",
+        "splash/ye-shunguang.webp",
+        "general/ye-shunguang.webp",
+        "select/ye-shunguang.webp",
+        "inter-knot/ye-shunguang.webp",
+        "costume/ye-shunguang-3114311.webp"
+      ]
+    },
+    {
+      "id": "1441",
+      "name": "Manato",
+      "fullName": "Komano Manato",
+      "media": [
+        "avatar/manato.webp",
+        "splash/manato.webp",
+        "general/manato.webp",
+        "select/manato.webp",
+        "inter-knot/manato.webp",
+        "costume/manato-3114411.webp"
+      ]
+    },
+    {
+      "id": "1451",
+      "name": "Lucia",
+      "fullName": "Lucia Elowen",
+      "media": [
+        "avatar/lucia.webp",
+        "splash/lucia.webp",
+        "general/lucia.webp",
+        "select/lucia.webp",
+        "inter-knot/lucia.webp"
+      ]
+    },
+    {
+      "id": "1461",
+      "name": "Seed",
+      "fullName": "Seed",
+      "media": [
+        "avatar/seed.webp",
+        "splash/seed.webp",
+        "general/seed.webp",
+        "select/seed.webp",
+        "inter-knot/seed.webp"
+      ]
+    },
+    {
+      "id": "1471",
+      "name": "Banyue",
+      "fullName": "Banyue",
+      "media": [
+        "avatar/banyue.webp",
+        "splash/banyue.webp",
+        "general/banyue.webp",
+        "select/banyue.webp",
+        "inter-knot/banyue.webp"
+      ]
+    },
+    {
+      "id": "1481",
+      "name": "Dialyn",
+      "fullName": "Dialyn",
+      "media": [
+        "avatar/dialyn.webp",
+        "splash/dialyn.webp",
+        "general/dialyn.webp",
+        "select/dialyn.webp",
+        "inter-knot/dialyn.webp"
+      ]
+    },
+    {
+      "id": "1491",
+      "name": "Sunna",
+      "fullName": "Sunna",
+      "media": [
+        "avatar/sunna.webp",
+        "splash/sunna.webp",
+        "general/sunna.webp",
+        "select/sunna.webp",
+        "inter-knot/sunna.webp",
+        "costume/sunna-3114911.webp",
+        "costume/sunna-3114912.webp"
+      ]
+    },
+    {
+      "id": "1501",
+      "name": "Aria",
+      "fullName": "Aria",
+      "media": [
+        "avatar/aria.webp",
+        "splash/aria.webp",
+        "general/aria.webp",
+        "select/aria.webp",
+        "inter-knot/aria.webp",
+        "costume/aria-3115011.webp",
+        "costume/aria-3115012.webp"
+      ]
+    },
+    {
+      "id": "1511",
+      "name": "Nangong Yu",
+      "fullName": "Nangong Yu",
+      "media": [
+        "avatar/nangong-yu.webp",
+        "splash/nangong-yu.webp",
+        "general/nangong-yu.webp",
+        "select/nangong-yu.webp",
+        "inter-knot/nangong-yu.webp",
+        "costume/nangong-yu-3115111.webp",
+        "costume/nangong-yu-3115112.webp"
+      ]
+    },
+    {
+      "id": "1521",
+      "name": "Cissia",
+      "fullName": "Cissia",
+      "media": [
+        "avatar/cissia.webp",
+        "splash/cissia.webp",
+        "general/cissia.webp",
+        "select/cissia.webp",
+        "inter-knot/cissia.webp"
+      ]
+    },
+    {
+      "id": "1531",
+      "name": "Starlight - Billy",
+      "media": [
+        "avatar/starlight-billy.webp",
+        "splash/starlight-billy.webp",
+        "general/starlight-billy.webp",
+        "select/starlight-billy.webp",
+        "inter-knot/starlight-billy.webp"
+      ]
+    },
+    {
+      "id": "1541",
+      "name": "Promeia",
+      "fullName": "Promeia",
+      "media": [
+        "avatar/promeia.webp",
+        "splash/promeia.webp",
+        "general/promeia.webp",
+        "select/promeia.webp",
+        "inter-knot/promeia.webp"
+      ]
+    },
+    {
+      "id": "1551",
+      "name": "Pyrois",
+      "media": [
+        "avatar/pyrois.webp",
+        "splash/pyrois.webp",
+        "general/pyrois.webp",
+        "select/pyrois.webp",
+        "inter-knot/pyrois.webp"
+      ]
+    },
+    {
+      "id": "1561",
+      "name": "Velina",
+      "fullName": "Velina Airgid",
+      "media": [
+        "avatar/velina.webp",
+        "splash/velina.webp",
+        "general/velina.webp",
+        "select/velina.webp",
+        "inter-knot/velina.webp",
+        "costume/velina-3115611.webp"
+      ]
+    },
+    {
+      "id": "1571",
+      "name": "Norma",
+      "fullName": "Norma Hollowell",
+      "media": [
+        "avatar/norma.webp",
+        "splash/norma.webp",
+        "general/norma.webp",
+        "select/norma.webp",
+        "inter-knot/norma.webp"
+      ]
+    },
+    {
+      "id": "1581",
+      "name": "Remielle",
+      "fullName": "Remielle Dan",
+      "media": [
+        "avatar/remielle.webp",
+        "splash/remielle.webp",
+        "general/remielle.webp",
+        "select/remielle.webp",
+        "inter-knot/remielle.webp",
+        "costume/remielle-3115811.webp",
+        "costume/remielle-3115812.webp",
+        "costume/remielle-3115813.webp"
+      ]
+    },
+    {
+      "id": "1591",
+      "name": "Sigrid",
+      "fullName": "Sigrid de L'Azur",
+      "media": [
+        "avatar/sigrid.webp",
+        "splash/sigrid.webp",
+        "general/sigrid.webp",
+        "select/sigrid.webp",
+        "inter-knot/sigrid.webp",
+        "costume/sigrid-3115911.webp"
+      ]
+    },
+    {
+      "id": "1601",
+      "name": "Sunbringer",
+      "media": [
+        "avatar/sunbringer.webp",
+        "splash/sunbringer.webp",
+        "general/sunbringer.webp",
+        "select/sunbringer.webp",
+        "inter-knot/sunbringer.webp",
+        "costume/sunbringer-3116011.webp"
+      ]
+    },
+    {
+      "id": "1611",
+      "name": "Claret",
+      "fullName": "Claret Flint",
+      "media": [
+        "avatar/claret.webp",
+        "splash/claret.webp",
+        "general/claret.webp",
+        "select/claret.webp",
+        "inter-knot/claret.webp"
+      ]
+    },
+    {
+      "id": "1621",
+      "name": "Roxy",
+      "fullName": "Roxy Ifrita Pryce",
+      "media": [
+        "avatar/roxy.webp",
+        "splash/roxy.webp",
+        "general/roxy.webp",
+        "select/roxy.webp",
+        "inter-knot/roxy.webp"
+      ]
+    },
+    {
+      "id": "1631",
+      "name": "Severian",
+      "fullName": "Severian Lowell",
+      "media": [
+        "avatar/severian.webp",
+        "splash/severian.webp",
+        "general/severian.webp",
+        "select/severian.webp",
+        "inter-knot/severian.webp",
+        "costume/severian-3116311.webp"
+      ]
+    },
+    {
+      "id": "1641",
+      "name": "Phoenix",
+      "fullName": "Phoenix Reffaella",
+      "media": [
+        "avatar/phoenix.webp",
+        "splash/phoenix.webp",
+        "general/phoenix.webp",
+        "select/phoenix.webp",
+        "inter-knot/phoenix.webp",
+        "costume/phoenix-3116411.webp",
+        "costume/phoenix-3116412.webp"
+      ]
+    },
+    {
+      "id": "1651",
+      "name": "Kafka",
+      "media": [
+        "avatar/kafka.webp",
+        "splash/kafka.webp",
+        "general/kafka.webp",
+        "select/kafka.webp",
+        "inter-knot/kafka.webp"
+      ]
+    },
+    {
+      "id": "1661",
+      "name": "Robin",
+      "media": [
+        "avatar/robin.webp",
+        "splash/robin.webp",
+        "general/robin.webp",
+        "select/robin.webp",
+        "inter-knot/robin.webp",
+        "costume/robin-3116611.webp"
+      ]
+    },
+    {
+      "id": "1671",
+      "name": "Secilia",
+      "fullName": "Partner_Name_1671",
+      "media": [
+        "avatar/secilia.webp",
+        "splash/secilia.webp",
+        "general/secilia.webp"
+      ]
+    },
+    {
+      "id": "1691",
+      "name": "Hugie",
+      "fullName": "Partner_Name_1691",
+      "media": [
+        "avatar/hugie.webp",
+        "splash/hugie.webp",
+        "general/hugie.webp"
+      ]
+    }
+  ]
+}

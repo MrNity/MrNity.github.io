@@ -1,0 +1,2152 @@
+{
+  "game": "genshin",
+  "source": "https://gi.nanoka.cc/character",
+  "version": "7.3.51",
+  "characters": [
+    {
+      "id": "10000002",
+      "name": "Kamisato Ayaka",
+      "media": [
+        "avatar/kamisato-ayaka.webp",
+        "splash/kamisato-ayaka.webp",
+        "gacha/kamisato-ayaka.webp",
+        "card/kamisato-ayaka.webp",
+        "circle/kamisato-ayaka.webp",
+        "side/kamisato-ayaka.webp",
+        "namecard-icon/kamisato-ayaka.webp",
+        "namecard/kamisato-ayaka.webp",
+        "namecard-full/kamisato-ayaka.webp",
+        "costume/kamisato-ayaka-200201.webp",
+        "echo/kamisato-ayaka.webp"
+      ]
+    },
+    {
+      "id": "10000003",
+      "name": "Jean",
+      "media": [
+        "avatar/jean.webp",
+        "splash/jean.webp",
+        "gacha/jean.webp",
+        "card/jean.webp",
+        "circle/jean.webp",
+        "side/jean.webp",
+        "namecard-icon/jean.webp",
+        "namecard/jean.webp",
+        "namecard-full/jean.webp",
+        "costume/jean-200301.webp",
+        "costume/jean-200302.webp",
+        "echo/jean.webp"
+      ]
+    },
+    {
+      "id": "10000006",
+      "name": "Lisa",
+      "media": [
+        "avatar/lisa.webp",
+        "splash/lisa.webp",
+        "gacha/lisa.webp",
+        "card/lisa.webp",
+        "circle/lisa.webp",
+        "side/lisa.webp",
+        "namecard-icon/lisa.webp",
+        "namecard/lisa.webp",
+        "namecard-full/lisa.webp",
+        "costume/lisa-200601.webp"
+      ]
+    },
+    {
+      "id": "10000014",
+      "name": "Barbara",
+      "media": [
+        "avatar/barbara.webp",
+        "splash/barbara.webp",
+        "gacha/barbara.webp",
+        "card/barbara.webp",
+        "circle/barbara.webp",
+        "side/barbara.webp",
+        "namecard-icon/barbara.webp",
+        "namecard/barbara.webp",
+        "namecard-full/barbara.webp",
+        "costume/barbara-201401.webp"
+      ]
+    },
+    {
+      "id": "10000015",
+      "name": "Kaeya",
+      "media": [
+        "avatar/kaeya.webp",
+        "splash/kaeya.webp",
+        "gacha/kaeya.webp",
+        "card/kaeya.webp",
+        "circle/kaeya.webp",
+        "side/kaeya.webp",
+        "namecard-icon/kaeya.webp",
+        "namecard/kaeya.webp",
+        "namecard-full/kaeya.webp",
+        "costume/kaeya-201501.webp"
+      ]
+    },
+    {
+      "id": "10000016",
+      "name": "Diluc",
+      "media": [
+        "avatar/diluc.webp",
+        "splash/diluc.webp",
+        "gacha/diluc.webp",
+        "card/diluc.webp",
+        "circle/diluc.webp",
+        "side/diluc.webp",
+        "namecard-icon/diluc.webp",
+        "namecard/diluc.webp",
+        "namecard-full/diluc.webp",
+        "costume/diluc-201601.webp",
+        "echo/diluc.webp"
+      ]
+    },
+    {
+      "id": "10000020",
+      "name": "Razor",
+      "media": [
+        "avatar/razor.webp",
+        "splash/razor.webp",
+        "gacha/razor.webp",
+        "card/razor.webp",
+        "circle/razor.webp",
+        "side/razor.webp",
+        "namecard-icon/razor.webp",
+        "namecard/razor.webp",
+        "namecard-full/razor.webp"
+      ]
+    },
+    {
+      "id": "10000021",
+      "name": "Amber",
+      "media": [
+        "avatar/amber.webp",
+        "splash/amber.webp",
+        "gacha/amber.webp",
+        "card/amber.webp",
+        "circle/amber.webp",
+        "side/amber.webp",
+        "namecard-icon/amber.webp",
+        "namecard/amber.webp",
+        "namecard-full/amber.webp",
+        "costume/amber-202101.webp"
+      ]
+    },
+    {
+      "id": "10000022",
+      "name": "Venti",
+      "media": [
+        "avatar/venti.webp",
+        "splash/venti.webp",
+        "gacha/venti.webp",
+        "card/venti.webp",
+        "circle/venti.webp",
+        "side/venti.webp",
+        "namecard-icon/venti.webp",
+        "namecard-full/venti.webp",
+        "echo/venti.webp"
+      ]
+    },
+    {
+      "id": "10000023",
+      "name": "Xiangling",
+      "media": [
+        "avatar/xiangling.webp",
+        "splash/xiangling.webp",
+        "gacha/xiangling.webp",
+        "card/xiangling.webp",
+        "circle/xiangling.webp",
+        "side/xiangling.webp",
+        "namecard-icon/xiangling.webp",
+        "namecard-full/xiangling.webp",
+        "costume/xiangling-202301.webp"
+      ]
+    },
+    {
+      "id": "10000024",
+      "name": "Beidou",
+      "media": [
+        "avatar/beidou.webp",
+        "splash/beidou.webp",
+        "gacha/beidou.webp",
+        "card/beidou.webp",
+        "circle/beidou.webp",
+        "side/beidou.webp",
+        "namecard-icon/beidou.webp",
+        "namecard/beidou.webp",
+        "namecard-full/beidou.webp"
+      ]
+    },
+    {
+      "id": "10000025",
+      "name": "Xingqiu",
+      "media": [
+        "avatar/xingqiu.webp",
+        "splash/xingqiu.webp",
+        "gacha/xingqiu.webp",
+        "card/xingqiu.webp",
+        "circle/xingqiu.webp",
+        "side/xingqiu.webp",
+        "namecard-icon/xingqiu.webp",
+        "namecard-full/xingqiu.webp",
+        "costume/xingqiu-202501.webp"
+      ]
+    },
+    {
+      "id": "10000026",
+      "name": "Xiao",
+      "media": [
+        "avatar/xiao.webp",
+        "splash/xiao.webp",
+        "gacha/xiao.webp",
+        "card/xiao.webp",
+        "circle/xiao.webp",
+        "side/xiao.webp",
+        "namecard-icon/xiao.webp",
+        "namecard-full/xiao.webp",
+        "echo/xiao.webp"
+      ]
+    },
+    {
+      "id": "10000027",
+      "name": "Ningguang",
+      "media": [
+        "avatar/ningguang.webp",
+        "splash/ningguang.webp",
+        "gacha/ningguang.webp",
+        "card/ningguang.webp",
+        "circle/ningguang.webp",
+        "side/ningguang.webp",
+        "namecard-icon/ningguang.webp",
+        "namecard/ningguang.webp",
+        "namecard-full/ningguang.webp",
+        "costume/ningguang-202701.webp",
+        "echo/ningguang.webp"
+      ]
+    },
+    {
+      "id": "10000029",
+      "name": "Klee",
+      "media": [
+        "avatar/klee.webp",
+        "splash/klee.webp",
+        "gacha/klee.webp",
+        "card/klee.webp",
+        "circle/klee.webp",
+        "side/klee.webp",
+        "namecard-icon/klee.webp",
+        "namecard/klee.webp",
+        "namecard-full/klee.webp",
+        "costume/klee-202901.webp",
+        "echo/klee.webp"
+      ]
+    },
+    {
+      "id": "10000030",
+      "name": "Zhongli",
+      "media": [
+        "avatar/zhongli.webp",
+        "splash/zhongli.webp",
+        "gacha/zhongli.webp",
+        "card/zhongli.webp",
+        "circle/zhongli.webp",
+        "side/zhongli.webp",
+        "namecard-icon/zhongli.webp",
+        "namecard-full/zhongli.webp",
+        "echo/zhongli.webp"
+      ]
+    },
+    {
+      "id": "10000031",
+      "name": "Fischl",
+      "media": [
+        "avatar/fischl.webp",
+        "splash/fischl.webp",
+        "gacha/fischl.webp",
+        "card/fischl.webp",
+        "circle/fischl.webp",
+        "side/fischl.webp",
+        "namecard-icon/fischl.webp",
+        "namecard/fischl.webp",
+        "namecard-full/fischl.webp",
+        "costume/fischl-203101.webp"
+      ]
+    },
+    {
+      "id": "10000032",
+      "name": "Bennett",
+      "media": [
+        "avatar/bennett.webp",
+        "splash/bennett.webp",
+        "gacha/bennett.webp",
+        "card/bennett.webp",
+        "circle/bennett.webp",
+        "side/bennett.webp",
+        "namecard-icon/bennett.webp",
+        "namecard/bennett.webp",
+        "namecard-full/bennett.webp",
+        "costume/bennett-203201.webp"
+      ]
+    },
+    {
+      "id": "10000033",
+      "name": "Tartaglia",
+      "media": [
+        "avatar/tartaglia.webp",
+        "splash/tartaglia.webp",
+        "gacha/tartaglia.webp",
+        "card/tartaglia.webp",
+        "circle/tartaglia.webp",
+        "side/tartaglia.webp",
+        "namecard-icon/tartaglia.webp",
+        "namecard/tartaglia.webp",
+        "namecard-full/tartaglia.webp",
+        "echo/tartaglia.webp"
+      ]
+    },
+    {
+      "id": "10000034",
+      "name": "Noelle",
+      "media": [
+        "avatar/noelle.webp",
+        "splash/noelle.webp",
+        "gacha/noelle.webp",
+        "card/noelle.webp",
+        "circle/noelle.webp",
+        "side/noelle.webp",
+        "namecard-icon/noelle.webp",
+        "namecard/noelle.webp",
+        "namecard-full/noelle.webp"
+      ]
+    },
+    {
+      "id": "10000035",
+      "name": "Qiqi",
+      "media": [
+        "avatar/qiqi.webp",
+        "splash/qiqi.webp",
+        "gacha/qiqi.webp",
+        "card/qiqi.webp",
+        "circle/qiqi.webp",
+        "side/qiqi.webp",
+        "namecard-icon/qiqi.webp",
+        "namecard/qiqi.webp",
+        "namecard-full/qiqi.webp",
+        "echo/qiqi.webp"
+      ]
+    },
+    {
+      "id": "10000036",
+      "name": "Chongyun",
+      "media": [
+        "avatar/chongyun.webp",
+        "splash/chongyun.webp",
+        "gacha/chongyun.webp",
+        "card/chongyun.webp",
+        "circle/chongyun.webp",
+        "side/chongyun.webp",
+        "namecard-icon/chongyun.webp",
+        "namecard/chongyun.webp",
+        "namecard-full/chongyun.webp"
+      ]
+    },
+    {
+      "id": "10000037",
+      "name": "Ganyu",
+      "media": [
+        "avatar/ganyu.webp",
+        "splash/ganyu.webp",
+        "gacha/ganyu.webp",
+        "card/ganyu.webp",
+        "circle/ganyu.webp",
+        "side/ganyu.webp",
+        "namecard-icon/ganyu.webp",
+        "namecard/ganyu.webp",
+        "namecard-full/ganyu.webp",
+        "costume/ganyu-203701.webp",
+        "echo/ganyu.webp"
+      ]
+    },
+    {
+      "id": "10000038",
+      "name": "Albedo",
+      "media": [
+        "avatar/albedo.webp",
+        "splash/albedo.webp",
+        "gacha/albedo.webp",
+        "card/albedo.webp",
+        "circle/albedo.webp",
+        "side/albedo.webp",
+        "namecard-icon/albedo.webp",
+        "namecard/albedo.webp",
+        "namecard-full/albedo.webp",
+        "echo/albedo.webp"
+      ]
+    },
+    {
+      "id": "10000039",
+      "name": "Diona",
+      "media": [
+        "avatar/diona.webp",
+        "splash/diona.webp",
+        "gacha/diona.webp",
+        "card/diona.webp",
+        "circle/diona.webp",
+        "side/diona.webp",
+        "namecard-icon/diona.webp",
+        "namecard/diona.webp",
+        "namecard-full/diona.webp"
+      ]
+    },
+    {
+      "id": "10000041",
+      "name": "Mona",
+      "media": [
+        "avatar/mona.webp",
+        "splash/mona.webp",
+        "gacha/mona.webp",
+        "card/mona.webp",
+        "circle/mona.webp",
+        "side/mona.webp",
+        "namecard-icon/mona.webp",
+        "namecard/mona.webp",
+        "namecard-full/mona.webp",
+        "costume/mona-204101.webp"
+      ]
+    },
+    {
+      "id": "10000042",
+      "name": "Keqing",
+      "media": [
+        "avatar/keqing.webp",
+        "splash/keqing.webp",
+        "gacha/keqing.webp",
+        "card/keqing.webp",
+        "circle/keqing.webp",
+        "side/keqing.webp",
+        "namecard-icon/keqing.webp",
+        "namecard/keqing.webp",
+        "namecard-full/keqing.webp",
+        "costume/keqing-204201.webp",
+        "echo/keqing.webp"
+      ]
+    },
+    {
+      "id": "10000043",
+      "name": "Sucrose",
+      "media": [
+        "avatar/sucrose.webp",
+        "splash/sucrose.webp",
+        "gacha/sucrose.webp",
+        "card/sucrose.webp",
+        "circle/sucrose.webp",
+        "side/sucrose.webp",
+        "namecard-icon/sucrose.webp",
+        "namecard/sucrose.webp",
+        "namecard-full/sucrose.webp"
+      ]
+    },
+    {
+      "id": "10000044",
+      "name": "Xinyan",
+      "media": [
+        "avatar/xinyan.webp",
+        "splash/xinyan.webp",
+        "gacha/xinyan.webp",
+        "card/xinyan.webp",
+        "circle/xinyan.webp",
+        "side/xinyan.webp",
+        "namecard-full/xinyan.webp"
+      ]
+    },
+    {
+      "id": "10000045",
+      "name": "Rosaria",
+      "media": [
+        "avatar/rosaria.webp",
+        "splash/rosaria.webp",
+        "gacha/rosaria.webp",
+        "card/rosaria.webp",
+        "circle/rosaria.webp",
+        "side/rosaria.webp",
+        "namecard-icon/rosaria.webp",
+        "namecard/rosaria.webp",
+        "namecard-full/rosaria.webp",
+        "costume/rosaria-204501.webp"
+      ]
+    },
+    {
+      "id": "10000046",
+      "name": "Hu Tao",
+      "media": [
+        "avatar/hu-tao.webp",
+        "splash/hu-tao.webp",
+        "gacha/hu-tao.webp",
+        "card/hu-tao.webp",
+        "circle/hu-tao.webp",
+        "side/hu-tao.webp",
+        "namecard-icon/hu-tao.webp",
+        "namecard/hu-tao.webp",
+        "namecard-full/hu-tao.webp",
+        "costume/hu-tao-204601.webp",
+        "echo/hu-tao.webp"
+      ]
+    },
+    {
+      "id": "10000047",
+      "name": "Kaedehara Kazuha",
+      "media": [
+        "avatar/kaedehara-kazuha.webp",
+        "splash/kaedehara-kazuha.webp",
+        "gacha/kaedehara-kazuha.webp",
+        "card/kaedehara-kazuha.webp",
+        "circle/kaedehara-kazuha.webp",
+        "side/kaedehara-kazuha.webp",
+        "namecard-icon/kaedehara-kazuha.webp",
+        "namecard/kaedehara-kazuha.webp",
+        "namecard-full/kaedehara-kazuha.webp",
+        "echo/kaedehara-kazuha.webp"
+      ]
+    },
+    {
+      "id": "10000048",
+      "name": "Yanfei",
+      "media": [
+        "avatar/yanfei.webp",
+        "splash/yanfei.webp",
+        "gacha/yanfei.webp",
+        "card/yanfei.webp",
+        "circle/yanfei.webp",
+        "side/yanfei.webp",
+        "namecard-icon/yanfei.webp",
+        "namecard/yanfei.webp",
+        "namecard-full/yanfei.webp"
+      ]
+    },
+    {
+      "id": "10000049",
+      "name": "Yoimiya",
+      "media": [
+        "avatar/yoimiya.webp",
+        "splash/yoimiya.webp",
+        "gacha/yoimiya.webp",
+        "card/yoimiya.webp",
+        "circle/yoimiya.webp",
+        "side/yoimiya.webp",
+        "namecard-icon/yoimiya.webp",
+        "namecard-full/yoimiya.webp"
+      ]
+    },
+    {
+      "id": "10000050",
+      "name": "Thoma",
+      "media": [
+        "avatar/thoma.webp",
+        "splash/thoma.webp",
+        "gacha/thoma.webp",
+        "card/thoma.webp",
+        "circle/thoma.webp",
+        "side/thoma.webp",
+        "namecard-icon/thoma.webp",
+        "namecard/thoma.webp",
+        "namecard-full/thoma.webp"
+      ]
+    },
+    {
+      "id": "10000051",
+      "name": "Eula",
+      "media": [
+        "avatar/eula.webp",
+        "splash/eula.webp",
+        "gacha/eula.webp",
+        "card/eula.webp",
+        "circle/eula.webp",
+        "side/eula.webp",
+        "namecard-icon/eula.webp",
+        "namecard/eula.webp",
+        "namecard-full/eula.webp"
+      ]
+    },
+    {
+      "id": "10000052",
+      "name": "Raiden Shogun",
+      "media": [
+        "avatar/raiden-shogun.webp",
+        "splash/raiden-shogun.webp",
+        "gacha/raiden-shogun.webp",
+        "card/raiden-shogun.webp",
+        "circle/raiden-shogun.webp",
+        "side/raiden-shogun.webp",
+        "namecard-icon/raiden-shogun.webp",
+        "namecard/raiden-shogun.webp",
+        "namecard-full/raiden-shogun.webp",
+        "echo/raiden-shogun.webp"
+      ]
+    },
+    {
+      "id": "10000053",
+      "name": "Sayu",
+      "media": [
+        "avatar/sayu.webp",
+        "splash/sayu.webp",
+        "gacha/sayu.webp",
+        "card/sayu.webp",
+        "circle/sayu.webp",
+        "side/sayu.webp",
+        "namecard-icon/sayu.webp",
+        "namecard/sayu.webp",
+        "namecard-full/sayu.webp"
+      ]
+    },
+    {
+      "id": "10000054",
+      "name": "Sangonomiya Kokomi",
+      "media": [
+        "avatar/sangonomiya-kokomi.webp",
+        "splash/sangonomiya-kokomi.webp",
+        "gacha/sangonomiya-kokomi.webp",
+        "card/sangonomiya-kokomi.webp",
+        "circle/sangonomiya-kokomi.webp",
+        "side/sangonomiya-kokomi.webp",
+        "namecard-icon/sangonomiya-kokomi.webp",
+        "namecard/sangonomiya-kokomi.webp",
+        "namecard-full/sangonomiya-kokomi.webp"
+      ]
+    },
+    {
+      "id": "10000055",
+      "name": "Gorou",
+      "media": [
+        "avatar/gorou.webp",
+        "splash/gorou.webp",
+        "gacha/gorou.webp",
+        "card/gorou.webp",
+        "circle/gorou.webp",
+        "side/gorou.webp",
+        "namecard-icon/gorou.webp",
+        "namecard/gorou.webp",
+        "namecard-full/gorou.webp"
+      ]
+    },
+    {
+      "id": "10000056",
+      "name": "Kujou Sara",
+      "media": [
+        "avatar/kujou-sara.webp",
+        "splash/kujou-sara.webp",
+        "gacha/kujou-sara.webp",
+        "card/kujou-sara.webp",
+        "circle/kujou-sara.webp",
+        "side/kujou-sara.webp",
+        "namecard-icon/kujou-sara.webp",
+        "namecard/kujou-sara.webp",
+        "namecard-full/kujou-sara.webp"
+      ]
+    },
+    {
+      "id": "10000057",
+      "name": "Arataki Itto",
+      "media": [
+        "avatar/arataki-itto.webp",
+        "splash/arataki-itto.webp",
+        "gacha/arataki-itto.webp",
+        "card/arataki-itto.webp",
+        "circle/arataki-itto.webp",
+        "side/arataki-itto.webp",
+        "namecard-icon/arataki-itto.webp",
+        "namecard/arataki-itto.webp",
+        "namecard-full/arataki-itto.webp"
+      ]
+    },
+    {
+      "id": "10000058",
+      "name": "Yae Miko",
+      "media": [
+        "avatar/yae-miko.webp",
+        "splash/yae-miko.webp",
+        "gacha/yae-miko.webp",
+        "card/yae-miko.webp",
+        "circle/yae-miko.webp",
+        "side/yae-miko.webp",
+        "namecard-icon/yae-miko.webp",
+        "namecard-full/yae-miko.webp",
+        "echo/yae-miko.webp"
+      ]
+    },
+    {
+      "id": "10000059",
+      "name": "Shikanoin Heizou",
+      "media": [
+        "avatar/shikanoin-heizou.webp",
+        "splash/shikanoin-heizou.webp",
+        "gacha/shikanoin-heizou.webp",
+        "card/shikanoin-heizou.webp",
+        "circle/shikanoin-heizou.webp",
+        "side/shikanoin-heizou.webp",
+        "namecard-icon/shikanoin-heizou.webp",
+        "namecard/shikanoin-heizou.webp",
+        "namecard-full/shikanoin-heizou.webp"
+      ]
+    },
+    {
+      "id": "10000060",
+      "name": "Yelan",
+      "media": [
+        "avatar/yelan.webp",
+        "splash/yelan.webp",
+        "gacha/yelan.webp",
+        "card/yelan.webp",
+        "circle/yelan.webp",
+        "side/yelan.webp",
+        "namecard-icon/yelan.webp",
+        "namecard-full/yelan.webp",
+        "costume/yelan-206001.webp",
+        "echo/yelan.webp"
+      ]
+    },
+    {
+      "id": "10000061",
+      "name": "Kirara",
+      "media": [
+        "avatar/kirara.webp",
+        "splash/kirara.webp",
+        "gacha/kirara.webp",
+        "card/kirara.webp",
+        "circle/kirara.webp",
+        "side/kirara.webp",
+        "namecard-icon/kirara.webp",
+        "namecard/kirara.webp",
+        "namecard-full/kirara.webp",
+        "costume/kirara-206101.webp",
+        "echo/kirara.webp"
+      ]
+    },
+    {
+      "id": "10000062",
+      "name": "Aloy",
+      "media": [
+        "avatar/aloy.webp",
+        "splash/aloy.webp",
+        "gacha/aloy.webp",
+        "card/aloy.webp",
+        "circle/aloy.webp",
+        "side/aloy.webp",
+        "namecard-icon/aloy.webp",
+        "namecard/aloy.webp",
+        "namecard-full/aloy.webp"
+      ]
+    },
+    {
+      "id": "10000063",
+      "name": "Shenhe",
+      "media": [
+        "avatar/shenhe.webp",
+        "splash/shenhe.webp",
+        "gacha/shenhe.webp",
+        "card/shenhe.webp",
+        "circle/shenhe.webp",
+        "side/shenhe.webp",
+        "namecard-icon/shenhe.webp",
+        "namecard/shenhe.webp",
+        "namecard-full/shenhe.webp",
+        "costume/shenhe-206301.webp",
+        "echo/shenhe.webp"
+      ]
+    },
+    {
+      "id": "10000064",
+      "name": "Yun Jin",
+      "media": [
+        "avatar/yun-jin.webp",
+        "splash/yun-jin.webp",
+        "gacha/yun-jin.webp",
+        "card/yun-jin.webp",
+        "circle/yun-jin.webp",
+        "side/yun-jin.webp",
+        "namecard-icon/yun-jin.webp",
+        "namecard-full/yun-jin.webp"
+      ]
+    },
+    {
+      "id": "10000065",
+      "name": "Kuki Shinobu",
+      "media": [
+        "avatar/kuki-shinobu.webp",
+        "splash/kuki-shinobu.webp",
+        "gacha/kuki-shinobu.webp",
+        "card/kuki-shinobu.webp",
+        "circle/kuki-shinobu.webp",
+        "side/kuki-shinobu.webp",
+        "namecard-icon/kuki-shinobu.webp",
+        "namecard/kuki-shinobu.webp",
+        "namecard-full/kuki-shinobu.webp"
+      ]
+    },
+    {
+      "id": "10000066",
+      "name": "Kamisato Ayato",
+      "media": [
+        "avatar/kamisato-ayato.webp",
+        "splash/kamisato-ayato.webp",
+        "gacha/kamisato-ayato.webp",
+        "card/kamisato-ayato.webp",
+        "circle/kamisato-ayato.webp",
+        "side/kamisato-ayato.webp",
+        "namecard-icon/kamisato-ayato.webp",
+        "namecard/kamisato-ayato.webp",
+        "namecard-full/kamisato-ayato.webp",
+        "echo/kamisato-ayato.webp"
+      ]
+    },
+    {
+      "id": "10000067",
+      "name": "Collei",
+      "media": [
+        "avatar/collei.webp",
+        "splash/collei.webp",
+        "gacha/collei.webp",
+        "card/collei.webp",
+        "circle/collei.webp",
+        "side/collei.webp",
+        "namecard-icon/collei.webp",
+        "namecard/collei.webp",
+        "namecard-full/collei.webp"
+      ]
+    },
+    {
+      "id": "10000068",
+      "name": "Dori",
+      "media": [
+        "avatar/dori.webp",
+        "splash/dori.webp",
+        "gacha/dori.webp",
+        "card/dori.webp",
+        "circle/dori.webp",
+        "side/dori.webp",
+        "namecard-icon/dori.webp",
+        "namecard/dori.webp",
+        "namecard-full/dori.webp"
+      ]
+    },
+    {
+      "id": "10000069",
+      "name": "Tighnari",
+      "media": [
+        "avatar/tighnari.webp",
+        "splash/tighnari.webp",
+        "gacha/tighnari.webp",
+        "card/tighnari.webp",
+        "circle/tighnari.webp",
+        "side/tighnari.webp",
+        "namecard-icon/tighnari.webp",
+        "namecard/tighnari.webp",
+        "namecard-full/tighnari.webp"
+      ]
+    },
+    {
+      "id": "10000070",
+      "name": "Nilou",
+      "media": [
+        "avatar/nilou.webp",
+        "splash/nilou.webp",
+        "gacha/nilou.webp",
+        "card/nilou.webp",
+        "circle/nilou.webp",
+        "side/nilou.webp",
+        "namecard-icon/nilou.webp",
+        "namecard/nilou.webp",
+        "namecard-full/nilou.webp",
+        "costume/nilou-207001.webp"
+      ]
+    },
+    {
+      "id": "10000071",
+      "name": "Cyno",
+      "media": [
+        "avatar/cyno.webp",
+        "splash/cyno.webp",
+        "gacha/cyno.webp",
+        "card/cyno.webp",
+        "circle/cyno.webp",
+        "side/cyno.webp",
+        "namecard-icon/cyno.webp",
+        "namecard/cyno.webp",
+        "namecard-full/cyno.webp"
+      ]
+    },
+    {
+      "id": "10000072",
+      "name": "Candace",
+      "media": [
+        "avatar/candace.webp",
+        "splash/candace.webp",
+        "gacha/candace.webp",
+        "card/candace.webp",
+        "circle/candace.webp",
+        "side/candace.webp",
+        "namecard-icon/candace.webp",
+        "namecard/candace.webp",
+        "namecard-full/candace.webp"
+      ]
+    },
+    {
+      "id": "10000073",
+      "name": "Nahida",
+      "media": [
+        "avatar/nahida.webp",
+        "splash/nahida.webp",
+        "gacha/nahida.webp",
+        "card/nahida.webp",
+        "circle/nahida.webp",
+        "side/nahida.webp",
+        "namecard-icon/nahida.webp",
+        "namecard/nahida.webp",
+        "namecard-full/nahida.webp",
+        "echo/nahida.webp"
+      ]
+    },
+    {
+      "id": "10000074",
+      "name": "Layla",
+      "media": [
+        "avatar/layla.webp",
+        "splash/layla.webp",
+        "gacha/layla.webp",
+        "card/layla.webp",
+        "circle/layla.webp",
+        "side/layla.webp",
+        "namecard-icon/layla.webp",
+        "namecard/layla.webp",
+        "namecard-full/layla.webp"
+      ]
+    },
+    {
+      "id": "10000075",
+      "name": "Wanderer",
+      "media": [
+        "avatar/wanderer.webp",
+        "splash/wanderer.webp",
+        "gacha/wanderer.webp",
+        "card/wanderer.webp",
+        "circle/wanderer.webp",
+        "side/wanderer.webp",
+        "namecard-icon/wanderer.webp",
+        "namecard-full/wanderer.webp",
+        "echo/wanderer.webp"
+      ]
+    },
+    {
+      "id": "10000076",
+      "name": "Faruzan",
+      "media": [
+        "avatar/faruzan.webp",
+        "splash/faruzan.webp",
+        "gacha/faruzan.webp",
+        "card/faruzan.webp",
+        "circle/faruzan.webp",
+        "side/faruzan.webp",
+        "namecard-icon/faruzan.webp",
+        "namecard/faruzan.webp",
+        "namecard-full/faruzan.webp"
+      ]
+    },
+    {
+      "id": "10000077",
+      "name": "Yaoyao",
+      "media": [
+        "avatar/yaoyao.webp",
+        "splash/yaoyao.webp",
+        "gacha/yaoyao.webp",
+        "card/yaoyao.webp",
+        "circle/yaoyao.webp",
+        "side/yaoyao.webp",
+        "namecard-icon/yaoyao.webp",
+        "namecard-full/yaoyao.webp",
+        "costume/yaoyao-207701.webp"
+      ]
+    },
+    {
+      "id": "10000078",
+      "name": "Alhaitham",
+      "media": [
+        "avatar/alhaitham.webp",
+        "splash/alhaitham.webp",
+        "gacha/alhaitham.webp",
+        "card/alhaitham.webp",
+        "circle/alhaitham.webp",
+        "side/alhaitham.webp",
+        "namecard-icon/alhaitham.webp",
+        "namecard/alhaitham.webp",
+        "namecard-full/alhaitham.webp"
+      ]
+    },
+    {
+      "id": "10000079",
+      "name": "Dehya",
+      "media": [
+        "avatar/dehya.webp",
+        "splash/dehya.webp",
+        "gacha/dehya.webp",
+        "card/dehya.webp",
+        "circle/dehya.webp",
+        "side/dehya.webp",
+        "namecard-icon/dehya.webp",
+        "namecard/dehya.webp",
+        "namecard-full/dehya.webp",
+        "echo/dehya.webp"
+      ]
+    },
+    {
+      "id": "10000080",
+      "name": "Mika",
+      "media": [
+        "avatar/mika.webp",
+        "splash/mika.webp",
+        "gacha/mika.webp",
+        "card/mika.webp",
+        "circle/mika.webp",
+        "side/mika.webp",
+        "namecard-icon/mika.webp",
+        "namecard/mika.webp",
+        "namecard-full/mika.webp"
+      ]
+    },
+    {
+      "id": "10000081",
+      "name": "Kaveh",
+      "media": [
+        "avatar/kaveh.webp",
+        "splash/kaveh.webp",
+        "gacha/kaveh.webp",
+        "card/kaveh.webp",
+        "circle/kaveh.webp",
+        "side/kaveh.webp",
+        "namecard-icon/kaveh.webp",
+        "namecard/kaveh.webp",
+        "namecard-full/kaveh.webp"
+      ]
+    },
+    {
+      "id": "10000082",
+      "name": "Baizhu",
+      "media": [
+        "avatar/baizhu.webp",
+        "splash/baizhu.webp",
+        "gacha/baizhu.webp",
+        "card/baizhu.webp",
+        "circle/baizhu.webp",
+        "side/baizhu.webp",
+        "namecard-icon/baizhu.webp",
+        "namecard/baizhu.webp",
+        "namecard-full/baizhu.webp"
+      ]
+    },
+    {
+      "id": "10000083",
+      "name": "Lynette",
+      "media": [
+        "avatar/lynette.webp",
+        "splash/lynette.webp",
+        "gacha/lynette.webp",
+        "card/lynette.webp",
+        "circle/lynette.webp",
+        "side/lynette.webp",
+        "namecard-icon/lynette.webp",
+        "namecard/lynette.webp",
+        "namecard-full/lynette.webp"
+      ]
+    },
+    {
+      "id": "10000084",
+      "name": "Lyney",
+      "media": [
+        "avatar/lyney.webp",
+        "splash/lyney.webp",
+        "gacha/lyney.webp",
+        "card/lyney.webp",
+        "circle/lyney.webp",
+        "side/lyney.webp",
+        "namecard-icon/lyney.webp",
+        "namecard/lyney.webp",
+        "namecard-full/lyney.webp"
+      ]
+    },
+    {
+      "id": "10000085",
+      "name": "Freminet",
+      "media": [
+        "avatar/freminet.webp",
+        "splash/freminet.webp",
+        "gacha/freminet.webp",
+        "card/freminet.webp",
+        "circle/freminet.webp",
+        "side/freminet.webp",
+        "namecard-icon/freminet.webp",
+        "namecard/freminet.webp",
+        "namecard-full/freminet.webp"
+      ]
+    },
+    {
+      "id": "10000086",
+      "name": "Wriothesley",
+      "media": [
+        "avatar/wriothesley.webp",
+        "splash/wriothesley.webp",
+        "gacha/wriothesley.webp",
+        "card/wriothesley.webp",
+        "circle/wriothesley.webp",
+        "side/wriothesley.webp",
+        "namecard-icon/wriothesley.webp",
+        "namecard-full/wriothesley.webp"
+      ]
+    },
+    {
+      "id": "10000087",
+      "name": "Neuvillette",
+      "media": [
+        "avatar/neuvillette.webp",
+        "splash/neuvillette.webp",
+        "gacha/neuvillette.webp",
+        "card/neuvillette.webp",
+        "circle/neuvillette.webp",
+        "side/neuvillette.webp",
+        "namecard-icon/neuvillette.webp",
+        "namecard/neuvillette.webp",
+        "namecard-full/neuvillette.webp",
+        "costume/neuvillette-208701.webp"
+      ]
+    },
+    {
+      "id": "10000088",
+      "name": "Charlotte",
+      "media": [
+        "avatar/charlotte.webp",
+        "splash/charlotte.webp",
+        "gacha/charlotte.webp",
+        "card/charlotte.webp",
+        "circle/charlotte.webp",
+        "side/charlotte.webp",
+        "namecard/charlotte.webp",
+        "namecard-full/charlotte.webp",
+        "costume/charlotte-208801.webp"
+      ]
+    },
+    {
+      "id": "10000089",
+      "name": "Furina",
+      "media": [
+        "avatar/furina.webp",
+        "splash/furina.webp",
+        "gacha/furina.webp",
+        "card/furina.webp",
+        "circle/furina.webp",
+        "side/furina.webp",
+        "namecard/furina.webp",
+        "namecard-full/furina.webp"
+      ]
+    },
+    {
+      "id": "10000090",
+      "name": "Chevreuse",
+      "media": [
+        "avatar/chevreuse.webp",
+        "splash/chevreuse.webp",
+        "gacha/chevreuse.webp",
+        "card/chevreuse.webp",
+        "circle/chevreuse.webp",
+        "side/chevreuse.webp",
+        "namecard/chevreuse.webp",
+        "namecard-full/chevreuse.webp"
+      ]
+    },
+    {
+      "id": "10000091",
+      "name": "Navia",
+      "media": [
+        "avatar/navia.webp",
+        "splash/navia.webp",
+        "gacha/navia.webp",
+        "card/navia.webp",
+        "circle/navia.webp",
+        "side/navia.webp",
+        "namecard/navia.webp",
+        "namecard-full/navia.webp",
+        "echo/navia.webp"
+      ]
+    },
+    {
+      "id": "10000092",
+      "name": "Gaming",
+      "media": [
+        "avatar/gaming.webp",
+        "splash/gaming.webp",
+        "gacha/gaming.webp",
+        "card/gaming.webp",
+        "circle/gaming.webp",
+        "side/gaming.webp",
+        "namecard/gaming.webp",
+        "namecard-full/gaming.webp"
+      ]
+    },
+    {
+      "id": "10000093",
+      "name": "Xianyun",
+      "media": [
+        "avatar/xianyun.webp",
+        "splash/xianyun.webp",
+        "gacha/xianyun.webp",
+        "card/xianyun.webp",
+        "circle/xianyun.webp",
+        "side/xianyun.webp",
+        "namecard/xianyun.webp",
+        "namecard-full/xianyun.webp",
+        "echo/xianyun.webp"
+      ]
+    },
+    {
+      "id": "10000094",
+      "name": "Chiori",
+      "media": [
+        "avatar/chiori.webp",
+        "splash/chiori.webp",
+        "gacha/chiori.webp",
+        "card/chiori.webp",
+        "circle/chiori.webp",
+        "side/chiori.webp",
+        "namecard/chiori.webp",
+        "namecard-full/chiori.webp"
+      ]
+    },
+    {
+      "id": "10000095",
+      "name": "Sigewinne",
+      "media": [
+        "avatar/sigewinne.webp",
+        "splash/sigewinne.webp",
+        "gacha/sigewinne.webp",
+        "card/sigewinne.webp",
+        "circle/sigewinne.webp",
+        "side/sigewinne.webp",
+        "namecard/sigewinne.webp",
+        "namecard-full/sigewinne.webp"
+      ]
+    },
+    {
+      "id": "10000096",
+      "name": "Arlecchino",
+      "media": [
+        "avatar/arlecchino.webp",
+        "splash/arlecchino.webp",
+        "gacha/arlecchino.webp",
+        "card/arlecchino.webp",
+        "circle/arlecchino.webp",
+        "side/arlecchino.webp",
+        "namecard/arlecchino.webp",
+        "namecard-full/arlecchino.webp"
+      ]
+    },
+    {
+      "id": "10000097",
+      "name": "Sethos",
+      "media": [
+        "avatar/sethos.webp",
+        "splash/sethos.webp",
+        "gacha/sethos.webp",
+        "card/sethos.webp",
+        "circle/sethos.webp",
+        "side/sethos.webp",
+        "namecard/sethos.webp",
+        "namecard-full/sethos.webp"
+      ]
+    },
+    {
+      "id": "10000098",
+      "name": "Clorinde",
+      "media": [
+        "avatar/clorinde.webp",
+        "splash/clorinde.webp",
+        "gacha/clorinde.webp",
+        "card/clorinde.webp",
+        "circle/clorinde.webp",
+        "side/clorinde.webp",
+        "namecard/clorinde.webp",
+        "namecard-full/clorinde.webp"
+      ]
+    },
+    {
+      "id": "10000099",
+      "name": "Emilie",
+      "media": [
+        "avatar/emilie.webp",
+        "splash/emilie.webp",
+        "gacha/emilie.webp",
+        "card/emilie.webp",
+        "circle/emilie.webp",
+        "side/emilie.webp",
+        "namecard/emilie.webp",
+        "namecard-full/emilie.webp"
+      ]
+    },
+    {
+      "id": "10000100",
+      "name": "Kachina",
+      "media": [
+        "avatar/kachina.webp",
+        "splash/kachina.webp",
+        "gacha/kachina.webp",
+        "card/kachina.webp",
+        "circle/kachina.webp",
+        "side/kachina.webp",
+        "namecard-full/kachina.webp"
+      ]
+    },
+    {
+      "id": "10000101",
+      "name": "Kinich",
+      "media": [
+        "avatar/kinich.webp",
+        "splash/kinich.webp",
+        "gacha/kinich.webp",
+        "card/kinich.webp",
+        "circle/kinich.webp",
+        "side/kinich.webp",
+        "namecard-full/kinich.webp"
+      ]
+    },
+    {
+      "id": "10000102",
+      "name": "Mualani",
+      "media": [
+        "avatar/mualani.webp",
+        "splash/mualani.webp",
+        "gacha/mualani.webp",
+        "card/mualani.webp",
+        "circle/mualani.webp",
+        "side/mualani.webp",
+        "namecard-full/mualani.webp"
+      ]
+    },
+    {
+      "id": "10000103",
+      "name": "Xilonen",
+      "media": [
+        "avatar/xilonen.webp",
+        "splash/xilonen.webp",
+        "gacha/xilonen.webp",
+        "card/xilonen.webp",
+        "circle/xilonen.webp",
+        "side/xilonen.webp",
+        "namecard-full/xilonen.webp",
+        "echo/xilonen.webp"
+      ]
+    },
+    {
+      "id": "10000104",
+      "name": "Chasca",
+      "media": [
+        "avatar/chasca.webp",
+        "splash/chasca.webp",
+        "gacha/chasca.webp",
+        "card/chasca.webp",
+        "circle/chasca.webp",
+        "side/chasca.webp",
+        "namecard-full/chasca.webp"
+      ]
+    },
+    {
+      "id": "10000105",
+      "name": "Ororon",
+      "media": [
+        "avatar/ororon.webp",
+        "splash/ororon.webp",
+        "gacha/ororon.webp",
+        "card/ororon.webp",
+        "circle/ororon.webp",
+        "side/ororon.webp",
+        "namecard-icon/ororon.webp",
+        "namecard-full/ororon.webp"
+      ]
+    },
+    {
+      "id": "10000106",
+      "name": "Mavuika",
+      "media": [
+        "avatar/mavuika.webp",
+        "splash/mavuika.webp",
+        "gacha/mavuika.webp",
+        "card/mavuika.webp",
+        "circle/mavuika.webp",
+        "side/mavuika.webp",
+        "namecard-full/mavuika.webp"
+      ]
+    },
+    {
+      "id": "10000107",
+      "name": "Citlali",
+      "media": [
+        "avatar/citlali.webp",
+        "splash/citlali.webp",
+        "gacha/citlali.webp",
+        "card/citlali.webp",
+        "circle/citlali.webp",
+        "side/citlali.webp",
+        "namecard-full/citlali.webp",
+        "costume/citlali-210701.webp"
+      ]
+    },
+    {
+      "id": "10000108",
+      "name": "Lan Yan",
+      "media": [
+        "avatar/lan-yan.webp",
+        "splash/lan-yan.webp",
+        "gacha/lan-yan.webp",
+        "card/lan-yan.webp",
+        "circle/lan-yan.webp",
+        "side/lan-yan.webp",
+        "namecard-full/lan-yan.webp"
+      ]
+    },
+    {
+      "id": "10000109",
+      "name": "Yumemizuki Mizuki",
+      "media": [
+        "avatar/yumemizuki-mizuki.webp",
+        "splash/yumemizuki-mizuki.webp",
+        "gacha/yumemizuki-mizuki.webp",
+        "card/yumemizuki-mizuki.webp",
+        "circle/yumemizuki-mizuki.webp",
+        "namecard-full/yumemizuki-mizuki.webp"
+      ]
+    },
+    {
+      "id": "10000110",
+      "name": "Iansan",
+      "media": [
+        "avatar/iansan.webp",
+        "splash/iansan.webp",
+        "gacha/iansan.webp",
+        "card/iansan.webp",
+        "circle/iansan.webp",
+        "side/iansan.webp",
+        "namecard-icon/iansan.webp",
+        "namecard/iansan.webp",
+        "namecard-full/iansan.webp"
+      ]
+    },
+    {
+      "id": "10000111",
+      "name": "Varesa",
+      "media": [
+        "avatar/varesa.webp",
+        "splash/varesa.webp",
+        "gacha/varesa.webp",
+        "card/varesa.webp",
+        "circle/varesa.webp",
+        "side/varesa.webp",
+        "namecard-icon/varesa.webp",
+        "namecard/varesa.webp",
+        "namecard-full/varesa.webp"
+      ]
+    },
+    {
+      "id": "10000112",
+      "name": "Escoffier",
+      "media": [
+        "avatar/escoffier.webp",
+        "splash/escoffier.webp",
+        "gacha/escoffier.webp",
+        "card/escoffier.webp",
+        "circle/escoffier.webp",
+        "side/escoffier.webp",
+        "namecard-icon/escoffier.webp",
+        "namecard/escoffier.webp",
+        "namecard-full/escoffier.webp"
+      ]
+    },
+    {
+      "id": "10000113",
+      "name": "Ifa",
+      "media": [
+        "avatar/ifa.webp",
+        "splash/ifa.webp",
+        "gacha/ifa.webp",
+        "card/ifa.webp",
+        "circle/ifa.webp",
+        "side/ifa.webp",
+        "namecard-icon/ifa.webp",
+        "namecard/ifa.webp",
+        "namecard-full/ifa.webp"
+      ]
+    },
+    {
+      "id": "10000114",
+      "name": "Skirk",
+      "media": [
+        "avatar/skirk.webp",
+        "splash/skirk.webp",
+        "gacha/skirk.webp",
+        "card/skirk.webp",
+        "circle/skirk.webp",
+        "namecard-full/skirk.webp"
+      ]
+    },
+    {
+      "id": "10000115",
+      "name": "Dahlia",
+      "media": [
+        "avatar/dahlia.webp",
+        "splash/dahlia.webp",
+        "gacha/dahlia.webp",
+        "card/dahlia.webp",
+        "circle/dahlia.webp",
+        "namecard-full/dahlia.webp"
+      ]
+    },
+    {
+      "id": "10000116",
+      "name": "Ineffa",
+      "media": [
+        "avatar/ineffa.webp",
+        "splash/ineffa.webp",
+        "gacha/ineffa.webp",
+        "card/ineffa.webp",
+        "circle/ineffa.webp",
+        "side/ineffa.webp",
+        "namecard-full/ineffa.webp"
+      ]
+    },
+    {
+      "id": "10000119",
+      "name": "Lauma",
+      "media": [
+        "avatar/lauma.webp",
+        "splash/lauma.webp",
+        "gacha/lauma.webp",
+        "card/lauma.webp",
+        "circle/lauma.webp",
+        "side/lauma.webp",
+        "namecard/lauma.webp",
+        "namecard-full/lauma.webp"
+      ]
+    },
+    {
+      "id": "10000120",
+      "name": "Flins",
+      "media": [
+        "avatar/flins.webp",
+        "splash/flins.webp",
+        "gacha/flins.webp",
+        "card/flins.webp",
+        "circle/flins.webp",
+        "side/flins.webp",
+        "namecard/flins.webp",
+        "namecard-full/flins.webp"
+      ]
+    },
+    {
+      "id": "10000121",
+      "name": "Aino",
+      "media": [
+        "avatar/aino.webp",
+        "splash/aino.webp",
+        "gacha/aino.webp",
+        "card/aino.webp",
+        "circle/aino.webp",
+        "side/aino.webp",
+        "namecard/aino.webp",
+        "namecard-full/aino.webp"
+      ]
+    },
+    {
+      "id": "10000122",
+      "name": "Nefer",
+      "media": [
+        "avatar/nefer.webp",
+        "splash/nefer.webp",
+        "gacha/nefer.webp",
+        "side/nefer.webp",
+        "namecard-full/nefer.webp"
+      ]
+    },
+    {
+      "id": "10000123",
+      "name": "Durin",
+      "media": [
+        "avatar/durin.webp",
+        "splash/durin.webp",
+        "gacha/durin.webp",
+        "namecard-full/durin.webp",
+        "costume/durin-212301.webp"
+      ]
+    },
+    {
+      "id": "10000124",
+      "name": "Jahoda",
+      "media": [
+        "avatar/jahoda.webp",
+        "splash/jahoda.webp",
+        "gacha/jahoda.webp",
+        "circle/jahoda.webp",
+        "side/jahoda.webp",
+        "namecard-full/jahoda.webp"
+      ]
+    },
+    {
+      "id": "10000125",
+      "name": "Columbina",
+      "media": [
+        "avatar/columbina.webp",
+        "splash/columbina.webp",
+        "gacha/columbina.webp",
+        "namecard-full/columbina.webp"
+      ]
+    },
+    {
+      "id": "10000126",
+      "name": "Zibai",
+      "media": [
+        "avatar/zibai.webp",
+        "splash/zibai.webp",
+        "gacha/zibai.webp",
+        "namecard-full/zibai.webp"
+      ]
+    },
+    {
+      "id": "10000127",
+      "name": "Illuga",
+      "media": [
+        "avatar/illuga.webp",
+        "splash/illuga.webp",
+        "gacha/illuga.webp",
+        "namecard-full/illuga.webp"
+      ]
+    },
+    {
+      "id": "10000128",
+      "name": "Varka",
+      "media": [
+        "avatar/varka.webp",
+        "splash/varka.webp",
+        "gacha/varka.webp",
+        "circle/varka.webp",
+        "namecard-full/varka.webp"
+      ]
+    },
+    {
+      "id": "10000129",
+      "name": "Lohen",
+      "media": [
+        "avatar/lohen.webp",
+        "splash/lohen.webp",
+        "gacha/lohen.webp",
+        "card/lohen.webp",
+        "circle/lohen.webp",
+        "side/lohen.webp",
+        "namecard/lohen.webp",
+        "namecard-full/lohen.webp"
+      ]
+    },
+    {
+      "id": "10000130",
+      "name": "Linnea",
+      "media": [
+        "avatar/linnea.webp",
+        "splash/linnea.webp",
+        "gacha/linnea.webp",
+        "card/linnea.webp",
+        "circle/linnea.webp",
+        "side/linnea.webp",
+        "namecard-icon/linnea.webp",
+        "namecard/linnea.webp",
+        "namecard-full/linnea.webp"
+      ]
+    },
+    {
+      "id": "10000131",
+      "name": "Nicole",
+      "media": [
+        "avatar/nicole.webp",
+        "splash/nicole.webp",
+        "gacha/nicole.webp",
+        "card/nicole.webp",
+        "circle/nicole.webp",
+        "namecard/nicole.webp",
+        "namecard-full/nicole.webp"
+      ]
+    },
+    {
+      "id": "10000132",
+      "name": "Prune",
+      "media": [
+        "avatar/prune.webp",
+        "splash/prune.webp",
+        "gacha/prune.webp",
+        "card/prune.webp",
+        "circle/prune.webp",
+        "side/prune.webp",
+        "namecard/prune.webp",
+        "namecard-full/prune.webp"
+      ]
+    },
+    {
+      "id": "10000133",
+      "name": "Sandrone",
+      "media": [
+        "avatar/sandrone.webp",
+        "splash/sandrone.webp",
+        "gacha/sandrone.webp",
+        "card/sandrone.webp",
+        "circle/sandrone.webp",
+        "side/sandrone.webp",
+        "namecard-icon/sandrone.webp",
+        "namecard/sandrone.webp",
+        "namecard-full/sandrone.webp"
+      ]
+    },
+    {
+      "id": "10000134",
+      "name": "Aether",
+      "media": [
+        "avatar/aether.webp",
+        "splash/aether.webp",
+        "card/aether.webp",
+        "circle/aether.webp",
+        "side/aether.webp"
+      ]
+    },
+    {
+      "id": "10000135",
+      "name": "Lumine",
+      "media": [
+        "avatar/lumine.webp",
+        "splash/lumine.webp",
+        "card/lumine.webp",
+        "circle/lumine.webp",
+        "side/lumine.webp"
+      ]
+    },
+    {
+      "id": "10000136",
+      "name": "Mitya",
+      "media": [
+        "avatar/mitya.webp",
+        "splash/mitya.webp",
+        "gacha/mitya.webp",
+        "namecard-full/mitya.webp"
+      ]
+    },
+    {
+      "id": "10000137",
+      "name": "Valeriy",
+      "media": [
+        "avatar/valeriy.webp",
+        "splash/valeriy.webp",
+        "gacha/valeriy.webp",
+        "side/valeriy.webp",
+        "namecard-full/valeriy.webp"
+      ]
+    },
+    {
+      "id": "10000140",
+      "name": "Vodyanitsa",
+      "media": [
+        "avatar/vodyanitsa.webp",
+        "splash/vodyanitsa.webp",
+        "gacha/vodyanitsa.webp",
+        "card/vodyanitsa.webp",
+        "circle/vodyanitsa.webp",
+        "side/vodyanitsa.webp",
+        "namecard-icon/vodyanitsa.webp",
+        "namecard/vodyanitsa.webp",
+        "namecard-full/vodyanitsa.webp"
+      ]
+    },
+    {
+      "id": "10000142",
+      "name": "Pingmo",
+      "media": [
+        "avatar/pingmo.webp",
+        "splash/pingmo.webp",
+        "gacha/pingmo.webp",
+        "card/pingmo.webp",
+        "circle/pingmo.webp",
+        "side/pingmo.webp",
+        "namecard-icon/pingmo.webp",
+        "namecard/pingmo.webp",
+        "namecard-full/pingmo.webp"
+      ]
+    },
+    {
+      "id": "10000143",
+      "name": "Vesna",
+      "media": [
+        "avatar/vesna.webp",
+        "splash/vesna.webp",
+        "gacha/vesna.webp",
+        "card/vesna.webp",
+        "circle/vesna.webp",
+        "side/vesna.webp",
+        "namecard-icon/vesna.webp",
+        "namecard/vesna.webp",
+        "namecard-full/vesna.webp"
+      ]
+    },
+    {
+      "id": "10000144",
+      "name": "Qingping",
+      "media": [
+        "avatar/qingping.webp",
+        "splash/qingping.webp",
+        "gacha/qingping.webp",
+        "card/qingping.webp",
+        "circle/qingping.webp",
+        "side/qingping.webp",
+        "namecard-icon/qingping.webp",
+        "namecard/qingping.webp",
+        "namecard-full/qingping.webp"
+      ]
+    },
+    {
+      "id": "10000147",
+      "name": "Danica",
+      "media": [
+        "avatar/danica.webp",
+        "splash/danica.webp",
+        "gacha/danica.webp",
+        "card/danica.webp",
+        "side/danica.webp",
+        "namecard-icon/danica.webp",
+        "namecard/danica.webp",
+        "namecard-full/danica.webp"
+      ]
+    },
+    {
+      "id": "10000148",
+      "name": "Alyosha",
+      "media": [
+        "avatar/alyosha.webp",
+        "splash/alyosha.webp",
+        "gacha/alyosha.webp",
+        "card/alyosha.webp",
+        "circle/alyosha.webp",
+        "side/alyosha.webp",
+        "namecard-icon/alyosha.webp",
+        "namecard/alyosha.webp",
+        "namecard-full/alyosha.webp"
+      ]
+    },
+    {
+      "id": "10000149",
+      "name": "Anastasya",
+      "media": [
+        "avatar/anastasya.webp",
+        "splash/anastasya.webp",
+        "gacha/anastasya.webp",
+        "card/anastasya.webp",
+        "circle/anastasya.webp",
+        "side/anastasya.webp",
+        "namecard-icon/anastasya.webp",
+        "namecard/anastasya.webp",
+        "namecard-full/anastasya.webp"
+      ]
+    },
+    {
+      "id": "10000150",
+      "name": "Odette",
+      "media": [
+        "avatar/odette.webp",
+        "splash/odette.webp",
+        "gacha/odette.webp",
+        "card/odette.webp",
+        "circle/odette.webp",
+        "side/odette.webp",
+        "namecard-icon/odette.webp",
+        "namecard/odette.webp",
+        "namecard-full/odette.webp"
+      ]
+    },
+    {
+      "id": "10000005-2",
+      "name": "Aether",
+      "media": [
+        "avatar/aether.webp",
+        "splash/aether.webp",
+        "card/aether.webp",
+        "circle/aether.webp",
+        "side/aether.webp",
+        "costume/aether-200501.webp"
+      ]
+    },
+    {
+      "id": "10000005-3",
+      "name": "Aether",
+      "media": [
+        "avatar/aether.webp",
+        "splash/aether.webp",
+        "card/aether.webp",
+        "circle/aether.webp",
+        "side/aether.webp",
+        "costume/aether-200501.webp"
+      ]
+    },
+    {
+      "id": "10000005-4",
+      "name": "Aether",
+      "media": [
+        "avatar/aether.webp",
+        "splash/aether.webp",
+        "card/aether.webp",
+        "circle/aether.webp",
+        "side/aether.webp",
+        "costume/aether-200501.webp"
+      ]
+    },
+    {
+      "id": "10000005-5",
+      "name": "Aether",
+      "media": [
+        "avatar/aether.webp",
+        "splash/aether.webp",
+        "card/aether.webp",
+        "circle/aether.webp",
+        "side/aether.webp",
+        "costume/aether-200501.webp"
+      ]
+    },
+    {
+      "id": "10000005-6",
+      "name": "Aether",
+      "media": [
+        "avatar/aether.webp",
+        "splash/aether.webp",
+        "card/aether.webp",
+        "circle/aether.webp",
+        "side/aether.webp",
+        "costume/aether-200501.webp"
+      ]
+    },
+    {
+      "id": "10000005-7",
+      "name": "Aether",
+      "media": [
+        "avatar/aether.webp",
+        "splash/aether.webp",
+        "card/aether.webp",
+        "circle/aether.webp",
+        "side/aether.webp",
+        "costume/aether-200501.webp"
+      ]
+    },
+    {
+      "id": "10000005-8",
+      "name": "Aether",
+      "media": [
+        "avatar/aether.webp",
+        "splash/aether.webp",
+        "card/aether.webp",
+        "circle/aether.webp",
+        "side/aether.webp",
+        "costume/aether-200501.webp"
+      ]
+    },
+    {
+      "id": "10000007-2",
+      "name": "Lumine",
+      "media": [
+        "avatar/lumine.webp",
+        "splash/lumine.webp",
+        "card/lumine.webp",
+        "circle/lumine.webp",
+        "side/lumine.webp",
+        "costume/lumine-200701.webp"
+      ]
+    },
+    {
+      "id": "10000007-3",
+      "name": "Lumine",
+      "media": [
+        "avatar/lumine.webp",
+        "splash/lumine.webp",
+        "card/lumine.webp",
+        "circle/lumine.webp",
+        "side/lumine.webp",
+        "costume/lumine-200701.webp"
+      ]
+    },
+    {
+      "id": "10000007-4",
+      "name": "Lumine",
+      "media": [
+        "avatar/lumine.webp",
+        "splash/lumine.webp",
+        "card/lumine.webp",
+        "circle/lumine.webp",
+        "side/lumine.webp",
+        "costume/lumine-200701.webp"
+      ]
+    },
+    {
+      "id": "10000007-5",
+      "name": "Lumine",
+      "media": [
+        "avatar/lumine.webp",
+        "splash/lumine.webp",
+        "card/lumine.webp",
+        "circle/lumine.webp",
+        "side/lumine.webp",
+        "costume/lumine-200701.webp"
+      ]
+    },
+    {
+      "id": "10000007-6",
+      "name": "Lumine",
+      "media": [
+        "avatar/lumine.webp",
+        "splash/lumine.webp",
+        "card/lumine.webp",
+        "circle/lumine.webp",
+        "side/lumine.webp",
+        "costume/lumine-200701.webp"
+      ]
+    },
+    {
+      "id": "10000007-7",
+      "name": "Lumine",
+      "media": [
+        "avatar/lumine.webp",
+        "splash/lumine.webp",
+        "card/lumine.webp",
+        "circle/lumine.webp",
+        "side/lumine.webp",
+        "costume/lumine-200701.webp"
+      ]
+    },
+    {
+      "id": "10000007-8",
+      "name": "Lumine",
+      "media": [
+        "avatar/lumine.webp",
+        "splash/lumine.webp",
+        "card/lumine.webp",
+        "circle/lumine.webp",
+        "side/lumine.webp",
+        "costume/lumine-200701.webp"
+      ]
+    },
+    {
+      "id": "10000117-2",
+      "name": "Manekin",
+      "media": [
+        "avatar/manekin.webp",
+        "splash/manekin.webp"
+      ]
+    },
+    {
+      "id": "10000117-3",
+      "name": "Manekin",
+      "media": [
+        "avatar/manekin.webp",
+        "splash/manekin.webp"
+      ]
+    },
+    {
+      "id": "10000117-4",
+      "name": "Manekin",
+      "media": [
+        "avatar/manekin.webp",
+        "splash/manekin.webp"
+      ]
+    },
+    {
+      "id": "10000117-5",
+      "name": "Manekin",
+      "media": [
+        "avatar/manekin.webp",
+        "splash/manekin.webp"
+      ]
+    },
+    {
+      "id": "10000117-6",
+      "name": "Manekin",
+      "media": [
+        "avatar/manekin.webp",
+        "splash/manekin.webp"
+      ]
+    },
+    {
+      "id": "10000117-7",
+      "name": "Manekin",
+      "media": [
+        "avatar/manekin.webp",
+        "splash/manekin.webp"
+      ]
+    },
+    {
+      "id": "10000117-8",
+      "name": "Manekin",
+      "media": [
+        "avatar/manekin.webp",
+        "splash/manekin.webp"
+      ]
+    },
+    {
+      "id": "10000118-2",
+      "name": "Manekina",
+      "media": [
+        "avatar/manekina.webp",
+        "splash/manekina.webp"
+      ]
+    },
+    {
+      "id": "10000118-3",
+      "name": "Manekina",
+      "media": [
+        "avatar/manekina.webp",
+        "splash/manekina.webp"
+      ]
+    },
+    {
+      "id": "10000118-4",
+      "name": "Manekina",
+      "media": [
+        "avatar/manekina.webp",
+        "splash/manekina.webp"
+      ]
+    },
+    {
+      "id": "10000118-5",
+      "name": "Manekina",
+      "media": [
+        "avatar/manekina.webp",
+        "splash/manekina.webp"
+      ]
+    },
+    {
+      "id": "10000118-6",
+      "name": "Manekina",
+      "media": [
+        "avatar/manekina.webp",
+        "splash/manekina.webp"
+      ]
+    },
+    {
+      "id": "10000118-7",
+      "name": "Manekina",
+      "media": [
+        "avatar/manekina.webp",
+        "splash/manekina.webp"
+      ]
+    },
+    {
+      "id": "10000118-8",
+      "name": "Manekina",
+      "media": [
+        "avatar/manekina.webp",
+        "splash/manekina.webp"
+      ]
+    }
+  ]
+}
