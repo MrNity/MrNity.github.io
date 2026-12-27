@@ -1,0 +1,29 @@
+{
+  "game": "zzz",
+  "items": [
+    {
+      "id": "boopon",
+      "name": "Банбулет",
+      "icon": "https://nyanpa.su/cdn/zzz/items/boopon.webp",
+      "source": "assets/images/zzz/boopon.webp"
+    },
+    {
+      "id": "denny",
+      "name": "Денни",
+      "icon": "https://nyanpa.su/cdn/zzz/items/denny.png",
+      "source": "assets/images/zzz/denny.png"
+    },
+    {
+      "id": "gems",
+      "name": "Полихромы",
+      "icon": "https://nyanpa.su/cdn/zzz/items/gems.webp",
+      "source": "assets/images/zzz/polyhrome.webp"
+    },
+    {
+      "id": "tape",
+      "name": "Шифрокопия",
+      "icon": "https://nyanpa.su/cdn/zzz/items/tape.webp",
+      "source": "assets/images/zzz/master tape.webp"
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "game": "genshin",
+  "items": [
+    {
+      "id": "gems",
+      "name": "Камни Истока",
+      "icon": "https://nyanpa.su/cdn/genshin/items/gems.png",
+      "source": "assets/images/genshin/Item_Primogem.png"
+    },
+    {
+      "id": "item-104002",
+      "name": "Опыт искателя приключений",
+      "icon": "https://nyanpa.su/cdn/genshin/items/item-104002.png",
+      "source": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/3190775877db6975feb2aefdff7ef963.png"
+    },
+    {
+      "id": "item-104003",
+      "name": "Опыт героя",
+      "icon": "https://nyanpa.su/cdn/genshin/items/item-104003.png",
+      "source": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/83c367f4bc16c7b4f1d93a25fd828cd6.png"
+    },
+    {
+      "id": "item-104013",
+      "name": "Волшебная руда усиления",
+      "icon": "https://nyanpa.su/cdn/genshin/items/item-104013.png",
+      "source": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/8f5a55008fb5b959c359563220890b6f.png"
+    },
+    {
+      "id": "item-104112",
+      "name": "Фрагмент агата Агнидус",
+      "icon": "https://nyanpa.su/cdn/genshin/items/item-104112.png",
+      "source": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/b53db4ba6c9a4840e7b844f46703fd21.png"
+    },
+    {
+      "id": "item-104122",
+      "name": "Фрагмент лазурита Варунада",
+      "icon": "https://nyanpa.su/cdn/genshin/items/item-104122.png",
+      "source": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/fc3a89a644e48b89bc5464dff55039af.png"
+    },
+    {
+      "id": "item-104132",
+      "name": "Фрагмент изумруда Нагадус",
+      "icon": "https://nyanpa.su/cdn/genshin/items/item-104132.png",
+      "source": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/464d55a8e7a90bd94e6cdce783805959.png"
+    },
+    {
+      "id": "item-104142",
+      "name": "Фрагмент аметиста Ваджрада",
+      "icon": "https://nyanpa.su/cdn/genshin/items/item-104142.png",
+      "source": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/aed02c6795884973a597c86d2507f5b2.png"
+    },
+    {
+      "id": "item-104152",
+      "name": "Фрагмент бирюзы Вайюда",
+      "icon": "https://nyanpa.su/cdn/genshin/items/item-104152.png",
+      "source": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/c3c8fe02bd7778a9e9e2befc1835c51c.png"
+    },
+    {
+      "id": "item-104162",
+      "name": "Фрагмент нефрита Шивада",
+      "icon": "https://nyanpa.su/cdn/genshin/items/item-104162.png",
+      "source": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/f8b6ce7f096e294231cef28326cb6683.png"
+    },
+    {
+      "id": "item-104172",
+      "name": "Фрагмент топаза Притхива",
+      "icon": "https://nyanpa.su/cdn/genshin/items/item-104172.png",
+      "source": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/0949ad6d7c3e8f3bd577b30f5f2aa283.png"
+    },
+    {
+      "id": "item-104319",
+      "name": "Корона прозрения",
+      "icon": "https://nyanpa.su/cdn/genshin/items/item-104319.png",
+      "source": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/bf059be872ce72f035e3df38da065e89.png"
+    },
+    {
+      "id": "item-104321",
+      "name": "Указания о «Бренности»",
+      "icon": "https://nyanpa.su/cdn/genshin/items/item-104321.png",
+      "source": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/560265533039bb10bd5c776f85d914b4.png"
+    },
+    {
+      "id": "item-104324",
+      "name": "Указания об «Изяществе»",
+      "icon": "https://nyanpa.su/cdn/genshin/items/item-104324.png",
+      "source": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/63a24b47087709c6a98bdff06c748150.png"
+    },
+    {
+      "id": "item-104327",
+      "name": "Указания о «Свете»",
+      "icon": "https://nyanpa.su/cdn/genshin/items/item-104327.png",
+      "source": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/63ea68cedc49998266009ae04a82dd79.png"
+    },
+    {
+      "id": "item-104330",
+      "name": "Указания о «Наставлениях»",
+      "icon": "https://nyanpa.su/cdn/genshin/items/item-104330.png",
+      "source": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/07404aab6b0afa78286a38ea1f70f89b.png"
+    },
+    {
+      "id": "item-104333",
+      "name": "Указания об «Остроумии»",
+      "icon": "https://nyanpa.su/cdn/genshin/items/item-104333.png",
+      "source": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/e3fa5b7168ad455158aa812db13b91d9.png"
+    },
+    {
+      "id": "item-104336",
+      "name": "Указания о «Честности»",
+      "icon": "https://nyanpa.su/cdn/genshin/items/item-104336.png",
+      "source": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/6cd3275b325388840b8239b03a38b5d9.png"
+    },
+    {
+      "id": "item-104348",
+      "name": "Указания о «Соперничестве»",
+      "icon": "https://nyanpa.su/cdn/genshin/items/item-104348.png",
+      "source": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/b098bbd379a05fefda6e59dcacf4e8e7.png"
+    },
+    {
+      "id": "item-104351",
+      "name": "Указания о «Сжигании»",
+      "icon": "https://nyanpa.su/cdn/genshin/items/item-104351.png",
+      "source": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/489bb2ef7a705feb69ea9e374d4ce404.png"
+    },
+    {
+      "id": "item-104354",
+      "name": "Указания о «Раздоре»",
+      "icon": "https://nyanpa.su/cdn/genshin/items/item-104354.png",
+      "source": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/7c35153f90364d02c80bd87323fea592.png"
+    },
+    {
+      "id": "item-104365",
+      "name": "Учения о «Милосердии»",
+      "icon": "https://nyanpa.su/cdn/genshin/items/item-104365.png",
+      "source": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/942bd75944577b6a2924cdc633512970.png"
+    },
+    {
+      "id": "item-104366",
+      "name": "Указания о «Милосердии»",
+      "icon": "https://nyanpa.su/cdn/genshin/items/item-104366.png",
+      "source": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/ae44b2c8f34c7de009f074a36459cd62.png"
+    },
+    {
+      "id": "item-104367",
+      "name": "Философия о «Милосердии»",
+      "icon": "https://nyanpa.su/cdn/genshin/items/item-104367.png",
+      "source": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/5e227495a62339011ab02c041551e46a.png"
+    },
+    {
+      "id": "item-104368",
+      "name": "Учения о «Стойкости»",
+      "icon": "https://nyanpa.su/cdn/genshin/items/item-104368.png",
+      "source": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/9abd23bda582f9f7321ec67892fdc4a8.png"
+    },
+    {
+      "id": "item-104369",
+      "name": "Указания о «Стойкости»",
+      "icon": "https://nyanpa.su/cdn/genshin/items/item-104369.png",
+      "source": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/329c050a11f93509778db724521be91a.png"
+    },
+    {
+      "id": "item-104370",
+      "name": "Философия о «Стойкости»",
+      "icon": "https://nyanpa.su/cdn/genshin/items/item-104370.png",
+      "source": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/75329609072fc38e4f79bcee041cc7a5.png"
+    },
+    {
+      "id": "item-104371",
+      "name": "Учения о «Славе»",
+      "icon": "https://nyanpa.su/cdn/genshin/items/item-104371.png",
+      "source": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/00ae71d14d5503c7e7fef5fd5596e7d1.png"
+    },
+    {
+      "id": "item-104372",
+      "name": "Указания о «Славе»",
+      "icon": "https://nyanpa.su/cdn/genshin/items/item-104372.png",
+      "source": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/49c17985b5f79430cf0e3950cf4916a5.png"
+    },
+    {
+      "id": "item-104373",
+      "name": "Философия о «Славе»",
+      "icon": "https://nyanpa.su/cdn/genshin/items/item-104373.png",
+      "source": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6a7ba976/fb08cfc19116cca0bf99e3cdb921e40b.png"
+    },
+    {
+      "id": "item-105002",
+      "name": "Священное масло",
+      "icon": "https://nyanpa.su/cdn/genshin/items/item-105002.png",
+      "source": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/f8783369f7417e8f52d81747a3ea183e.png"
+    },
+    {
+      "id": "item-105003",
+      "name": "Священная эссенция",
+      "icon": "https://nyanpa.su/cdn/genshin/items/item-105003.png",
+      "source": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/072e0e7314f48321b34d056a6a1d8ef6.png"
+    },
+    {
+      "id": "item-105005",
+      "name": "Освящённый эликсир",
+      "icon": "https://nyanpa.su/cdn/genshin/items/item-105005.png",
+      "source": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/b9cb6e2b1a75354bb241e2d6079a3c65.png"
+    },
+    {
+      "id": "item-105006",
+      "name": "Пыль просветления",
+      "icon": "https://nyanpa.su/cdn/genshin/items/item-105006.png",
+      "source": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6851f37b/fab4da768f6f2f23f065ccd7ac1efce5.png"
+    },
+    {
+      "id": "item-107012",
+      "name": "Переходная смола",
+      "icon": "https://nyanpa.su/cdn/genshin/items/item-107012.png",
+      "source": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/be0487bd0323269f5ac9f5fc885d23e2.png"
+    },
+    {
+      "id": "item-107021",
+      "name": "Счастливая монета",
+      "icon": "https://nyanpa.su/cdn/genshin/items/item-107021.png",
+      "source": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/bddb5ec01f91494e65157d2201c2a165.png"
+    },
+    {
+      "id": "item-117030",
+      "name": "Реликварий подземелья: Ранг II",
+      "icon": "https://nyanpa.su/cdn/genshin/items/item-117030.png",
+      "source": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/a961b5577eafc005d199f1d2f0b595d7.png"
+    },
+    {
+      "id": "item-117031",
+      "name": "Реликварий подземелья: Ранг I",
+      "icon": "https://nyanpa.su/cdn/genshin/items/item-117031.png",
+      "source": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/8ee2288648c40774aa87b3e90455b79b.png"
+    },
+    {
+      "id": "item-206",
+      "name": "Игрушечные медали",
+      "icon": "https://nyanpa.su/cdn/genshin/items/item-206.png",
+      "source": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/67c7f6c8/fc4e85aaaff1e9070abd8cadd2d30699.png"
+    },
+    {
+      "id": "item-341001",
+      "name": "Сияющий фантазм",
+      "icon": "https://nyanpa.su/cdn/genshin/items/item-341001.png",
+      "source": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6851f37b/63f43673861c8fc25221d717fb8752d6.png"
+    },
+    {
+      "id": "item-341002",
+      "name": "Сияющий фантазм - Истинное воплощение",
+      "icon": "https://nyanpa.su/cdn/genshin/items/item-341002.png",
+      "source": "https://act-webstatic.hoyoverse.com/hk4e/e20200928calculate/item_icon/6851f37b/ad486c0d6c53f70894a762f883d18f4d.png"
+    },
+    {
+      "id": "mora",
+      "name": "Мора",
+      "icon": "https://nyanpa.su/cdn/genshin/items/mora.webp",
+      "source": "assets/images/genshin/mora.webp"
+    }
+  ]
+}

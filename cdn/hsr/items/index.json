@@ -1,0 +1,161 @@
+{
+  "game": "hsr",
+  "items": [
+    {
+      "id": "credit",
+      "name": "Кредиты",
+      "icon": "https://nyanpa.su/cdn/hsr/items/credit.webp",
+      "source": "assets/images/hsr/credit.webp"
+    },
+    {
+      "id": "gems",
+      "name": "Звёздный нефрит",
+      "icon": "https://nyanpa.su/cdn/hsr/items/gems.webp",
+      "source": "assets/images/hsr/stellar jade.webp"
+    },
+    {
+      "id": "item-110112",
+      "name": "Безжизненный клинок",
+      "icon": "https://nyanpa.su/cdn/hsr/items/item-110112.png",
+      "source": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/7e5fbb95031dc031630f5231487426df.png"
+    },
+    {
+      "id": "item-110262",
+      "name": "Юбилейный выпуск «Пушистого скитальца»",
+      "icon": "https://nyanpa.su/cdn/hsr/items/item-110262.png",
+      "source": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c7e78377ee6edafe2a7f0d06990b0567.png"
+    },
+    {
+      "id": "item-1204",
+      "name": "Цзин Юань",
+      "icon": "https://nyanpa.su/cdn/hsr/items/item-1204.png",
+      "source": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/84dcc6f5544b88198384d527cb2e14e5.png"
+    },
+    {
+      "id": "item-1213",
+      "name": "Дань Хэн: Пожиратель Луны",
+      "icon": "https://nyanpa.su/cdn/hsr/items/item-1213.png",
+      "source": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/99514c9f36815e22bfb84bd0b1c16aa7.png"
+    },
+    {
+      "id": "item-1308",
+      "name": "Ахерон",
+      "icon": "https://nyanpa.su/cdn/hsr/items/item-1308.png",
+      "source": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/5117d1996da6d60397c94506dc1883b8.png"
+    },
+    {
+      "id": "item-131204",
+      "name": "Судьбоносный Эйдолон Цзин Юаня",
+      "icon": "https://nyanpa.su/cdn/hsr/items/item-131204.png",
+      "source": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/52f9f9e0e2ebd66aa1563538beb0e0a1.png"
+    },
+    {
+      "id": "item-131213",
+      "name": "Судьбоносный Эйдолон Дань Хэна: Пожирателя Луны",
+      "icon": "https://nyanpa.su/cdn/hsr/items/item-131213.png",
+      "source": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a5f1d57f9724a7408891cb9f8d0388f6.png"
+    },
+    {
+      "id": "item-131308",
+      "name": "Судьбоносный Эйдолон Ахерон",
+      "icon": "https://nyanpa.su/cdn/hsr/items/item-131308.png",
+      "source": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/663c243bc211c85c474b6eda0025bb6d.png"
+    },
+    {
+      "id": "item-213",
+      "name": "Путеводитель путешественника",
+      "icon": "https://nyanpa.su/cdn/hsr/items/item-213.png",
+      "source": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/835c8fbcd39880ab0892aa28950c3ae8.png"
+    },
+    {
+      "id": "item-220013",
+      "name": "Юный шеф-повар",
+      "icon": "https://nyanpa.su/cdn/hsr/items/item-220013.png",
+      "source": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/1cdd1e471c4fc1c55bb4e255a75b8694.png"
+    },
+    {
+      "id": "item-223",
+      "name": "Очищенный эфир",
+      "icon": "https://nyanpa.su/cdn/hsr/items/item-223.png",
+      "source": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3e97329f9bc6b7c2b984c74eeaa6262f.png"
+    },
+    {
+      "id": "item-227023",
+      "name": "Акульи выкрутасы",
+      "icon": "https://nyanpa.su/cdn/hsr/items/item-227023.png",
+      "source": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/702dfe152d522859e4acf216b095d6a7.png"
+    },
+    {
+      "id": "item-232",
+      "name": "Утраченные золотые частицы",
+      "icon": "https://nyanpa.su/cdn/hsr/items/item-232.png",
+      "source": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/5d456a3e8dda6982c06a255b0ee444bc.png"
+    },
+    {
+      "id": "item-233",
+      "name": "Утраченный кристалл",
+      "icon": "https://nyanpa.su/cdn/hsr/items/item-233.png",
+      "source": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/cc36442783e0e78095a4abe469ba6270.png"
+    },
+    {
+      "id": "item-235",
+      "name": "Обломки Реликвии",
+      "icon": "https://nyanpa.su/cdn/hsr/items/item-235.png",
+      "source": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/89a6b0a21f470d3abda1532d755319f3.png"
+    },
+    {
+      "id": "item-236",
+      "name": "Самомоделирующаяся смола",
+      "icon": "https://nyanpa.su/cdn/hsr/items/item-236.png",
+      "source": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/38487fbf43013f5d73276365f84d6e58.png"
+    },
+    {
+      "id": "item-239",
+      "name": "Ключ вмешательства",
+      "icon": "https://nyanpa.su/cdn/hsr/items/item-239.png",
+      "source": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/bef800305efa812044c827de53932935.png"
+    },
+    {
+      "id": "item-241",
+      "name": "Отпечатки судьбы",
+      "icon": "https://nyanpa.su/cdn/hsr/items/item-241.png",
+      "source": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/fed0e3a332401dcf18f9989667a5a2d8.png"
+    },
+    {
+      "id": "item-251006",
+      "name": "Эос",
+      "icon": "https://nyanpa.su/cdn/hsr/items/item-251006.png",
+      "source": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/a927ddb6489d209cb5fa18a71d0b92d1.png"
+    },
+    {
+      "id": "item-261",
+      "name": "Сияющий отсвет",
+      "icon": "https://nyanpa.su/cdn/hsr/items/item-261.png",
+      "source": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e9e9336e8def2317ac7e029a60ef3710.png"
+    },
+    {
+      "id": "item-262",
+      "name": "Нефритовое перо",
+      "icon": "https://nyanpa.su/cdn/hsr/items/item-262.png",
+      "source": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3f9ef99c9e0c6d2abb591333538d9b36.png"
+    },
+    {
+      "id": "item-263",
+      "name": "Пыль одинокой звезды",
+      "icon": "https://nyanpa.su/cdn/hsr/items/item-263.png",
+      "source": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c2f8c8a4b9606a3138aa08cbe11dec34.png"
+    },
+    {
+      "id": "item-281",
+      "name": "Золотой дух попутчика",
+      "icon": "https://nyanpa.su/cdn/hsr/items/item-281.png",
+      "source": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d2fe7069533cd3d200a258e281ef2e87.png"
+    },
+    {
+      "id": "pass",
+      "name": "Особый звёздный пропуск",
+      "icon": "https://nyanpa.su/cdn/hsr/items/pass.webp",
+      "source": "assets/images/hsr/special pass.webp"
+    }
+  ]
+}
