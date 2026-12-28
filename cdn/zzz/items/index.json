@@ -24,6 +24,12 @@
       "name": "Шифрокопия",
       "icon": "https://nyanpa.su/cdn/zzz/items/tape.webp",
       "source": "assets/images/zzz/master tape.webp"
+    },
+    {
+      "id": "master-tape",
+      "name": "Мастер-копия",
+      "icon": "https://nyanpa.su/cdn/zzz/items/master-tape.webp",
+      "source": "https://static.nanoka.cc/assets/zzz/GachaTicket1.webp"
     }
   ]
 }

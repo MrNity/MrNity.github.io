@@ -1,4 +1,47 @@
 {
   "game": "wuwa",
-  "items": []
+  "items": [
+    {
+      "id": "lustrous-tide",
+      "name": "Lustrous Tide",
+      "icon": "https://nyanpa.su/cdn/wuwa/items/lustrous-tide.webp",
+      "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconA/T_IconA_qpmy_UI.webp"
+    },
+    {
+      "id": "radiant-tide",
+      "name": "Radiant Tide",
+      "icon": "https://nyanpa.su/cdn/wuwa/items/radiant-tide.webp",
+      "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconA/T_IconA_jzmy_UI.webp"
+    },
+    {
+      "id": "forging-tide",
+      "name": "Forging Tide",
+      "icon": "https://nyanpa.su/cdn/wuwa/items/forging-tide.webp",
+      "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconA/T_IconA_jzmy_01_UI.webp"
+    },
+    {
+      "id": "voucher-of-reciprocal-tides",
+      "name": "Voucher of Reciprocal Tides",
+      "icon": "https://nyanpa.su/cdn/wuwa/items/voucher-of-reciprocal-tides.webp",
+      "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconA/T_IconA_jzmy_02_UI.webp"
+    },
+    {
+      "id": "dreamcatcher-tide",
+      "name": "Dreamcatcher Tide",
+      "icon": "https://nyanpa.su/cdn/wuwa/items/dreamcatcher-tide.webp",
+      "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconA/T_IconA_ck_1_UI.webp"
+    },
+    {
+      "id": "shadowforge-tide",
+      "name": "Shadowforge Tide",
+      "icon": "https://nyanpa.su/cdn/wuwa/items/shadowforge-tide.webp",
+      "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconA/T_IconA_ck_2_UI.webp"
+    },
+    {
+      "id": "gems",
+      "name": "Астрит",
+      "icon": "https://nyanpa.su/cdn/wuwa/items/gems.webp",
+      "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconA/T_IconA_zcpq_UI.webp"
+    }
+  ]
 }

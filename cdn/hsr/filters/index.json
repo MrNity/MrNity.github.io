@@ -1,0 +1,85 @@
+{
+  "game": "hsr",
+  "filters": [
+    {
+      "id": "Warrior",
+      "icon": "https://nyanpa.su/cdn/hsr/filters/Warrior.png",
+      "source": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/path/Destruction.png"
+    },
+    {
+      "id": "Rogue",
+      "icon": "https://nyanpa.su/cdn/hsr/filters/Rogue.png",
+      "source": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/path/Hunt.png"
+    },
+    {
+      "id": "Mage",
+      "icon": "https://nyanpa.su/cdn/hsr/filters/Mage.png",
+      "source": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/path/Erudition.png"
+    },
+    {
+      "id": "Shaman",
+      "icon": "https://nyanpa.su/cdn/hsr/filters/Shaman.png",
+      "source": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/path/Harmony.png"
+    },
+    {
+      "id": "Warlock",
+      "icon": "https://nyanpa.su/cdn/hsr/filters/Warlock.png",
+      "source": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/path/Nihility.png"
+    },
+    {
+      "id": "Knight",
+      "icon": "https://nyanpa.su/cdn/hsr/filters/Knight.png",
+      "source": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/path/Preservation.png"
+    },
+    {
+      "id": "Priest",
+      "icon": "https://nyanpa.su/cdn/hsr/filters/Priest.png",
+      "source": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/path/Abundance.png"
+    },
+    {
+      "id": "Memory",
+      "icon": "https://nyanpa.su/cdn/hsr/filters/Memory.png",
+      "source": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/path/Remembrance.png"
+    },
+    {
+      "id": "Elation",
+      "icon": "https://nyanpa.su/cdn/hsr/filters/Elation.png",
+      "source": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/path/Elation.png"
+    },
+    {
+      "id": "Physical",
+      "icon": "https://nyanpa.su/cdn/hsr/filters/Physical.png",
+      "source": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/element/Physical.png"
+    },
+    {
+      "id": "Fire",
+      "icon": "https://nyanpa.su/cdn/hsr/filters/Fire.png",
+      "source": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/element/Fire.png"
+    },
+    {
+      "id": "Ice",
+      "icon": "https://nyanpa.su/cdn/hsr/filters/Ice.png",
+      "source": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/element/Ice.png"
+    },
+    {
+      "id": "Thunder",
+      "icon": "https://nyanpa.su/cdn/hsr/filters/Thunder.png",
+      "source": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/element/Thunder.png"
+    },
+    {
+      "id": "Wind",
+      "icon": "https://nyanpa.su/cdn/hsr/filters/Wind.png",
+      "source": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/element/Wind.png"
+    },
+    {
+      "id": "Quantum",
+      "icon": "https://nyanpa.su/cdn/hsr/filters/Quantum.png",
+      "source": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/element/Quantum.png"
+    },
+    {
+      "id": "Imaginary",
+      "icon": "https://nyanpa.su/cdn/hsr/filters/Imaginary.png",
+      "source": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/element/Imaginary.png"
+    }
+  ]
+}

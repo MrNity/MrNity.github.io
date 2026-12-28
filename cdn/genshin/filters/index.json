@@ -1,0 +1,65 @@
+{
+  "game": "genshin",
+  "filters": [
+    {
+      "id": "pyro",
+      "icon": "https://nyanpa.su/cdn/genshin/filters/pyro.png",
+      "source": "https://paimon.moe/images/elements/pyro.png"
+    },
+    {
+      "id": "hydro",
+      "icon": "https://nyanpa.su/cdn/genshin/filters/hydro.png",
+      "source": "https://paimon.moe/images/elements/hydro.png"
+    },
+    {
+      "id": "anemo",
+      "icon": "https://nyanpa.su/cdn/genshin/filters/anemo.png",
+      "source": "https://paimon.moe/images/elements/anemo.png"
+    },
+    {
+      "id": "electro",
+      "icon": "https://nyanpa.su/cdn/genshin/filters/electro.png",
+      "source": "https://paimon.moe/images/elements/electro.png"
+    },
+    {
+      "id": "dendro",
+      "icon": "https://nyanpa.su/cdn/genshin/filters/dendro.png",
+      "source": "https://paimon.moe/images/elements/dendro.png"
+    },
+    {
+      "id": "cryo",
+      "icon": "https://nyanpa.su/cdn/genshin/filters/cryo.png",
+      "source": "https://paimon.moe/images/elements/cryo.png"
+    },
+    {
+      "id": "geo",
+      "icon": "https://nyanpa.su/cdn/genshin/filters/geo.png",
+      "source": "https://paimon.moe/images/elements/geo.png"
+    },
+    {
+      "id": "sword",
+      "icon": "https://nyanpa.su/cdn/genshin/filters/sword.png",
+      "source": "https://paimon.moe/images/weapons/sword.png"
+    },
+    {
+      "id": "claymore",
+      "icon": "https://nyanpa.su/cdn/genshin/filters/claymore.png",
+      "source": "https://paimon.moe/images/weapons/claymore.png"
+    },
+    {
+      "id": "polearm",
+      "icon": "https://nyanpa.su/cdn/genshin/filters/polearm.png",
+      "source": "https://paimon.moe/images/weapons/polearm.png"
+    },
+    {
+      "id": "catalyst",
+      "icon": "https://nyanpa.su/cdn/genshin/filters/catalyst.png",
+      "source": "https://paimon.moe/images/weapons/catalyst.png"
+    },
+    {
+      "id": "bow",
+      "icon": "https://nyanpa.su/cdn/genshin/filters/bow.png",
+      "source": "https://paimon.moe/images/weapons/bow.png"
+    }
+  ]
+}

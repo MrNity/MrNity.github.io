@@ -2,6 +2,8 @@ export const apiBase: string
 type Project = 'home' | 'checktasks' | 'sleep-tracker' | 'prices'
 export function isValidUID(uid: unknown): uid is string
 export function getUserUID(): string
+export function storedUID(): string | null
+export function hasLocalProfile(): boolean
 export function register(project: Project, uid?: string): Promise<unknown>
 export interface AccountProfile {
   discordUsername?: string | null

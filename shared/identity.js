@@ -45,6 +45,17 @@ export function isValidUID(uid) {
   return typeof uid === 'string' && /^\d{10}_(?:[a-z0-9]{8}|[a-f0-9]{32})_\d{2}$/.test(uid)
 }
 
+// Inspect the browser before a desktop handoff without creating a guest.
+export function storedUID() {
+  const stored = localStorage.getItem(uidKey)
+  const previous = localStorage.getItem(sleepKey)
+  return isValidUID(stored) ? stored : isValidUID(previous) ? previous : null
+}
+
+export function hasLocalProfile() {
+  return !!storedUID() || localKeys.some(key => localStorage.getItem(key) !== null)
+}
+
 export function getUserUID() {
   const stored = localStorage.getItem(uidKey)
   const previous = localStorage.getItem(sleepKey)
@@ -89,7 +100,7 @@ export async function register(project, uid = getUserUID()) {
     deviceId = randomId()
     localStorage.setItem(deviceKey, deviceId)
   }
-  const old = uid === getUserUID() && localStorage.getItem(oldTaskKey)
+  const old = uid === storedUID() && localStorage.getItem(oldTaskKey)
   const legacyKey = old && /^[a-f0-9]{32}$/.test(old) ? old : undefined
   const user = await accountRequest('me', 'PUT', { deviceId, project, legacyKey }, uid)
   if (legacyKey && getUserUID() === uid && localStorage.getItem(oldTaskKey) === legacyKey) {
@@ -127,7 +138,7 @@ function applyLocal(values) {
 // Save each profile's pending offline edits separately. Never upload the old user's
 // data under the new UID. A failed transfer must leave the active profile intact.
 export async function switchProfile(uid, project) {
-  const current = getUserUID()
+  const current = hasLocalProfile() ? getUserUID() : null
   if (current === uid) return
   const archive = id => 'nyanpasu-local-' + id
   const saved = localStorage.getItem(archive(uid))
@@ -154,19 +165,21 @@ export async function switchProfile(uid, project) {
     for (const key of preferenceKeys) if (typeof preferences?.[key] === 'string') next[key] = preferences[key]
   }
   await register(project, uid)
-  if (getUserUID() !== current) throw new Error('Профиль изменился в другой вкладке.')
+  if (storedUID() !== current || (!current && hasLocalProfile()))
+    throw new Error('Профиль изменился в другой вкладке.')
   const previous = readLocal()
-  localStorage.setItem(archive(current), JSON.stringify(previous))
+  if (current) localStorage.setItem(archive(current), JSON.stringify(previous))
   try {
     applyLocal(next)
     localStorage.setItem(sleepKey, uid)
-    localStorage.setItem('nyanpasu-previous', current)
+    if (current) localStorage.setItem('nyanpasu-previous', current)
     localStorage.setItem(uidKey, uid)
     localStorage.removeItem(archive(uid))
   } catch (error) {
-    localStorage.removeItem(archive(current))
+    if (current) localStorage.removeItem(archive(current))
     applyLocal(previous)
-    localStorage.setItem(sleepKey, current)
+    if (current) localStorage.setItem(sleepKey, current)
+    else localStorage.removeItem(sleepKey)
     throw error
   }
 }

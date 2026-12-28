@@ -1,0 +1,60 @@
+{
+  "game": "nte",
+  "filters": [
+    {
+      "id": "Incantation",
+      "icon": "https://nyanpa.su/cdn/nte/filters/Incantation.webp",
+      "source": "https://everness.info/data/icons/card/Type=Incantation.webp"
+    },
+    {
+      "id": "Gas",
+      "icon": "https://nyanpa.su/cdn/nte/filters/Gas.webp",
+      "source": "https://everness.info/data/icons/card/Type=Arc_Gas.webp"
+    },
+    {
+      "id": "Chaos",
+      "icon": "https://nyanpa.su/cdn/nte/filters/Chaos.webp",
+      "source": "https://everness.info/data/icons/card/Type=Chaos.webp"
+    },
+    {
+      "id": "Liquid",
+      "icon": "https://nyanpa.su/cdn/nte/filters/Liquid.webp",
+      "source": "https://everness.info/data/icons/card/Type=Arc_Liquid.webp"
+    },
+    {
+      "id": "Lakshana",
+      "icon": "https://nyanpa.su/cdn/nte/filters/Lakshana.webp",
+      "source": "https://everness.info/data/icons/card/Type=Lakshana.webp"
+    },
+    {
+      "id": "Anima",
+      "icon": "https://nyanpa.su/cdn/nte/filters/Anima.webp",
+      "source": "https://everness.info/data/icons/card/Type=Anima.webp"
+    },
+    {
+      "id": "Plasma",
+      "icon": "https://nyanpa.su/cdn/nte/filters/Plasma.webp",
+      "source": "https://everness.info/data/icons/card/Type=Arc_Plasma.webp"
+    },
+    {
+      "id": "Psyche",
+      "icon": "https://nyanpa.su/cdn/nte/filters/Psyche.webp",
+      "source": "https://everness.info/data/icons/card/Type=Psyche.webp"
+    },
+    {
+      "id": "Solid",
+      "icon": "https://nyanpa.su/cdn/nte/filters/Solid.webp",
+      "source": "https://everness.info/data/icons/card/Type=Arc_Solid.webp"
+    },
+    {
+      "id": "Cosmos",
+      "icon": "https://nyanpa.su/cdn/nte/filters/Cosmos.webp",
+      "source": "https://everness.info/data/icons/card/Type=Cosmos.webp"
+    },
+    {
+      "id": "Condensate",
+      "icon": "https://nyanpa.su/cdn/nte/filters/Condensate.webp",
+      "source": "https://everness.info/data/icons/card/Type=Arc_Synthesis.webp"
+    }
+  ]
+}

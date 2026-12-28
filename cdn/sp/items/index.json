@@ -1,4 +1,29 @@
 {
   "game": "sp",
-  "items": []
+  "items": [
+    {
+      "id": "gems",
+      "name": "Кристалл реактора",
+      "icon": "https://nyanpa.su/cdn/sp/items/gems.webp",
+      "source": "https://api.everness.info/sp/UI/Common/Atlas/Icon/Item_L/icon_item_770002.webp"
+    },
+    {
+      "id": "simulation-shot",
+      "name": "Simulation Shot",
+      "icon": "https://nyanpa.su/cdn/sp/items/simulation-shot.webp",
+      "source": "https://api.everness.info/sp/UI/Common/Atlas/Icon/Item_L/T_ItemLarge_Currency_21100001.webp"
+    },
+    {
+      "id": "judgement-shot",
+      "name": "Judgement Shot",
+      "icon": "https://nyanpa.su/cdn/sp/items/judgement-shot.webp",
+      "source": "https://api.everness.info/sp/UI/Common/Atlas/Icon/Item_L/T_ItemLarge_Currency_21100002.webp"
+    },
+    {
+      "id": "deduction-shot",
+      "name": "Deduction Shot",
+      "icon": "https://nyanpa.su/cdn/sp/items/deduction-shot.webp",
+      "source": "https://api.everness.info/sp/UI/Common/Atlas/Icon/Item_L/T_ItemLarge_Currency_21100005.webp"
+    }
+  ]
 }

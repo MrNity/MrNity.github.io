@@ -252,6 +252,18 @@
       "name": "Мора",
       "icon": "https://nyanpa.su/cdn/genshin/items/mora.webp",
       "source": "assets/images/genshin/mora.webp"
+    },
+    {
+      "id": "acquaint-fate",
+      "name": "Судьбоносные встречи",
+      "icon": "https://nyanpa.su/cdn/genshin/items/acquaint-fate.png",
+      "source": "https://enka.network/ui/UI_ItemIcon_224.png"
+    },
+    {
+      "id": "intertwined-fate",
+      "name": "Переплетающиеся судьбы",
+      "icon": "https://nyanpa.su/cdn/genshin/items/intertwined-fate.png",
+      "source": "https://enka.network/ui/UI_ItemIcon_223.png"
     }
   ]
 }

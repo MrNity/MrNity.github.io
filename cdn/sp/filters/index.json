@@ -1,0 +1,70 @@
+{
+  "game": "sp",
+  "filters": [
+    {
+      "id": "Gravitas",
+      "icon": "https://nyanpa.su/cdn/sp/filters/Gravitas.webp",
+      "source": "https://api.everness.info/sp/UI/Common/Atlas/Icon/Character/CharacterElement/icon_character_element_gravity.webp"
+    },
+    {
+      "id": "Hero",
+      "icon": "https://nyanpa.su/cdn/sp/filters/Hero.webp",
+      "source": "https://api.everness.info/sp/UI/Common/Atlas/Icon/Character/CharacterType/icon_character_charactertype_5.webp"
+    },
+    {
+      "id": "Glacies",
+      "icon": "https://nyanpa.su/cdn/sp/filters/Glacies.webp",
+      "source": "https://api.everness.info/sp/UI/Common/Atlas/Icon/Character/CharacterElement/icon_character_element_ice.webp"
+    },
+    {
+      "id": "Guardian",
+      "icon": "https://nyanpa.su/cdn/sp/filters/Guardian.webp",
+      "source": "https://api.everness.info/sp/UI/Common/Atlas/Icon/Character/CharacterType/icon_character_charactertype_1.webp"
+    },
+    {
+      "id": "Ignis",
+      "icon": "https://nyanpa.su/cdn/sp/filters/Ignis.webp",
+      "source": "https://api.everness.info/sp/UI/Common/Atlas/Icon/Character/CharacterElement/icon_character_element_fire.webp"
+    },
+    {
+      "id": "Outlaw",
+      "icon": "https://nyanpa.su/cdn/sp/filters/Outlaw.webp",
+      "source": "https://api.everness.info/sp/UI/Common/Atlas/Icon/Character/CharacterType/icon_character_charactertype_4.webp"
+    },
+    {
+      "id": "Radiatio",
+      "icon": "https://nyanpa.su/cdn/sp/filters/Radiatio.webp",
+      "source": "https://api.everness.info/sp/UI/Common/Atlas/Icon/Character/CharacterElement/icon_character_element_radiation.webp"
+    },
+    {
+      "id": "Alba",
+      "icon": "https://nyanpa.su/cdn/sp/filters/Alba.webp",
+      "source": "https://api.everness.info/sp/UI/Common/Atlas/Icon/Character/CharacterElement/icon_character_element_burst.webp"
+    },
+    {
+      "id": "Witness",
+      "icon": "https://nyanpa.su/cdn/sp/filters/Witness.webp",
+      "source": "https://api.everness.info/sp/UI/Common/Atlas/Icon/Character/CharacterType/icon_character_charactertype_6.webp"
+    },
+    {
+      "id": "Fulmen",
+      "icon": "https://nyanpa.su/cdn/sp/filters/Fulmen.webp",
+      "source": "https://api.everness.info/sp/UI/Common/Atlas/Icon/Character/CharacterElement/icon_character_element_thunder.webp"
+    },
+    {
+      "id": "Saviour",
+      "icon": "https://nyanpa.su/cdn/sp/filters/Saviour.webp",
+      "source": "https://api.everness.info/sp/UI/Common/Atlas/Icon/Character/CharacterType/icon_character_charactertype_2.webp"
+    },
+    {
+      "id": "Victim",
+      "icon": "https://nyanpa.su/cdn/sp/filters/Victim.webp",
+      "source": "https://api.everness.info/sp/UI/Common/Atlas/Icon/Character/CharacterType/icon_character_charactertype_3.webp"
+    },
+    {
+      "id": "Ferrugo",
+      "icon": "https://nyanpa.su/cdn/sp/filters/Ferrugo.webp",
+      "source": "https://api.everness.info/sp/UI/Common/Atlas/Icon/Character/CharacterElement/icon_character_element_corrosion.webp"
+    }
+  ]
+}

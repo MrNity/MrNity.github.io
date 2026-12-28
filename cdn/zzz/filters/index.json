@@ -1,0 +1,75 @@
+{
+  "game": "zzz",
+  "filters": [
+    {
+      "id": "Physics",
+      "icon": "https://nyanpa.su/cdn/zzz/filters/Physics.webp",
+      "source": "https://static.nanoka.cc/assets/zzz/IconPhysical.webp"
+    },
+    {
+      "id": "Fire",
+      "icon": "https://nyanpa.su/cdn/zzz/filters/Fire.webp",
+      "source": "https://static.nanoka.cc/assets/zzz/IconFire.webp"
+    },
+    {
+      "id": "Ice",
+      "icon": "https://nyanpa.su/cdn/zzz/filters/Ice.webp",
+      "source": "https://static.nanoka.cc/assets/zzz/IconIce.webp"
+    },
+    {
+      "id": "Elec",
+      "icon": "https://nyanpa.su/cdn/zzz/filters/Elec.webp",
+      "source": "https://static.nanoka.cc/assets/zzz/IconElectric.webp"
+    },
+    {
+      "id": "Wind",
+      "icon": "https://nyanpa.su/cdn/zzz/filters/Wind.webp",
+      "source": "https://static.nanoka.cc/assets/zzz/IconWind.webp"
+    },
+    {
+      "id": "Ether",
+      "icon": "https://nyanpa.su/cdn/zzz/filters/Ether.webp",
+      "source": "https://static.nanoka.cc/assets/zzz/IconEther.webp"
+    },
+    {
+      "id": "Lumen",
+      "icon": "https://nyanpa.su/cdn/zzz/filters/Lumen.webp",
+      "source": "https://static.nanoka.cc/assets/zzz/IconLumiflux.webp"
+    },
+    {
+      "id": "Attack",
+      "icon": "https://nyanpa.su/cdn/zzz/filters/Attack.webp",
+      "source": "https://static.nanoka.cc/assets/zzz/IconAttackType.webp"
+    },
+    {
+      "id": "Stun",
+      "icon": "https://nyanpa.su/cdn/zzz/filters/Stun.webp",
+      "source": "https://static.nanoka.cc/assets/zzz/IconStun.webp"
+    },
+    {
+      "id": "Anomaly",
+      "icon": "https://nyanpa.su/cdn/zzz/filters/Anomaly.webp",
+      "source": "https://static.nanoka.cc/assets/zzz/IconAnomaly.webp"
+    },
+    {
+      "id": "Support",
+      "icon": "https://nyanpa.su/cdn/zzz/filters/Support.webp",
+      "source": "https://static.nanoka.cc/assets/zzz/IconSupport.webp"
+    },
+    {
+      "id": "Defense",
+      "icon": "https://nyanpa.su/cdn/zzz/filters/Defense.webp",
+      "source": "https://static.nanoka.cc/assets/zzz/IconDefense.webp"
+    },
+    {
+      "id": "Rupture",
+      "icon": "https://nyanpa.su/cdn/zzz/filters/Rupture.webp",
+      "source": "https://static.nanoka.cc/assets/zzz/IconRupture.webp"
+    },
+    {
+      "id": "Armorer",
+      "icon": "https://nyanpa.su/cdn/zzz/filters/Armorer.webp",
+      "source": "https://static.nanoka.cc/assets/zzz/IconArmorer.webp"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "game": "wuwa",
+  "filters": [
+    {
+      "id": "Glacio",
+      "icon": "https://nyanpa.su/cdn/wuwa/filters/Glacio.webp",
+      "source": "https://wuwatracker.com/_next/static/media/glacio.28c28ae5.webp"
+    },
+    {
+      "id": "Gauntlets",
+      "icon": "https://nyanpa.su/cdn/wuwa/filters/Gauntlets.webp",
+      "source": "https://wuwatracker.com/_next/static/media/gauntlets.1e4bc1cf.webp"
+    },
+    {
+      "id": "Rectifier",
+      "icon": "https://nyanpa.su/cdn/wuwa/filters/Rectifier.webp",
+      "source": "https://wuwatracker.com/_next/static/media/rectifier.1a7c7f09.webp"
+    },
+    {
+      "id": "Pistols",
+      "icon": "https://nyanpa.su/cdn/wuwa/filters/Pistols.webp",
+      "source": "https://wuwatracker.com/_next/static/media/pistols.ca50e81e.webp"
+    },
+    {
+      "id": "Sword",
+      "icon": "https://nyanpa.su/cdn/wuwa/filters/Sword.webp",
+      "source": "https://wuwatracker.com/_next/static/media/sword.670ac792.webp"
+    },
+    {
+      "id": "Fusion",
+      "icon": "https://nyanpa.su/cdn/wuwa/filters/Fusion.webp",
+      "source": "https://wuwatracker.com/_next/static/media/fusion.6a59d6b9.webp"
+    },
+    {
+      "id": "Broadblade",
+      "icon": "https://nyanpa.su/cdn/wuwa/filters/Broadblade.webp",
+      "source": "https://wuwatracker.com/_next/static/media/broadblade.6129636b.webp"
+    },
+    {
+      "id": "Electro",
+      "icon": "https://nyanpa.su/cdn/wuwa/filters/Electro.webp",
+      "source": "https://wuwatracker.com/_next/static/media/electro.ddb87cf4.webp"
+    },
+    {
+      "id": "Spectro",
+      "icon": "https://nyanpa.su/cdn/wuwa/filters/Spectro.webp",
+      "source": "https://wuwatracker.com/_next/static/media/spectro.ad372b81.webp"
+    },
+    {
+      "id": "Aero",
+      "icon": "https://nyanpa.su/cdn/wuwa/filters/Aero.webp",
+      "source": "https://wuwatracker.com/_next/static/media/aero.900082bc.webp"
+    },
+    {
+      "id": "Havoc",
+      "icon": "https://nyanpa.su/cdn/wuwa/filters/Havoc.webp",
+      "source": "https://wuwatracker.com/_next/static/media/havoc.34c0a637.webp"
+    }
+  ]
+}

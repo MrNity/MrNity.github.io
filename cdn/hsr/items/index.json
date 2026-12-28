@@ -156,6 +156,12 @@
       "name": "Особый звёздный пропуск",
       "icon": "https://nyanpa.su/cdn/hsr/items/pass.webp",
       "source": "assets/images/hsr/special pass.webp"
+    },
+    {
+      "id": "star-rail-pass",
+      "name": "Звёздный пропуск",
+      "icon": "https://nyanpa.su/cdn/hsr/items/star-rail-pass.png",
+      "source": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/item/101.png"
     }
   ]
 }

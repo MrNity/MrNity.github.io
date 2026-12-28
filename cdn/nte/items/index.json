@@ -1,4 +1,35 @@
 {
   "game": "nte",
-  "items": []
+  "items": [
+    {
+      "id": "gems",
+      "name": "Аннулит",
+      "icon": "https://nyanpa.su/cdn/nte/items/gems.webp",
+      "source": "https://api.everness.info/data/assets/UI_Icon/Item/Icon_Ringstone.webp"
+    },
+    {
+      "id": "solid-dice",
+      "name": "Твёрдый кубик",
+      "icon": "https://nyanpa.su/cdn/nte/items/solid-dice.webp",
+      "source": "https://api.everness.info/data/assets/UI_Icon/item_100/Dicelimite_256.webp"
+    },
+    {
+      "id": "fabricated-dice",
+      "name": "Шулерский кубик",
+      "icon": "https://nyanpa.su/cdn/nte/items/fabricated-dice.webp",
+      "source": "https://api.everness.info/data/assets/UI_Icon/item_100/DiceNormal_256.webp"
+    },
+    {
+      "id": "tri-key",
+      "name": "Тройной ключ",
+      "icon": "https://nyanpa.su/cdn/nte/items/tri-key.webp",
+      "source": "https://api.everness.info/data/assets/UI_Icon/Item/YH_UI_item_triblekey.webp"
+    },
+    {
+      "id": "dsd-ticket",
+      "name": "Билет гача DSD",
+      "icon": "https://nyanpa.su/cdn/nte/items/dsd-ticket.webp",
+      "source": "https://api.everness.info/data/assets/UI_Icon/Item/ticket1.webp"
+    }
+  ]
 }
