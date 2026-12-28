@@ -12,7 +12,8 @@ function allowedImage(rawUrl) {
 
     return (
       url.origin === scopeUrl.origin &&
-      (url.pathname.startsWith(`${scopeUrl.pathname}data/games/`) ||
+      (/^\/cdn\/[\w-]+\/items\/[\w-]+\.(png|webp|jpe?g)$/i.test(url.pathname) ||
+        url.pathname.startsWith(`${scopeUrl.pathname}data/games/`) ||
         url.pathname.startsWith(`${scopeUrl.pathname}assets/`)) &&
       /\.(svg|png|jpe?g|webp|avif|gif)$/i.test(url.pathname)
     )
