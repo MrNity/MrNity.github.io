@@ -324,7 +324,11 @@ body::before {
 }
 
 .gamecards-icon {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #438abf, #8664de 50%, #d474b0);
+}
+
+.gamecards-icon img {
+    filter: brightness(0) invert(1);
 }
 
 .voiceovers-icon {
