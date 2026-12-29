@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "Monorepo for MrNity GitHub Pages projects",
   "scripts": {
+    "build:gamecards": "npm --prefix dev/gamecards run build",
     "deploy:sleeptracker": "node deploy-local.js",
     "build:sleeptracker": "npm --prefix dev/sleep-tracker run build && node prepare-offline.cjs --apps",
     "build:prices": "npm --prefix dev/prices run build",
