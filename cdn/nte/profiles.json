@@ -1,0 +1,3287 @@
+{
+  "game": "nte",
+  "version": "1.5.4",
+  "profiles": [
+    {
+      "id": "universal_avatar1_1019",
+      "type": "avatar",
+      "names": {
+        "en": "tniM",
+        "ja": "ハッカ",
+        "zh": "厚荷"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/universal_avatar1_1019.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/BagelAvatar/player_039.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_avatar1_1023",
+      "type": "avatar",
+      "names": {
+        "en": "gnaciaB",
+        "ja": "黒蔵",
+        "zh": "黑藏"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/universal_avatar1_1023.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/BagelAvatar/player_051.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_avatar1_1033",
+      "type": "avatar",
+      "names": {
+        "en": "reldA",
+        "ja": "レドア―",
+        "zh": "啊啊啊"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/universal_avatar1_1033.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/BagelAvatar/player_042.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_avatar1_1003",
+      "type": "avatar",
+      "names": {
+        "en": "irikaS",
+        "ja": "晩霧",
+        "zh": "晚雾"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/universal_avatar1_1003.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/BagelAvatar/player_038.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_avatar1_1005",
+      "type": "avatar",
+      "names": {
+        "en": "llidoffaD",
+        "ja": "ダフォが一番",
+        "zh": "达芙第一"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/universal_avatar1_1005.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/BagelAvatar/player_048.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_avatar1_1021",
+      "type": "avatar",
+      "names": {
+        "en": "ragdE",
+        "ja": "エドガール",
+        "zh": "埃德减"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/universal_avatar1_1021.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/BagelAvatar/player_045.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_avatar1_1029",
+      "type": "avatar",
+      "names": {
+        "en": "irotoH",
+        "ja": "尋",
+        "zh": "寻"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/universal_avatar1_1029.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/BagelAvatar/player_050.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_avatar1_1010",
+      "type": "avatar",
+      "names": {
+        "en": "yllanaN",
+        "ja": "シチリ",
+        "zh": "这这莉"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/universal_avatar1_1010.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/BagelAvatar/player_041.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_avatar1_tajiduo",
+      "type": "avatar",
+      "names": {
+        "en": "odegyaT",
+        "ja": "たきどう",
+        "zh": "塔吉少"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/universal_avatar1_tajiduo.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/BagelAvatar/player_052.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_business_card_1019",
+      "type": "namecard",
+      "names": {
+        "en": "Whispers on the Breeze",
+        "ja": "その風の内緒話",
+        "zh": "微风的悄悄话"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/universal_business_card_1019.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/YH_UI_bg_card_icon_09.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_business_card_1023",
+      "type": "namecard",
+      "names": {
+        "en": "Just a Little Card",
+        "ja": "小さな紙切れ",
+        "zh": "小小纸片"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/universal_business_card_1023.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/YH_UI_bg_card_icon_15.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_business_card_1033",
+      "type": "namecard",
+      "names": {
+        "en": "Welcome",
+        "ja": "いらっしゃいませ",
+        "zh": "欢迎光临"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/universal_business_card_1033.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/YH_UI_bg_card_icon_11.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_business_card_1003",
+      "type": "namecard",
+      "names": {
+        "en": "Family Member",
+        "ja": "ファミリーの一員",
+        "zh": "家族成员"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/universal_business_card_1003.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/YH_UI_bg_card_icon_05.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_business_card_1005",
+      "type": "namecard",
+      "names": {
+        "en": "The One Certainty",
+        "ja": "唯一の確実性",
+        "zh": "唯一确定性"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/universal_business_card_1005.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/YH_UI_bg_card_icon_16.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_business_card_1021",
+      "type": "namecard",
+      "names": {
+        "en": "Formal Application",
+        "ja": "正式申請",
+        "zh": "正式申请"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/universal_business_card_1021.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/YH_UI_bg_card_icon_13.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_business_card_1029",
+      "type": "namecard",
+      "names": {
+        "en": "A Feng Shui Issue",
+        "ja": "風水問題",
+        "zh": "风水问题"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/universal_business_card_1029.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/YH_UI_bg_card_icon_14.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_business_card_1010",
+      "type": "namecard",
+      "names": {
+        "en": "Boss Vibes",
+        "ja": "ボスの風格",
+        "zh": "老大的派头"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/universal_business_card_1010.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/YH_UI_bg_card_icon_08.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_avatar1_1004",
+      "type": "avatar",
+      "names": {
+        "en": "asomircaL",
+        "ja": "行進曲",
+        "zh": "进行曲"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/universal_avatar1_1004.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/BagelAvatar/player_040.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_business_card_1004",
+      "type": "namecard",
+      "names": {
+        "en": "The rest is omitted.",
+        "ja": "以下省略",
+        "zh": "以下省略"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/universal_business_card_1004.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/YH_UI_bg_card_icon_06.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_avatar1_1008",
+      "type": "avatar",
+      "names": {
+        "en": "aikS",
+        "ja": "第四音",
+        "zh": "第四声"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/universal_avatar1_1008.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/BagelAvatar/player_043.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_business_card_1008",
+      "type": "namecard",
+      "names": {
+        "en": "Business Template",
+        "ja": "ビジネステンプレ",
+        "zh": "商务模版"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/universal_business_card_1008.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/YH_UI_bg_card_icon_07.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_avatar1_1039",
+      "type": "avatar",
+      "names": {
+        "en": "aidaF",
+        "ja": "ファカヤ",
+        "zh": "法高娅"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/universal_avatar1_1039.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/BagelAvatar/player_046.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_business_card_1039",
+      "type": "namecard",
+      "names": {
+        "en": "A Little Test",
+        "ja": "テストゲーム",
+        "zh": "测试游戏"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/universal_business_card_1039.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/YH_UI_bg_card_icon_12.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_avatar1_1025",
+      "type": "avatar",
+      "names": {
+        "en": "rohtaH",
+        "ja": "ウソール",
+        "zh": "呜索尔"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/universal_avatar1_1025.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/BagelAvatar/player_049.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_business_card_1025",
+      "type": "namecard",
+      "names": {
+        "en": "S-Class Operations Lead",
+        "ja": "Sランク執行担当",
+        "zh": "S级执行担当"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/universal_business_card_1025.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/YH_UI_bg_card_icon_17.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_avatar1_1014",
+      "type": "avatar",
+      "names": {
+        "en": "nauyuiJ",
+        "ja": "十原",
+        "zh": "十原"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/universal_avatar1_1014.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/BagelAvatar/player_044.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_business_card_1014",
+      "type": "namecard",
+      "names": {
+        "en": "Rose Pact Takes Precedence",
+        "ja": "薔薇の誓約",
+        "zh": "玫约在先"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/universal_business_card_1014.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/YH_UI_bg_card_icon_04.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_avatar1_1020",
+      "type": "avatar",
+      "names": {
+        "en": "leinaH",
+        "ja": "ハニカン",
+        "zh": "哈尼冠"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/universal_avatar1_1020.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/BagelAvatar/player_047.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_business_card_1020",
+      "type": "namecard",
+      "names": {
+        "en": "The Answer is Crossroads",
+        "ja": "答えは十字路",
+        "zh": "谜底是十字路口"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/universal_business_card_1020.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/YH_UI_bg_card_icon_18.webp"
+        }
+      }
+    },
+    {
+      "id": "business_card_characterawaken_mint",
+      "type": "namecard",
+      "names": {
+        "en": "Minty Breeze",
+        "ja": "清涼感100%",
+        "zh": "清凉百分百"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/business_card_characterawaken_mint.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/YH_UI_bg_card_icon_24.webp"
+        }
+      }
+    },
+    {
+      "id": "business_card_characterawaken_sagiri",
+      "type": "namecard",
+      "names": {
+        "en": "Not a Tsundere",
+        "ja": "不器用な想い",
+        "zh": "别扭的心意"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/business_card_characterawaken_sagiri.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/YH_UI_bg_card_icon_32.webp"
+        }
+      }
+    },
+    {
+      "id": "business_card_characterawaken_nanally",
+      "type": "namecard",
+      "names": {
+        "en": "Weightless Wanderer",
+        "ja": "無重力散歩",
+        "zh": "无重力漫游"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/business_card_characterawaken_nanally.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/YH_UI_bg_card_icon_20.webp"
+        }
+      }
+    },
+    {
+      "id": "business_card_characterawaken_adler",
+      "type": "namecard",
+      "names": {
+        "en": "Brilliant Butler",
+        "ja": "万能執事",
+        "zh": "万能管家"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/business_card_characterawaken_adler.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/YH_UI_bg_card_icon_21.webp"
+        }
+      }
+    },
+    {
+      "id": "business_card_characterawaken_skia",
+      "type": "namecard",
+      "names": {
+        "en": "The Story of Your Life",
+        "ja": "今生の物語",
+        "zh": "你今生的故事"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/business_card_characterawaken_skia.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/YH_UI_bg_card_icon_31.webp"
+        }
+      }
+    },
+    {
+      "id": "business_card_characterawaken_lacrimosa",
+      "type": "namecard",
+      "names": {
+        "en": "A Fresh Find in Tomatoes",
+        "ja": "トマトの新発見",
+        "zh": "番茄新发现"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/business_card_characterawaken_lacrimosa.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/YH_UI_bg_card_show_strip_42.webp"
+        }
+      }
+    },
+    {
+      "id": "business_card_characterawaken_fadia",
+      "type": "namecard",
+      "names": {
+        "en": "Dangerous Game",
+        "ja": "危険なゲーム",
+        "zh": "危险游戏"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/business_card_characterawaken_fadia.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/YH_UI_bg_card_icon_26.webp"
+        }
+      }
+    },
+    {
+      "id": "business_card_characterawaken_cang",
+      "type": "namecard",
+      "names": {
+        "en": "Leisure Beyond Leisure",
+        "ja": "休息以外の休息",
+        "zh": "闲暇之外的闲暇"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/business_card_characterawaken_cang.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/YH_UI_bg_card_icon_23.webp"
+        }
+      }
+    },
+    {
+      "id": "business_card_characterawaken_hathor",
+      "type": "namecard",
+      "names": {
+        "en": "On the Road",
+        "ja": "道すがら",
+        "zh": "在路上"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/business_card_characterawaken_hathor.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/YH_UI_bg_card_icon_28.webp"
+        }
+      }
+    },
+    {
+      "id": "business_card_characterawaken_haniel",
+      "type": "namecard",
+      "names": {
+        "en": "The World Is a Stage",
+        "ja": "世界が舞台",
+        "zh": "世界即舞台"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/business_card_characterawaken_haniel.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/YH_UI_bg_card_icon_27.webp"
+        }
+      }
+    },
+    {
+      "id": "business_card_characterawaken_kuhara",
+      "type": "namecard",
+      "names": {
+        "en": "A Rosy Invitation",
+        "ja": "バラの招待状",
+        "zh": "玫瑰的邀约"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/business_card_characterawaken_kuhara.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/YH_UI_bg_card_icon_29.webp"
+        }
+      }
+    },
+    {
+      "id": "business_card_characterawaken_daffodill",
+      "type": "namecard",
+      "names": {
+        "en": "Ace Bodyguard",
+        "ja": "エース用心棒",
+        "zh": "王牌保镖"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/business_card_characterawaken_daffodill.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/YH_UI_bg_card_icon_25.webp"
+        }
+      }
+    },
+    {
+      "id": "business_card_characterawaken_edgar",
+      "type": "namecard",
+      "names": {
+        "en": "Next Puzzle Piece",
+        "ja": "次のピース",
+        "zh": "下一块拼图"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/business_card_characterawaken_edgar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/YH_UI_bg_card_icon_22.webp"
+        }
+      }
+    },
+    {
+      "id": "business_card_characterawaken_chiichan",
+      "type": "namecard",
+      "names": {
+        "en": "Model Employee",
+        "ja": "ビジネススター",
+        "zh": "业务之星"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/business_card_characterawaken_chiichan.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/YH_UI_bg_card_icon_30.webp"
+        }
+      }
+    },
+    {
+      "id": "business_card_characterawaken_jin",
+      "type": "namecard",
+      "names": {
+        "en": "An Unerring Eye",
+        "ja": "確かな目利き",
+        "zh": "从不出错的眼光"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/business_card_characterawaken_jin.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/YH_UI_bg_card_show_strip_37.webp"
+        }
+      }
+    },
+    {
+      "id": "business_card_characterawaken_mitsuki",
+      "type": "namecard",
+      "names": {
+        "en": "Echoes of the Past",
+        "ja": "過去の木霊",
+        "zh": "往日的回声"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/business_card_characterawaken_mitsuki.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/YH_UI_bg_card_show_strip_36.webp"
+        }
+      }
+    },
+    {
+      "id": "business_card_characterawaken_chaos",
+      "type": "namecard",
+      "names": {
+        "en": "Smart? Says Who?",
+        "ja": "本当にスマート？",
+        "zh": "真智能吗？"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/business_card_characterawaken_chaos.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/YH_UI_bg_card_show_strip_41.webp"
+        }
+      }
+    },
+    {
+      "id": "business_card_characterawaken_shinku",
+      "type": "namecard",
+      "names": {
+        "en": "Crimson Meteor",
+        "ja": "赤き流星",
+        "zh": "赤红流星"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/business_card_characterawaken_shinku.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/YH_UI_bg_card_show_strip_49.webp"
+        }
+      }
+    },
+    {
+      "id": "business_card_characterawaken_oneiroi",
+      "type": "namecard",
+      "names": {
+        "en": "Containment no Breach",
+        "ja": "事故なき収容",
+        "zh": "收容没有事故"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/business_card_characterawaken_oneiroi.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/YH_UI_bg_card_show_strip_52.webp"
+        }
+      }
+    },
+    {
+      "id": "business_card_characterawaken_zankou",
+      "type": "namecard",
+      "names": {
+        "en": "After the Bloom",
+        "ja": "散華の刀",
+        "zh": "花落再收刀"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/business_card_characterawaken_zankou.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/YH_UI_bg_card_show_strip_56.webp"
+        }
+      }
+    },
+    {
+      "id": "business_card_characterawaken_radio",
+      "type": "namecard",
+      "names": {
+        "en": "Now Loading: Xiaozhen",
+        "ja": "さだロード中",
+        "zh": "贞在加载"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/business_card_characterawaken_radio.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/YH_UI_bg_card_show_strip_57.webp"
+        }
+      }
+    },
+    {
+      "id": "business_card_characterawaken_blackbird",
+      "type": "namecard",
+      "names": {
+        "en": "Working Hours",
+        "ja": "「仕事」の時間",
+        "zh": "「工作」时间"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/business_card_characterawaken_blackbird.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/Card_Awaken_1042_256.webp"
+        }
+      }
+    },
+    {
+      "id": "business_card_characterawaken_akane",
+      "type": "namecard",
+      "names": {
+        "en": "Heartbeats in Blue",
+        "ja": "抱擁よりも近い青",
+        "zh": "比拥抱更接近的蓝"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/business_card_characterawaken_akane.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/YH_UI_bg_card_show_akane.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_avatar1_1073",
+      "type": "avatar",
+      "names": {
+        "en": "Zinnia",
+        "ja": "百日",
+        "zh": "百日"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/universal_avatar1_1073.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/BagelAvatar/player_073.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_business_card_1073",
+      "type": "namecard",
+      "names": {
+        "en": "Love Letter",
+        "ja": "告白の手紙",
+        "zh": "告白信"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/universal_business_card_1073.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/YH_UI_bg_card_icon_19.webp"
+        }
+      }
+    },
+    {
+      "id": "combat_avatar_01",
+      "type": "avatar",
+      "names": {
+        "en": "Mischief Otter",
+        "ja": "ラッコ出没注意",
+        "zh": "内有恶獭"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/combat_avatar_01.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/Combat_Avatar_01_256.webp"
+        }
+      }
+    },
+    {
+      "id": "combat_avatar_02",
+      "type": "avatar",
+      "names": {
+        "en": "扭扭",
+        "ja": "扭扭",
+        "zh": "扭扭"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/combat_avatar_02.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/Combat_Avatar_06_256.webp"
+        }
+      }
+    },
+    {
+      "id": "combat_avatar_04",
+      "type": "avatar",
+      "names": {
+        "en": "绵绵",
+        "ja": "绵绵",
+        "zh": "绵绵"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/combat_avatar_04.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/Combat_Avatar_08_256.webp"
+        }
+      }
+    },
+    {
+      "id": "combat_avatar_05",
+      "type": "avatar",
+      "names": {
+        "en": "真贞的",
+        "ja": "真贞的",
+        "zh": "真贞的"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/combat_avatar_05.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/Combatawrads/ItemImage/Combat_Avatar_10_256.webp"
+        }
+      }
+    },
+    {
+      "id": "combat_bussiness_card_01",
+      "type": "namecard",
+      "names": {
+        "en": "Elite Viewpoint",
+        "ja": "とっておきの風景",
+        "zh": "独家风景"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/combat_bussiness_card_01.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/YH_UI_bg_card_icon_33.webp"
+        }
+      }
+    },
+    {
+      "id": "combat_bussiness_card_02",
+      "type": "namecard",
+      "names": {
+        "en": "绘本的一页",
+        "ja": "绘本的一页",
+        "zh": "绘本的一页"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/combat_bussiness_card_02.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/YH_UI_bg_card_show_strip_38.webp"
+        }
+      }
+    },
+    {
+      "id": "combat_bussiness_card_04",
+      "type": "namecard",
+      "names": {
+        "en": "夏日进行时",
+        "ja": "夏日进行时",
+        "zh": "夏日进行时"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/combat_bussiness_card_04.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/YH_UI_bg_card_show_strip_48.webp"
+        }
+      }
+    },
+    {
+      "id": "combat_bussiness_card_05",
+      "type": "namecard",
+      "names": {
+        "en": "浪花大作战",
+        "ja": "浪花大作战",
+        "zh": "浪花大作战"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/combat_bussiness_card_05.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/YH_UI_bg_card_show_strip_53.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1003_1_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Pumpkin Magic",
+        "ja": "アイコン-パンプキンマジック",
+        "zh": "头像-南瓜魔法"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1003_1_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1003_1_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1019_1_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: To Mary",
+        "ja": "アイコン-マリーへ",
+        "zh": "头像-致玛丽"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1019_1_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1019_1_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1010_1_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Reverse Fairy Tale",
+        "ja": "アイコン-逆転童話",
+        "zh": "头像-反转童话"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1010_1_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1010_1_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1010_2_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Phoenix Kick",
+        "ja": "アイコン-華麗なるキック",
+        "zh": "头像-华丽飞踢"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1010_2_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1010_2_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1010_3_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: The Popular Kid",
+        "ja": "アイコン-学園のスター",
+        "zh": "头像-学园之星"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1010_3_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1010_3_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1019_nighty_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Leisurely Holiday",
+        "ja": "アイコン-のんびり休日",
+        "zh": "头像-悠闲假日"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1019_nighty_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1019_nighty_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1055_nighty_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Self-Discipline Time",
+        "ja": "アイコン-自律の時間",
+        "zh": "头像-自律时间"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1055_nighty_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1055_nighty_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1010_nighty_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Fluffy Flying Tiger",
+        "ja": "アイコン-ふわふわ飛虎",
+        "zh": "头像-绵绵飞虎"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1010_nighty_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1010_nighty_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1051_2_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Hunter Off Duty",
+        "ja": "アイコン-ハンターの休日",
+        "zh": "头像-猎人不上班"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1051_2_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1051_2_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1051_3_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: City Wanderer",
+        "ja": "アイコン-シティウォーカー",
+        "zh": "头像-城市漫游者"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1051_3_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1051_3_Avatar1.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1051_4_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Unconventional Attire",
+        "ja": "アイコン-非日常の装い",
+        "zh": "头像-「非常规衣着」"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1051_4_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1051_4_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1051_5_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: School Musings",
+        "ja": "アイコン-学園の日常",
+        "zh": "头像-学园随想"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1051_5_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1051_5_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1051_6_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Graffiti in Progress",
+        "ja": "アイコン-ラクガキ中",
+        "zh": "头像-涂鸦进行时"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1051_6_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1051_6_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1039_nighty_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Tales of the Night",
+        "ja": "アイコン-夜の秘話",
+        "zh": "头像-夜色秘辛"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1039_nighty_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1039_nighty_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1046_2_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Hunter Off Duty",
+        "ja": "アイコン-ハンターの休日",
+        "zh": "头像-猎人不上班"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1046_2_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1046_2_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1046_3_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: City Wanderer",
+        "ja": "アイコン-シティウォーカー",
+        "zh": "头像-城市漫游者"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1046_3_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1046_3_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1046_4_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Unconventional Attire",
+        "ja": "アイコン-非日常の装い",
+        "zh": "头像-「非常规衣着」"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1046_4_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1046_4_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1046_5_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: School Musings",
+        "ja": "アイコン-学園の日常",
+        "zh": "头像-学园随想"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1046_5_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1046_5_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1046_6_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Graffiti in Progress",
+        "ja": "アイコン-ラクガキ中",
+        "zh": "头像-涂鸦进行时"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1046_6_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1046_6_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1052_1_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Priceless Orchid",
+        "ja": "アイコン-万金の蘭",
+        "zh": "头像-兰花不菲"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1052_1_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1052_1_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1052_nighty_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Recreational Courtyard",
+        "ja": "アイコン-悠閑の庭",
+        "zh": "头像-闲满庭"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1052_nighty_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1052_nighty_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1054_1_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: City Glimmer",
+        "ja": "アイコン-都市の煌き",
+        "zh": "头像-都市浮光"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1054_1_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1054_1_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1073_1_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Verdant Grace",
+        "ja": "アイコン-ポップン・パンダ",
+        "zh": "头像-青竹猗猗"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1073_1_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1073_1_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1004_2_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Yesterday's Melody",
+        "ja": "アイコン-ゴシック・エレジー",
+        "zh": "头像-旧忆挽歌"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1004_2_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1004_2_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1004_3_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Piano Key Sonatina",
+        "ja": "アイコン-白黒メルヘン",
+        "zh": "头像-黑白童谣"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1004_3_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1004_3_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1004_4_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Nightingale's Crescendo",
+        "ja": "アイコン-福告鳥",
+        "zh": "头像-千里莺啼"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1004_4_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1004_4_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1004_nighty_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: New Moon Lullaby",
+        "ja": "アイコン-新月の子守歌",
+        "zh": "头像-新月摇篮曲"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1004_nighty_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1004_nighty_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1004_1_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Gilded Rhapsody",
+        "ja": "アイコン-デビルズ・ビート",
+        "zh": "头像-鎏金交响诗"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1004_1_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1004_1_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1071_nighty_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Never Skip",
+        "ja": "アイコン-ワークアウト",
+        "zh": "头像-保持锻炼"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1071_nighty_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1071_nighty_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1071_1_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Clear Skies",
+        "ja": "アイコン-サニーデイズ",
+        "zh": "头像-放晴日"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1071_1_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1071_0_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1051_7_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Perfect Partners",
+        "ja": "アイコン-プライム・パートナー",
+        "zh": "头像-最佳拍档"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1051_7_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1051_7_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1046_7_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Perfect Partners",
+        "ja": "アイコン-プライム・パートナー",
+        "zh": "头像-最佳拍档"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1046_7_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1046_7_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "avatar_mang_he_bsj",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Perfect Partners",
+        "ja": "アイコン-プライム・パートナー",
+        "zh": "头像-最佳拍档"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1051_7_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1051_7_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "bussiness_card_mang_he_bsj",
+      "type": "namecard",
+      "names": {
+        "en": "Trackside Shadow",
+        "ja": "音速の幻影",
+        "zh": "赛道掠影"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/bussiness_card_mang_he_bsj.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/YH_UI_bg_card_show_strip_MangHe_bsj.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_avatar1_1070",
+      "type": "avatar",
+      "names": {
+        "en": "Starfish",
+        "ja": "ヒトデ",
+        "zh": "海星"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/universal_avatar1_1070.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/BagelAvatar/player_070.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_business_card_1070",
+      "type": "namecard",
+      "names": {
+        "en": "Better to Meet Face-to-Face",
+        "ja": "百文は一見にしかず",
+        "zh": "见字不如面"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/universal_business_card_1070.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/YH_UI_bg_card_show_strip_35.webp"
+        }
+      }
+    },
+    {
+      "id": "businesscard_s_nv10_taygedo",
+      "type": "namecard",
+      "names": {
+        "en": "Taygedo.",
+        "ja": "Taygedo.",
+        "zh": "Taygedo."
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/businesscard_s_nv10_taygedo.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/YH_UI_bg_card_show_strip_34.webp"
+        }
+      }
+    },
+    {
+      "id": "avatar_s_nv10_oversea_cc02",
+      "type": "avatar",
+      "names": {
+        "en": "一代目的青睐",
+        "ja": "一代目的青睐",
+        "zh": "一代目的青睐"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/avatar_s_nv10_oversea_cc02.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/Avatar_SNv10_Oversea_CC02_256.webp"
+        }
+      }
+    },
+    {
+      "id": "avatar_s_nv10_oversea_cc03",
+      "type": "avatar",
+      "names": {
+        "en": "信号接收中",
+        "ja": "信号接收中",
+        "zh": "信号接收中"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/avatar_s_nv10_oversea_cc03.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/Avatar_SNv10_Oversea_CC03_256.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1073_nighty_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Velvet Spring Day",
+        "ja": "アイコン-モフモフな春の日",
+        "zh": "头像-绒绒春日"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1073_nighty_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1073_nighty_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "avatar_bagel_001",
+      "type": "avatar",
+      "names": {
+        "en": "开心果",
+        "ja": "开心果",
+        "zh": "开心果"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/avatar_bagel_001.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/Avatar_Bagel_001_256.webp"
+        }
+      }
+    },
+    {
+      "id": "business_card_bagel_001",
+      "type": "namecard",
+      "names": {
+        "en": "新鲜出炉",
+        "ja": "新鲜出炉",
+        "zh": "新鲜出炉"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/business_card_bagel_001.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/YH_UI_bg_card_show_strip_39.webp"
+        }
+      }
+    },
+    {
+      "id": "avatar_ft_01",
+      "type": "avatar",
+      "names": {
+        "en": "诗与终章",
+        "ja": "诗与终章",
+        "zh": "诗与终章"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/avatar_ft_01.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/Combat_Avatar_09_256.webp"
+        }
+      }
+    },
+    {
+      "id": "business_card_ft_01",
+      "type": "namecard",
+      "names": {
+        "en": "绵绵常驻",
+        "ja": "绵绵常驻",
+        "zh": "绵绵常驻"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/business_card_ft_01.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/YH_UI_bg_card_show_strip_51.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_avatar1_1071",
+      "type": "avatar",
+      "names": {
+        "en": "Khaos",
+        "ja": "カヨス",
+        "zh": "卡好斯"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/universal_avatar1_1071.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/BagelAvatar/player_071.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_business_card_1071",
+      "type": "namecard",
+      "names": {
+        "en": "New Identity",
+        "ja": "新たな身分",
+        "zh": "新身份"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/universal_business_card_1071.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/YH_UI_bg_card_show_strip_45.webp"
+        }
+      }
+    },
+    {
+      "id": "avatar_s_nv11_oversea_beard_papa",
+      "type": "avatar",
+      "names": {
+        "en": "特供口味",
+        "ja": "特供口味",
+        "zh": "特供口味"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/avatar_s_nv11_oversea_beard_papa.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/256/Combat_Avatar_03_256.webp"
+        }
+      }
+    },
+    {
+      "id": "businesscard_s_nv11_oversea_beard_papa",
+      "type": "namecard",
+      "names": {
+        "en": "下午茶时间",
+        "ja": "下午茶时间",
+        "zh": "下午茶时间"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/businesscard_s_nv11_oversea_beard_papa.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/YH_UI_bg_card_show_strip_40.webp"
+        }
+      }
+    },
+    {
+      "id": "business_card_prison_fight_001",
+      "type": "namecard",
+      "names": {
+        "en": "定风波",
+        "ja": "定风波",
+        "zh": "定风波"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/business_card_prison_fight_001.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/YH_UI_bg_card_show_strip_44.webp"
+        }
+      }
+    },
+    {
+      "id": "scratch_businesscard_01",
+      "type": "namecard",
+      "names": {
+        "en": "Come Again",
+        "ja": "毎度あり",
+        "zh": "多谢惠顾"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/scratch_businesscard_01.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/YH_UI_bg_card_show_strip_ScratchCard_01.webp"
+        }
+      }
+    },
+    {
+      "id": "scratch_businesscard_02",
+      "type": "namecard",
+      "names": {
+        "en": "Ultimate Prize",
+        "ja": "最高賞金",
+        "zh": "最终大奖"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/scratch_businesscard_02.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/YH_UI_bg_card_show_strip_ScratchCard_02.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_avatar1_1076",
+      "type": "avatar",
+      "names": {
+        "en": "Faeku",
+        "ja": "ニセ真紅",
+        "zh": "伪红"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/universal_avatar1_1076.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/BagelAvatar/player_076.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_avatar1_1075",
+      "type": "avatar",
+      "names": {
+        "en": "Fouriroi",
+        "ja": "ニロニ",
+        "zh": "二洛二"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/universal_avatar1_1075.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/BagelAvatar/player_075.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_business_card_1075",
+      "type": "namecard",
+      "names": {
+        "en": "Namebound Incantation",
+        "ja": "名の呪縛",
+        "zh": "名字咒语"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/universal_business_card_1075.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/YH_UI_bg_card_show_strip_47.webp"
+        }
+      }
+    },
+    {
+      "id": "business_card_bidking_001",
+      "type": "namecard",
+      "names": {
+        "en": "Deal!",
+        "ja": "落札！",
+        "zh": "成交！"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/business_card_bidking_001.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/YH_UI_bg_card_show_strip_50.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1051_rpg_level1_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Unassuming Warrior",
+        "ja": "アイコン-ブレイド・ロンド",
+        "zh": "头像-未启之锋"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1051_rpg_level1_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1051_rpg_level1_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1051_rpg_level2_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: The Blademaster",
+        "ja": "アイコン-聖剣マスター",
+        "zh": "头像-剑士之姿"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1051_rpg_level2_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1051_rpg_level2_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1051_rpg_level3_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Glory Days",
+        "ja": "アイコン-白銀の聖騎士",
+        "zh": "头像-授勋日"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1051_rpg_level3_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1051_rpg_level3_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1046_rpg_level1_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Unassuming Warrior",
+        "ja": "アイコン-ブレイド・ロンド",
+        "zh": "头像-未启之锋"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1046_rpg_level1_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1046_rpg_level1_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1046_rpg_level2_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: The Blademaster",
+        "ja": "アイコン-聖剣マスター",
+        "zh": "头像-剑士之姿"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1046_rpg_level2_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1046_rpg_level2_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1046_rpg_level3_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Glory Days",
+        "ja": "アイコン-白銀の聖騎士",
+        "zh": "头像-授勋日"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1046_rpg_level3_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1046_rpg_level3_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1076_2_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Dragonhunter",
+        "ja": "アイコン-竜狩り",
+        "zh": "头像-猎龙者"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1076_2_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1076_2_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1076_3_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Dawn Patrol",
+        "ja": "アイコン-アクア・ギア",
+        "zh": "头像-黎明破浪者"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1076_3_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1076_3_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1076_1_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Student of Terrasea",
+        "ja": "アイコン-放課後セーラー",
+        "zh": "头像-地海高校生"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1076_1_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1076_1_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1076_nighty_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Labyrinth Lily",
+        "ja": "アイコン-迷宮の白百合",
+        "zh": "头像-迷宫屋主"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1076_nighty_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1076_nighty_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1076_rpg_level1_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Normie Heroine",
+        "ja": "アイコン-ただの通りすがり",
+        "zh": "头像-一般过路人"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1076_rpg_level1_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1076_rpg_level1_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1075_1_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Summer Dream",
+        "ja": "アイコン-夏うつつ",
+        "zh": "头像-夏日梦"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1075_1_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1075_1_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1075_nighty_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Starlit Night",
+        "ja": "アイコン-星月夜",
+        "zh": "头像-星月夜"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1075_nighty_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1075_nighty_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1075_rpg_level1_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Channeling...",
+        "ja": "アイコン-詠唱クチュール",
+        "zh": "头像-术法吟唱中"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1075_rpg_level1_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1075_rpg_level1_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1075_rpg_level2_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Archmage",
+        "ja": "アイコン-アークメイジ",
+        "zh": "头像-大魔导师"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1075_rpg_level2_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1075_rpg_level2_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1075_rpg_level3_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Dreamweaver",
+        "ja": "アイコン-星詠みの羊",
+        "zh": "头像-织梦者"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1075_rpg_level3_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1075_rpg_level3_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1019_rpg_level1_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Wild as the Wind",
+        "ja": "アイコン-無敵の野人",
+        "zh": "头像-自由如风"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1019_rpg_level1_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1019_rpg_level1_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1019_rpg_level2_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Sylvan Hunter",
+        "ja": "アイコン-シルバン・ハンター",
+        "zh": "头像-林野猎手"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1019_rpg_level2_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1019_rpg_level2_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1019_rpg_level3_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Aurora Flame",
+        "ja": "アイコン-青炎の獣姫",
+        "zh": "头像-幽火照影"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1019_rpg_level3_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1019_rpg_level3_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_avatar1_1036",
+      "type": "avatar",
+      "names": {
+        "en": "Zenkou",
+        "ja": "全虹",
+        "zh": "全虹"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/universal_avatar1_1036.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/BagelAvatar/player_081.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_business_card_1036",
+      "type": "namecard",
+      "names": {
+        "en": "Name in the Embers",
+        "ja": "忘却の花名",
+        "zh": "余烬花名"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/universal_business_card_1036.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/YH_UI_bg_card_show_strip_59.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_avatar1_1072",
+      "type": "avatar",
+      "names": {
+        "en": "Bingo",
+        "ja": "コリン",
+        "zh": "可灵"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/universal_avatar1_1072.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/BagelAvatar/player_077.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_business_card_1072",
+      "type": "namecard",
+      "names": {
+        "en": "Stray Signal",
+        "ja": "迷子の電波",
+        "zh": "迷路电波"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/universal_business_card_1072.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/YH_UI_bg_card_show_strip_60.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1036_nighty_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Moonlit Courtyard",
+        "ja": "アイコン-泡沫の小袖",
+        "zh": "头像-月下闲庭"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1036_nighty_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1036_nighty_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1036_2_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Twilight Noir",
+        "ja": "アイコン-宵闇ノワール",
+        "zh": "头像-夜幕裁梦"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1036_2_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1036_2_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1036_3_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Autumn Vignette",
+        "ja": "アイコン-秋色ルージュ",
+        "zh": "头像-秋色闲章"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1036_3_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1036_3_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1036_swimsuit_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Searing Lavender",
+        "ja": "アイコン-紫苑紗",
+        "zh": "头像-堇色流火"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1036_swimsuit_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1036_swimsuit_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1072_nighty_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Couch Potato",
+        "ja": "アイコン-休日モード",
+        "zh": "头像-待机状态"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1072_nighty_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1072_nighty_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1072_space_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Surfing Among Stars",
+        "ja": "アイコン-アストロ・ダイバー",
+        "zh": "头像-星间漫游"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1072_space_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1072_space_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1072_school_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Faded Spring",
+        "ja": "アイコン-スプリング・メモリア",
+        "zh": "头像-暮春物语"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1072_school_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1072_school_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1071_swimsuit_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Chartered Waves",
+        "ja": "アイコン-黒波ダイバー",
+        "zh": "头像-新航线"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1071_swimsuit_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1071_swimsuit_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1019_swimsuit_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Saltwater Taffy",
+        "ja": "アイコン-白波フリル",
+        "zh": "头像-海盐金平糖"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1019_swimsuit_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1019_swimsuit_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1010_swimsuit_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Sunny Surf",
+        "ja": "アイコン-サマー・ポップ",
+        "zh": "头像-灿阳逐浪"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1010_swimsuit_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1010_swimsuit_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1036_1_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Red Nightshade",
+        "ja": "アイコン-「赤葵」",
+        "zh": "头像-「赤葵」"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1036_1_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1036_1_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1046_swimsuit_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Cloudless Summer",
+        "ja": "アイコン-サニー・マリン",
+        "zh": "头像-夏日澄空"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1046_swimsuit_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1046_swimsuit_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1051_swimsuit_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Cloudless Summer",
+        "ja": "アイコン-サニー・マリン",
+        "zh": "头像-夏日澄空"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1051_swimsuit_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1051_swimsuit_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "volleyballcard",
+      "type": "namecard",
+      "names": {
+        "en": "理想球场",
+        "ja": "理想球场",
+        "zh": "理想球场"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/volleyballcard.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/item_100/YH_UI_bg_card_show_strip_58.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_avatar1_1042",
+      "type": "avatar",
+      "names": {
+        "en": "Snowfeather",
+        "ja": "シロバネ",
+        "zh": "白羽"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/universal_avatar1_1042.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/BagelAvatar/Like_1042.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_business_card_1042",
+      "type": "namecard",
+      "names": {
+        "en": "One Hundred Years of Solitude",
+        "ja": "百年の孤独",
+        "zh": "百年孤独"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/universal_business_card_1042.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/Card_Likeability_1042_256.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_avatar1_1057",
+      "type": "avatar",
+      "names": {
+        "en": "Silence",
+        "ja": "ミュート",
+        "zh": "静音"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/universal_avatar1_1057.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/BagelAvatar/Like_1057.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_business_card_1057",
+      "type": "namecard",
+      "names": {
+        "en": "Headliner",
+        "ja": "MUSICスター",
+        "zh": "音乐之星"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/universal_business_card_1057.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/Card_Likeability_1057_256.webp"
+        }
+      }
+    },
+    {
+      "id": "combat_avatar_06",
+      "type": "avatar",
+      "names": {
+        "en": "噗仔",
+        "ja": "噗仔",
+        "zh": "噗仔"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/combat_avatar_06.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/Combatawrads/ItemImage/Combat_Avatar_06_256.webp"
+        }
+      }
+    },
+    {
+      "id": "combat_bussiness_card_06",
+      "type": "namecard",
+      "names": {
+        "en": "游园记",
+        "ja": "游园记",
+        "zh": "游园记"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/combat_bussiness_card_06.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/Combat_Card_06_256.webp"
+        }
+      }
+    },
+    {
+      "id": "s_nv15_avatar_oversea_001",
+      "type": "avatar",
+      "names": {
+        "en": "終極盛合",
+        "ja": "終極盛合",
+        "zh": "終極盛合"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/s_nv15_avatar_oversea_001.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/Combatawrads/ItemImage/SNv15_Avatar_Oversea_001_256.webp"
+        }
+      }
+    },
+    {
+      "id": "s_nv14_business_card_oversea_001",
+      "type": "namecard",
+      "names": {
+        "en": "采购日",
+        "ja": "采购日",
+        "zh": "采购日"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/s_nv14_business_card_oversea_001.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/SNv14_BusinessCard_Oversea_001.webp"
+        }
+      }
+    },
+    {
+      "id": "business_card_pu_ka_land_plan",
+      "type": "namecard",
+      "names": {
+        "en": "方斯传奇",
+        "ja": "方斯传奇",
+        "zh": "方斯传奇"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/business_card_pu_ka_land_plan.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/BusinessCard_PuKaLandPlan.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1020_1_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Classroom Hijinks",
+        "ja": "アイコン-スクールデイズ",
+        "zh": "头像-青春注脚"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1020_1_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1020_1_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1023_1_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Master Slacker",
+        "ja": "アイコン-サボりマスター",
+        "zh": "头像-摸鱼大师"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1023_1_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1023_1_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1003_2_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Gingerbear Biscuit",
+        "ja": "アイコン-クマさんクッキー",
+        "zh": "头像-小熊曲奇"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1003_2_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1003_2_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1042_1_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Wandering Stars",
+        "ja": "アイコン-蒼羽ソワレ",
+        "zh": "头像-牧星者"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1042_nighty_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1042_1_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1042_2_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Rouge et Noir",
+        "ja": "アイコン-赤と黒",
+        "zh": "头像-红与黑"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1042_2_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1042_2_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1042_nighty_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Unfazed Denim",
+        "ja": "アイコン-夜行パンクス",
+        "zh": "头像-不凋羽"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1042_nighty_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1042_nighty_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1057_1_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Cozy Velvet",
+        "ja": "アイコン-ルーズ・ステラ",
+        "zh": "头像-茜色丝绒"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1057_1_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1057_1_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1057_2_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: House Special",
+        "ja": "アイコン-ナイトシフト",
+        "zh": "头像-吧台特调"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1057_2_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1057_2_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1057_3_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Shining Idol",
+        "ja": "アイコン-ステージスター",
+        "zh": "头像-舞台之星"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1057_2_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1057_3_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1057_4_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Full Metal Rock",
+        "ja": "アイコン-フルメタルロック",
+        "zh": "头像-全金属摇滚"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1057_2_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1057_4_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1057_nighty_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Off the Clock",
+        "ja": "アイコン-省エネ",
+        "zh": "头像-节能生活"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1057_2_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/FashionAvatar/256/Fashion_1057_nighty_Avatar.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1090_nighty_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Windflower",
+        "ja": "アイコン-そよ風の妖精",
+        "zh": "头像-微风精灵"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1090_nighty_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Appearance/1090/Fashion_1090_nighty/Avatar_Fashion_1090_nighty.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1090_1_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Y2K Mystique",
+        "ja": "アイコン-Y2Kミステリー",
+        "zh": "头像-千年虫之谜"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1090_1_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Appearance/1090/Fashion_1090_1/Avatar_Fashion_1090_1.webp"
+        }
+      }
+    },
+    {
+      "id": "fashion_1090_2_avatar",
+      "type": "avatar",
+      "names": {
+        "en": "Avatar: Drifting Petals",
+        "ja": "アイコン-花の海の追想",
+        "zh": "头像-花海追想"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/fashion_1090_2_avatar.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Appearance/1090/Fashion_1090_2/Avatar_Fashion_1090_2.webp"
+        }
+      }
+    },
+    {
+      "id": "bussiness_card_mang_he_bsj2",
+      "type": "namecard",
+      "names": {
+        "en": "Roar Recharged",
+        "ja": "電光石火",
+        "zh": "电掣油驰"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/bussiness_card_mang_he_bsj2.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/YH_UI_bg_card_show_strip_65_256.webp"
+        }
+      }
+    },
+    {
+      "id": "bussiness_card_mang_he_005",
+      "type": "namecard",
+      "names": {
+        "en": "The Open Road",
+        "ja": "康荘大道",
+        "zh": "康庄大道"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/bussiness_card_mang_he_005.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/YH_UI_bg_card_show_strip_67_256.webp"
+        }
+      }
+    },
+    {
+      "id": "bussiness_card_mang_he_bsjjlb",
+      "type": "namecard",
+      "names": {
+        "en": "Horizon Spectre",
+        "ja": "地平線のゴースト",
+        "zh": "地平线幽灵"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/bussiness_card_mang_he_bsjjlb.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/YH_UI_bg_card_show_strip_66_256.webp"
+        }
+      }
+    },
+    {
+      "id": "avatar_pukaland",
+      "type": "avatar",
+      "names": {
+        "en": "Steal the Spotlight",
+        "ja": "ポップデビュー",
+        "zh": "奇趣亮相"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/avatar_pukaland.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/256/Combat_Avatar_12_256.webp"
+        }
+      }
+    },
+    {
+      "id": "business_card_pukaland",
+      "type": "namecard",
+      "names": {
+        "en": "Greetings from Pukaland",
+        "ja": "プカからの手紙",
+        "zh": "乐园来信"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/business_card_pukaland.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/YH_UI_bg_card_show_strip_68_256.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_avatar1_1074",
+      "type": "avatar",
+      "names": {
+        "en": "XXX",
+        "ja": "XXX",
+        "zh": "XXX"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/universal_avatar1_1074.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/BagelAvatar/Like_1074.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_business_card_1074",
+      "type": "namecard",
+      "names": {
+        "en": "User X",
+        "ja": "ユーザー名X",
+        "zh": "用户名X"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/universal_business_card_1074.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/Card_Likeability_1074_256.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_avatar1_1090",
+      "type": "avatar",
+      "names": {
+        "en": "Elms",
+        "ja": "イェルモ",
+        "zh": "一二沫"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/universal_avatar1_1090.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/BagelAvatar/Like_1090.webp"
+        }
+      }
+    },
+    {
+      "id": "universal_business_card_1090",
+      "type": "namecard",
+      "names": {
+        "en": "Comms Officer",
+        "ja": "通信官",
+        "zh": "通讯官"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/universal_business_card_1090.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/Card_Likeability_1090_256.webp"
+        }
+      }
+    },
+    {
+      "id": "combat_avatar_07",
+      "type": "avatar",
+      "names": {
+        "en": "好久不见",
+        "ja": "好久不见",
+        "zh": "好久不见"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/combat_avatar_07.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/Combat_Avatar_07_256.webp"
+        }
+      }
+    },
+    {
+      "id": "combat_bussiness_card_07",
+      "type": "namecard",
+      "names": {
+        "en": "异想迷城",
+        "ja": "异想迷城",
+        "zh": "异想迷城"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/combat_bussiness_card_07.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/Combat_BussinessCard_07_256.webp"
+        }
+      }
+    },
+    {
+      "id": "avatar_logistics",
+      "type": "avatar",
+      "names": {
+        "en": "酷霸",
+        "ja": "酷霸",
+        "zh": "酷霸"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/avatar_logistics.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/AvatarImage/Combatawrads/ItemImage/Avatar_Logistics_256.webp"
+        }
+      }
+    },
+    {
+      "id": "business_card_logistics",
+      "type": "namecard",
+      "names": {
+        "en": "远大理想",
+        "ja": "远大理想",
+        "zh": "远大理想"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/business_card_logistics.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/BusinessCard_Logistics_256.webp"
+        }
+      }
+    },
+    {
+      "id": "business_card_characterawaken_elyms",
+      "type": "namecard",
+      "names": {
+        "en": "Data Surfer",
+        "ja": "データクルーズ",
+        "zh": "数海漫游"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/business_card_characterawaken_elyms.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/Card_Awaken_1090_256.webp"
+        }
+      }
+    },
+    {
+      "id": "business_card_characterawaken_exe",
+      "type": "namecard",
+      "names": {
+        "en": "Across the Web",
+        "ja": "ネットを越えて",
+        "zh": "穿越网线"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/business_card_characterawaken_exe.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/Card_Awaken_1074_256.webp"
+        }
+      }
+    },
+    {
+      "id": "s_nv15_business_card_oversea_001",
+      "type": "namecard",
+      "names": {
+        "en": "神秘的屏幕",
+        "ja": "神秘的屏幕",
+        "zh": "神秘的屏幕"
+      },
+      "media": {
+        "icon": {
+          "file": "profile-card-icon/s_nv15_business_card_oversea_001.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/nte/Game/UI/UI_Icon/Item/PlayerCard/SNv15_BusinessCard_Oversea_001.webp"
+        }
+      }
+    }
+  ]
+}

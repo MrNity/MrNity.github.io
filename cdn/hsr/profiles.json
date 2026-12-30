@@ -1,0 +1,2480 @@
+{
+  "game": "hsr",
+  "version": "4.8.52",
+  "profiles": [
+    {
+      "id": "200101",
+      "type": "avatar",
+      "names": {
+        "en": "March 7th — Welcome",
+        "ru": "Март 7: Добро пожаловать",
+        "ja": "三月なのか・歓迎",
+        "zh": "三月七•迎新"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200101.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/200101.webp"
+        }
+      }
+    },
+    {
+      "id": "200102",
+      "type": "avatar",
+      "names": {
+        "en": "Dan Heng — Welcome",
+        "ru": "Дань Хэн: Добро пожаловать",
+        "ja": "丹恒・歓迎",
+        "zh": "丹恒•迎新"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200102.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/200102.webp"
+        }
+      }
+    },
+    {
+      "id": "200103",
+      "type": "avatar",
+      "names": {
+        "en": "Himeko — Welcome",
+        "ru": "Химеко: Добро пожаловать",
+        "ja": "姫子・歓迎",
+        "zh": "姬子•迎新"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200103.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/200103.webp"
+        }
+      }
+    },
+    {
+      "id": "200104",
+      "type": "avatar",
+      "names": {
+        "en": "Welt — Welcome",
+        "ru": "Вельт: Добро пожаловать",
+        "ja": "ヴェルト・歓迎",
+        "zh": "瓦尔特•迎新"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200104.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/200104.webp"
+        }
+      }
+    },
+    {
+      "id": "200105",
+      "type": "avatar",
+      "names": {
+        "en": "Trailblazer — Welcome",
+        "ru": "Первопроходец: Добро пожаловать",
+        "ja": "開拓者・歓迎",
+        "zh": "开拓者•迎新"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200105.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/200105.webp"
+        }
+      }
+    },
+    {
+      "id": "200106",
+      "type": "avatar",
+      "names": {
+        "en": "Trailblazer — Welcome",
+        "ru": "Первопроходец: Добро пожаловать",
+        "ja": "開拓者・歓迎",
+        "zh": "开拓者•迎新"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200106.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/200106.webp"
+        }
+      }
+    },
+    {
+      "id": "200107",
+      "type": "avatar",
+      "names": {
+        "en": "Kafka: Dinner Party",
+        "ru": "Кафка: Вечерний пир",
+        "ja": "カフカ・夜宴",
+        "zh": "卡芙卡•夜宴"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200107.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/200107.webp"
+        }
+      }
+    },
+    {
+      "id": "200108",
+      "type": "avatar",
+      "names": {
+        "en": "Blade: Dinner Party",
+        "ru": "Блэйд: Вечерний пир",
+        "ja": "刃・夜宴",
+        "zh": "刃•夜宴"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200108.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/200108.webp"
+        }
+      }
+    },
+    {
+      "id": "200109",
+      "type": "avatar",
+      "names": {
+        "en": "Jing Yuan: In Leisure",
+        "ru": "Цзин Юань: Отдых",
+        "ja": "景元・余暇",
+        "zh": "景元•适暇"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200109.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/200109.webp"
+        }
+      }
+    },
+    {
+      "id": "200110",
+      "type": "avatar",
+      "names": {
+        "en": "Fu Xuan: In Leisure",
+        "ru": "Фу Сюань: Отдых",
+        "ja": "符玄・余暇",
+        "zh": "符玄•适暇"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200110.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/200110.webp"
+        }
+      }
+    },
+    {
+      "id": "200111",
+      "type": "avatar",
+      "names": {
+        "en": "Bronya: Celebration",
+        "ru": "Броня: Фестиваль",
+        "ja": "ブローニャ・祭典",
+        "zh": "布洛妮娅•庆典"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200111.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/200111.webp"
+        }
+      }
+    },
+    {
+      "id": "200112",
+      "type": "avatar",
+      "names": {
+        "en": "Gepard: Celebration",
+        "ru": "Гепард: Фестиваль",
+        "ja": "ジェパード・祭典",
+        "zh": "杰帕德•庆典"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200112.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/200112.webp"
+        }
+      }
+    },
+    {
+      "id": "200113",
+      "type": "avatar",
+      "names": {
+        "en": "Jingliu: Odyssey",
+        "ru": "Цзинлю: Одиссея",
+        "ja": "鏡流・遠行",
+        "zh": "镜流•远行"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200113.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/200113.webp"
+        }
+      }
+    },
+    {
+      "id": "200114",
+      "type": "avatar",
+      "names": {
+        "en": "Yanqing: Odyssey",
+        "ru": "Яньцин: Одиссея",
+        "ja": "彦卿・遠行",
+        "zh": "彦卿•远行"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200114.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/200114.webp"
+        }
+      }
+    },
+    {
+      "id": "200115",
+      "type": "avatar",
+      "names": {
+        "en": "Ruan Mei: Academia",
+        "ru": "Жуань Мэй: Исследования",
+        "ja": "ルアン・メェイ・教学",
+        "zh": "阮•梅•教研"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200115.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/200115.webp"
+        }
+      }
+    },
+    {
+      "id": "200116",
+      "type": "avatar",
+      "names": {
+        "en": "Dr. Ratio: Academia",
+        "ru": "Доктор Рацио: Исследования",
+        "ja": "Dr.レイシオ・教学",
+        "zh": "真理医生•教研"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200116.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/200116.webp"
+        }
+      }
+    },
+    {
+      "id": "200117",
+      "type": "avatar",
+      "names": {
+        "en": "Sparkle: Illusion",
+        "ru": "Искорка: Иллюзия",
+        "ja": "花火・イリュージョン",
+        "zh": "花火•幻象"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200117.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/200117.webp"
+        }
+      }
+    },
+    {
+      "id": "200118",
+      "type": "avatar",
+      "names": {
+        "en": "Sampo: Illusion",
+        "ru": "Сампо: Иллюзия",
+        "ja": "サンポ・イリュージョン",
+        "zh": "桑博•幻象"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200118.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/200118.webp"
+        }
+      }
+    },
+    {
+      "id": "200119",
+      "type": "avatar",
+      "names": {
+        "en": "Topaz: Bullseye",
+        "ru": "Топаз: В яблочко",
+        "ja": "トパーズ・命中",
+        "zh": "托帕•命中"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200119.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/200119.webp"
+        }
+      }
+    },
+    {
+      "id": "200120",
+      "type": "avatar",
+      "names": {
+        "en": "Aventurine: Bullseye",
+        "ru": "Авантюрин: В яблочко",
+        "ja": "アベンチュリン・命中",
+        "zh": "砂金•命中"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200120.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/200120.webp"
+        }
+      }
+    },
+    {
+      "id": "200121",
+      "type": "avatar",
+      "names": {
+        "en": "Acheron: Ambush",
+        "ru": "Ахерон: Западня",
+        "ja": "黄泉・奇襲",
+        "zh": "黄泉•暗袭"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200121.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/200121.webp"
+        }
+      }
+    },
+    {
+      "id": "200122",
+      "type": "avatar",
+      "names": {
+        "en": "Boothill: Ambush",
+        "ru": "Бутхилл: Западня",
+        "ja": "ブートヒル・奇襲",
+        "zh": "波提欧•暗袭"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200122.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/200122.webp"
+        }
+      }
+    },
+    {
+      "id": "200123",
+      "type": "avatar",
+      "names": {
+        "en": "Firefly: Vision",
+        "ru": "Светлячок: Перспективы",
+        "ja": "ホタル・未来図",
+        "zh": "流萤•愿景"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200123.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/200123.webp"
+        }
+      }
+    },
+    {
+      "id": "200124",
+      "type": "avatar",
+      "names": {
+        "en": "SAM: Vision",
+        "ru": "Сэм: Перспективы",
+        "ja": "装甲「サム」・未来図",
+        "zh": "装甲「萨姆」•愿景"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200124.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/200124.webp"
+        }
+      }
+    },
+    {
+      "id": "200125",
+      "type": "avatar",
+      "names": {
+        "en": "Bailu: Medical Practice",
+        "ru": "Байлу: Целительство",
+        "ja": "白露・仁医",
+        "zh": "白露•仁医"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200125.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/200125.webp"
+        }
+      }
+    },
+    {
+      "id": "200126",
+      "type": "avatar",
+      "names": {
+        "en": "Jiaoqiu: Medical Practice",
+        "ru": "Цзяоцю: Целительство",
+        "ja": "椒丘・仁医",
+        "zh": "椒丘•仁医"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200126.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/200126.webp"
+        }
+      }
+    },
+    {
+      "id": "200127",
+      "type": "avatar",
+      "names": {
+        "en": "Feixiao: Fitness",
+        "ru": "Фэйсяо: Физкультура",
+        "ja": "飛霄・体錬",
+        "zh": "飞霄•健体"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200127.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/200127.webp"
+        }
+      }
+    },
+    {
+      "id": "200128",
+      "type": "avatar",
+      "names": {
+        "en": "Moze: Fitness",
+        "ru": "Моцзэ: Физкультура",
+        "ja": "モゼ・体錬",
+        "zh": "貊泽•健体"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200128.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/200128.webp"
+        }
+      }
+    },
+    {
+      "id": "200129",
+      "type": "avatar",
+      "names": {
+        "en": "Rappa: Opening",
+        "ru": "Раппа: Начало",
+        "ja": "乱破・開幕",
+        "zh": "乱破•开场"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200129.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/200129.webp"
+        }
+      }
+    },
+    {
+      "id": "200130",
+      "type": "avatar",
+      "names": {
+        "en": "Silver Wolf: Opening",
+        "ru": "Серебряный Волк: Начало",
+        "ja": "銀狼・開幕",
+        "zh": "银狼•开场"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200130.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/200130.webp"
+        }
+      }
+    },
+    {
+      "id": "200131",
+      "type": "avatar",
+      "names": {
+        "en": "Robin: Brilliant Youth",
+        "ru": "Зарянка: Прекрасная пора",
+        "ja": "ロビン・青春",
+        "zh": "知更鸟•韶华"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200131.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/200131.webp"
+        }
+      }
+    },
+    {
+      "id": "200132",
+      "type": "avatar",
+      "names": {
+        "en": "Sunday: Brilliant Youth",
+        "ru": "Воскресенье: Прекрасная пора",
+        "ja": "サンデー・青春",
+        "zh": "星期日•韶华"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200132.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/200132.webp"
+        }
+      }
+    },
+    {
+      "id": "200133",
+      "type": "avatar",
+      "names": {
+        "en": "The Herta: Tea Break",
+        "ru": "Великая Герта: Чаепитие",
+        "ja": "マダム・ヘルタ・ティータイム",
+        "zh": "大黑塔•茶歇"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200133.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/200133.webp"
+        }
+      }
+    },
+    {
+      "id": "200134",
+      "type": "avatar",
+      "names": {
+        "en": "Herta: Tea Break",
+        "ru": "Герта: Чаепитие",
+        "ja": "ヘルタ・ティータイム",
+        "zh": "黑塔•茶歇"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200134.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/200134.webp"
+        }
+      }
+    },
+    {
+      "id": "200135",
+      "type": "avatar",
+      "names": {
+        "en": "Mydei: Delicacies",
+        "ru": "Мидей: Деликатес",
+        "ja": "モーディス・佳肴",
+        "zh": "万敌•佳肴"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200135.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/200135.webp"
+        }
+      }
+    },
+    {
+      "id": "200136",
+      "type": "avatar",
+      "names": {
+        "en": "Tribbie: Delicacies",
+        "ru": "Трибби: Деликатес",
+        "ja": "トリビー・佳肴",
+        "zh": "缇宝•佳肴"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200136.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/200136.webp"
+        }
+      }
+    },
+    {
+      "id": "200137",
+      "type": "avatar",
+      "names": {
+        "en": "Castorice: Ingenuity",
+        "ru": "Кастория: Искусность",
+        "ja": "キャストリス・巧技",
+        "zh": "遐蝶•巧思"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200137.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Series/200137.png"
+        }
+      }
+    },
+    {
+      "id": "200138",
+      "type": "avatar",
+      "names": {
+        "en": "Anaxa: Ingenuity",
+        "ru": "Анакса: Искусность",
+        "ja": "アナイクス・巧技",
+        "zh": "那刻夏•巧思"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200138.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Series/200138.png"
+        }
+      }
+    },
+    {
+      "id": "200139",
+      "type": "avatar",
+      "names": {
+        "en": "Hyacine: Sweet Slumber",
+        "ru": "Гиацина: Сладкий сон",
+        "ja": "ヒアンシー・いい夢を",
+        "zh": "风堇•好眠"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200139.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/200139.webp"
+        }
+      }
+    },
+    {
+      "id": "200140",
+      "type": "avatar",
+      "names": {
+        "en": "Cipher: Sweet Slumber",
+        "ru": "Цифер: Сладкий сон",
+        "ja": "サフェル・いい夢を",
+        "zh": "赛飞儿•好眠"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200140.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/200140.webp"
+        }
+      }
+    },
+    {
+      "id": "200141",
+      "type": "avatar",
+      "names": {
+        "en": "Phainon: Fashion",
+        "ru": "Фаенон: Стиль",
+        "ja": "ファイノン・トレンド",
+        "zh": "白厄•风尚"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200141.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/200141.webp"
+        }
+      }
+    },
+    {
+      "id": "200142",
+      "type": "avatar",
+      "names": {
+        "en": "Aglaea: Fashion",
+        "ru": "Аглая: Стиль",
+        "ja": "アグライア・トレンド",
+        "zh": "阿格莱雅•风尚"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200142.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/200142.webp"
+        }
+      }
+    },
+    {
+      "id": "200143",
+      "type": "avatar",
+      "names": {
+        "en": "Hysilens: Conquest",
+        "ru": "Гисиленса: Завоевание",
+        "ja": "セイレンス・征伐",
+        "zh": "海瑟音•征伐"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200143.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Series/200143.png"
+        }
+      }
+    },
+    {
+      "id": "200144",
+      "type": "avatar",
+      "names": {
+        "en": "Cerydra: Conquest",
+        "ru": "Керидра: Завоевание",
+        "ja": "ケリュドラ・征伐",
+        "zh": "刻律德菈•征伐"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200144.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Series/200144.png"
+        }
+      }
+    },
+    {
+      "id": "200145",
+      "type": "avatar",
+      "names": {
+        "en": "Evernight: Lurking",
+        "ru": "Темень: Скрытность",
+        "ja": "長夜月・潜伏",
+        "zh": "长夜月•潜伏"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200145.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Series/200145.png"
+        }
+      }
+    },
+    {
+      "id": "200146",
+      "type": "avatar",
+      "names": {
+        "en": "Dan Heng • Permansor Terrae: Lurking",
+        "ru": "Освободитель Пустошей: Скрытность",
+        "ja": "丹恒・騰荒・潜伏",
+        "zh": "丹恒•腾荒•潜伏"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200146.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Series/200146.png"
+        }
+      }
+    },
+    {
+      "id": "200147",
+      "type": "avatar",
+      "names": {
+        "en": "Cyrene: Keeping Promise",
+        "ru": "Кирена: Обещание",
+        "ja": "キュレネ・約束の場所へ",
+        "zh": "昔涟•赴约"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200147.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Series/200147.png"
+        }
+      }
+    },
+    {
+      "id": "200148",
+      "type": "avatar",
+      "names": {
+        "en": "Ripples of Past Reverie: Keeping Promise",
+        "ru": "Рябь прошлого: Обещание",
+        "ja": "過去のさざ波・約束の場所へ",
+        "zh": "往昔的涟漪•赴约"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200148.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Series/200148.png"
+        }
+      }
+    },
+    {
+      "id": "200149",
+      "type": "avatar",
+      "names": {
+        "en": "The Dahlia: Recollection",
+        "ru": "Георгина: Воспоминание",
+        "ja": "ダリア・追憶",
+        "zh": "大丽花•追忆"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200149.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Series/200149.png"
+        }
+      }
+    },
+    {
+      "id": "200150",
+      "type": "avatar",
+      "names": {
+        "en": "Black Swan: Recollection",
+        "ru": "Чёрный Лебедь: Воспоминание",
+        "ja": "ブラックスワン・追憶",
+        "zh": "黑天鹅•追忆"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200150.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Series/200150.png"
+        }
+      }
+    },
+    {
+      "id": "200151",
+      "type": "avatar",
+      "names": {
+        "en": "Yao Guang: Ethereal Dance",
+        "ru": "Яо Гуан: Воздушный танец",
+        "ja": "爻光・舞い踊る",
+        "zh": "爻光•漫舞"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200151.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/200151.webp"
+        }
+      }
+    },
+    {
+      "id": "200152",
+      "type": "avatar",
+      "names": {
+        "en": "Sparxie: Ethereal Dance",
+        "ru": "Искра: Воздушный танец",
+        "ja": "火花・舞い踊る",
+        "zh": "火花•漫舞"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200152.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/200152.webp"
+        }
+      }
+    },
+    {
+      "id": "200153",
+      "type": "avatar",
+      "names": {
+        "en": "Ashveil: Gallop",
+        "ru": "Эшвейл: Скачка",
+        "ja": "不死途・疾駆",
+        "zh": "不死途•驰跃"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200153.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Series/200153.png"
+        }
+      }
+    },
+    {
+      "id": "200154",
+      "type": "avatar",
+      "names": {
+        "en": "Jade: Gallop",
+        "ru": "Яшма: Скачка",
+        "ja": "ジェイド・疾駆",
+        "zh": "翡翠•驰跃"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200154.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Series/200154.png"
+        }
+      }
+    },
+    {
+      "id": "200155",
+      "type": "avatar",
+      "names": {
+        "en": "Silver Wolf LV.999: Park Stroll",
+        "ru": "Серебряный Волк ур. 999: Прогулка",
+        "ja": "銀狼LV.999・遊園",
+        "zh": "银狼LV.999•游园"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200155.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/200155.webp"
+        }
+      }
+    },
+    {
+      "id": "200156",
+      "type": "avatar",
+      "names": {
+        "en": "Evanescia: Park Stroll",
+        "ru": "Эванесса: Прогулка",
+        "ja": "緋英・遊園",
+        "zh": "绯英•游园"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200156.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/200156.webp"
+        }
+      }
+    },
+    {
+      "id": "200157",
+      "type": "avatar",
+      "names": {
+        "en": "Mortenax Blade: Emberblaze",
+        "ru": "Мортенакс Блэйд: Пламя",
+        "ja": "千冶・刃・薪火",
+        "zh": "千冶•刃•薪火"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200157.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Series/200157.png"
+        }
+      }
+    },
+    {
+      "id": "200158",
+      "type": "avatar",
+      "names": {
+        "en": "Yunli: Emberblaze",
+        "ru": "Юньли: Пламя",
+        "ja": "雲璃・薪火",
+        "zh": "云璃•薪火"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200158.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Series/200158.png"
+        }
+      }
+    },
+    {
+      "id": "200159",
+      "type": "avatar",
+      "names": {
+        "en": "Himeko • Nova: Literary",
+        "ru": "Химеко: Нова: Литература",
+        "ja": "姫子・旅立ち・書読",
+        "zh": "姬子•启行•书香"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200159.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Series/200159.png"
+        }
+      }
+    },
+    {
+      "id": "200160",
+      "type": "avatar",
+      "names": {
+        "en": "Dan Heng • Imbibitor Lunae: Literary",
+        "ru": "Дань Хэн: Пожиратель Луны: Литература",
+        "ja": "丹恒・飲月・書読",
+        "zh": "丹恒•饮月•书香"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200160.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Series/200160.png"
+        }
+      }
+    },
+    {
+      "id": "200161",
+      "type": "avatar",
+      "names": {
+        "en": "Robin • Summeretto: Race",
+        "ru": "Зарянка: Яснопея: Состязание",
+        "ja": "ロビン・夏空の歌・レース",
+        "zh": "知更鸟•晴歌•竞逐"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200161.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Series/200161.png"
+        }
+      }
+    },
+    {
+      "id": "200162",
+      "type": "avatar",
+      "names": {
+        "en": "Aventurine • Waveflair: Race",
+        "ru": "Авантюрин: Прибой: Состязание",
+        "ja": "アベンチュリン・波と戯れる夏・レース",
+        "zh": "砂金•戏浪•竞逐"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200162.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Series/200162.png"
+        }
+      }
+    },
+    {
+      "id": "200163",
+      "type": "avatar",
+      "names": {
+        "en": "Pearl: Court",
+        "ru": "Жемчуг: Двор",
+        "ja": "パール・宮廷",
+        "zh": "真珠•宫廷"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200163.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Series/200163.png"
+        }
+      }
+    },
+    {
+      "id": "200164",
+      "type": "avatar",
+      "names": {
+        "en": "Argenti: Court",
+        "ru": "Аргенти: Двор",
+        "ja": "アルジェンティ・宮廷",
+        "zh": "银枝•宫廷"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200164.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Series/200164.png"
+        }
+      }
+    },
+    {
+      "id": "200165",
+      "type": "avatar",
+      "names": {
+        "en": "Nihilux: Parade",
+        "ru": "Нигилюкса: Парад",
+        "ja": "虚照・パレード",
+        "zh": "虚照•巡游"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200165.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Series/200165.png"
+        }
+      }
+    },
+    {
+      "id": "200166",
+      "type": "avatar",
+      "names": {
+        "en": "Aeon ★ Aha: Parade",
+        "ru": "Эон ★ Аха: Парад",
+        "ja": "星神★アッハ・パレード",
+        "zh": "星神★阿哈•巡游"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200166.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Series/200166.png"
+        }
+      }
+    },
+    {
+      "id": "200167",
+      "type": "avatar",
+      "names": {
+        "en": "Ellen: Game On",
+        "ru": "Эллен: Игра началась",
+        "ja": "エレン・熱中",
+        "zh": "艾莲•趣游"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200167.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Series/200167.png"
+        }
+      }
+    },
+    {
+      "id": "200168",
+      "type": "avatar",
+      "names": {
+        "en": "Astra Yao: Game On",
+        "ru": "Астра Яо: Игра началась",
+        "ja": "アストラ・熱中",
+        "zh": "耀嘉音•趣游"
+      },
+      "battlePass": true,
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/200168.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Series/200168.png"
+        }
+      }
+    },
+    {
+      "id": "202001",
+      "type": "avatar",
+      "names": {
+        "en": "Wubbaboo",
+        "ru": "Вуббабу",
+        "ja": "ウーウーボ",
+        "zh": "呜呜伯"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202001.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/202001.webp"
+        }
+      }
+    },
+    {
+      "id": "202002",
+      "type": "avatar",
+      "names": {
+        "en": "Trashcan",
+        "ru": "Мусорный бак",
+        "ja": "ゴミ箱",
+        "zh": "垃圾桶"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202002.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/202002.webp"
+        }
+      }
+    },
+    {
+      "id": "202003",
+      "type": "avatar",
+      "names": {
+        "en": "Junjun",
+        "ru": "Цзюнь-Цзюнь",
+        "ja": "キキ",
+        "zh": "菌菌"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202003.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/202003.webp"
+        }
+      }
+    },
+    {
+      "id": "202004",
+      "type": "avatar",
+      "names": {
+        "en": "Peppy",
+        "ru": "Пеппи",
+        "ja": "ペペ",
+        "zh": "佩佩"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202004.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/202004.webp"
+        }
+      }
+    },
+    {
+      "id": "202005",
+      "type": "avatar",
+      "names": {
+        "en": "Diting",
+        "ru": "Дитин",
+        "ja": "諦聴",
+        "zh": "谛听"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202005.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/202005.webp"
+        }
+      }
+    },
+    {
+      "id": "202006",
+      "type": "avatar",
+      "names": {
+        "en": "Wanted Poster",
+        "ru": "Объявление о розыске",
+        "ja": "指名手配書",
+        "zh": "通缉令"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202006.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/202006.webp"
+        }
+      }
+    },
+    {
+      "id": "202007",
+      "type": "avatar",
+      "names": {
+        "en": "Chef Pom-Pom",
+        "ru": "Шеф-повар Пом-Пом",
+        "ja": "パム・美食",
+        "zh": "帕姆•美食"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202007.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/202007.webp"
+        }
+      }
+    },
+    {
+      "id": "202008",
+      "type": "avatar",
+      "names": {
+        "en": "Snack Life",
+        "ru": "«Жизнь вкусняшек»",
+        "ja": "「お菓子生命体」",
+        "zh": "「点心生命」"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202008.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/202008.webp"
+        }
+      }
+    },
+    {
+      "id": "202009",
+      "type": "avatar",
+      "names": {
+        "en": "{NICKNAME}: Star Rail",
+        "ru": "{NICKNAME}: Звёздный путь",
+        "ja": "{NICKNAME}・星軌",
+        "zh": "{NICKNAME}•星轨"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202009.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/202009.webp"
+        }
+      }
+    },
+    {
+      "id": "202010",
+      "type": "avatar",
+      "names": {
+        "en": "{NICKNAME}: Star Rail",
+        "ru": "{NICKNAME}: Звёздный путь",
+        "ja": "{NICKNAME}・星軌",
+        "zh": "{NICKNAME}•星轨"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202010.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/202010.webp"
+        }
+      }
+    },
+    {
+      "id": "202011",
+      "type": "avatar",
+      "names": {
+        "en": "Clockie",
+        "ru": "Часик",
+        "ja": "クロックボーイ",
+        "zh": "钟表小子"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202011.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/202011.webp"
+        }
+      }
+    },
+    {
+      "id": "202012",
+      "type": "avatar",
+      "names": {
+        "en": "Brother Hanu",
+        "ru": "Братец Хану",
+        "ja": "ブラザーハヌ",
+        "zh": "哈努兄弟"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202012.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/202012.webp"
+        }
+      }
+    },
+    {
+      "id": "202013",
+      "type": "avatar",
+      "names": {
+        "en": "Origami Bird",
+        "ru": "Птица-оригами",
+        "ja": "折り紙の小鳥",
+        "zh": "折纸小鸟"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202013.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/202013.webp"
+        }
+      }
+    },
+    {
+      "id": "202014",
+      "type": "avatar",
+      "names": {
+        "en": "Kakavasha",
+        "ru": "Какавача",
+        "ja": "カカワーシャ",
+        "zh": "卡卡瓦夏"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202014.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/202014.webp"
+        }
+      }
+    },
+    {
+      "id": "202015",
+      "type": "avatar",
+      "names": {
+        "en": "Hamster Ball Knight",
+        "ru": "Хомяк-рыцарь",
+        "ja": "ハムスターボールの騎士",
+        "zh": "仓鼠球骑士"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202015.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/202015.webp"
+        }
+      }
+    },
+    {
+      "id": "202016",
+      "type": "avatar",
+      "names": {
+        "en": "One-Year Anniversary Commemoration",
+        "ru": "Празднование первой годовщины",
+        "ja": "一周年記念",
+        "zh": "一周年纪念"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202016.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/202016.webp"
+        }
+      }
+    },
+    {
+      "id": "202017",
+      "type": "avatar",
+      "names": {
+        "en": "Sparkle Doll",
+        "ru": "Кукла Искорки",
+        "ja": "花火の人形",
+        "zh": "花火娃娃"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202017.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/202017.webp"
+        }
+      }
+    },
+    {
+      "id": "202018",
+      "type": "avatar",
+      "names": {
+        "en": "\"Hi, Come for a Test\"",
+        "ru": "«Эй, иди тестируй».",
+        "ja": "「じゃあテストよろしく」",
+        "zh": "「嗨，来测」"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202018.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/202018.webp"
+        }
+      }
+    },
+    {
+      "id": "202019",
+      "type": "avatar",
+      "names": {
+        "en": "Yanqing: Dreamland",
+        "ru": "Яньцин: Царство снов",
+        "ja": "彦卿・夢見",
+        "zh": "彦卿•梦乡"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202019.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/202019.webp"
+        }
+      }
+    },
+    {
+      "id": "202020",
+      "type": "avatar",
+      "names": {
+        "en": "Dream Ticker",
+        "ru": "Ходики Мира грёз",
+        "ja": "夢境の迷い時計",
+        "zh": "梦境迷钟"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202020.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/202020.webp"
+        }
+      }
+    },
+    {
+      "id": "202021",
+      "type": "avatar",
+      "names": {
+        "en": "Mem",
+        "ru": "Мемо",
+        "ja": "ミュリオン",
+        "zh": "迷迷"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202021.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Series/202021.png"
+        }
+      }
+    },
+    {
+      "id": "202022",
+      "type": "avatar",
+      "names": {
+        "en": "Trianne Doll",
+        "ru": "Кукла Трианны",
+        "ja": "トリアン人形",
+        "zh": "缇安娃娃"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202022.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/202022.webp"
+        }
+      }
+    },
+    {
+      "id": "202023",
+      "type": "avatar",
+      "names": {
+        "en": "Polyxia",
+        "ru": "Поликсия",
+        "ja": "ボリュシア",
+        "zh": "玻吕茜亚"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202023.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Series/202023.png"
+        }
+      }
+    },
+    {
+      "id": "202024",
+      "type": "avatar",
+      "names": {
+        "en": "Janus' Steed",
+        "ru": "Янусов конь",
+        "ja": "ヤーヌスの木馬",
+        "zh": "雅努斯之驹"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202024.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/202024.webp"
+        }
+      }
+    },
+    {
+      "id": "202025",
+      "type": "avatar",
+      "names": {
+        "en": "Spirithief",
+        "ru": "Воровской дух",
+        "ja": "シーフ",
+        "zh": "贼灵"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202025.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/202025.webp"
+        }
+      }
+    },
+    {
+      "id": "202028",
+      "type": "avatar",
+      "names": {
+        "en": "Owlbert: Bath",
+        "ru": "Совастьян: Купание",
+        "ja": "ミスターフク郎・入浴",
+        "zh": "叽米•沐浴"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202028.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/202028.webp"
+        }
+      }
+    },
+    {
+      "id": "202029",
+      "type": "avatar",
+      "names": {
+        "en": "March 7th: Festival",
+        "ru": "Март 7: Праздник",
+        "ja": "三月なのか・祭日",
+        "zh": "三月七•节日"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202029.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/1100101.webp"
+        }
+      }
+    },
+    {
+      "id": "202030",
+      "type": "avatar",
+      "names": {
+        "en": "The Golden Nymph",
+        "ru": "Золотая нимфа",
+        "ja": "黄金のエンドモ",
+        "zh": "黄金的若虫"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202030.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/202030.webp"
+        }
+      }
+    },
+    {
+      "id": "202031",
+      "type": "avatar",
+      "names": {
+        "en": "\"You Can't See Me\"",
+        "ru": "«Невидимка»",
+        "ja": "「見えない」",
+        "zh": "「看不见我」"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202031.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/202031.webp"
+        }
+      }
+    },
+    {
+      "id": "202033",
+      "type": "avatar",
+      "names": {
+        "en": "Ball Bat by Name",
+        "ru": "В честь биты",
+        "ja": "バットの名のもとに",
+        "zh": "以球棒为名"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202033.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/202033.webp"
+        }
+      }
+    },
+    {
+      "id": "202034",
+      "type": "avatar",
+      "names": {
+        "en": "Firefly: Travel",
+        "ru": "Светлячок: Путешествие",
+        "ja": "ホタル・旅行",
+        "zh": "流萤•出游"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202034.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/1131001.webp"
+        }
+      }
+    },
+    {
+      "id": "202035",
+      "type": "avatar",
+      "names": {
+        "en": "\"Bang Bang Bump\"",
+        "ru": "«Бум-бум-бам»",
+        "ja": "「ポンポンパンッ！」",
+        "zh": "「嘭嘭碰」"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202035.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/202035.webp"
+        }
+      }
+    },
+    {
+      "id": "202036",
+      "type": "avatar",
+      "names": {
+        "en": "{NICKNAME} — The Writer",
+        "ru": "{NICKNAME}: Писатель",
+        "ja": "{NICKNAME}・執筆者",
+        "zh": "{NICKNAME}•执笔"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202036.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/202036.webp"
+        }
+      }
+    },
+    {
+      "id": "202037",
+      "type": "avatar",
+      "names": {
+        "en": "{NICKNAME} — The Writer",
+        "ru": "{NICKNAME}: Писатель",
+        "ja": "{NICKNAME}・執筆者",
+        "zh": "{NICKNAME}•执笔"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202037.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/202037.webp"
+        }
+      }
+    },
+    {
+      "id": "202038",
+      "type": "avatar",
+      "names": {
+        "en": "AwooAwoo",
+        "ru": "Ау-у-у!",
+        "ja": "ガオガオ～",
+        "zh": "嗷呜嗷呜"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202038.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Series/202038.png"
+        }
+      }
+    },
+    {
+      "id": "202039",
+      "type": "avatar",
+      "names": {
+        "en": "Fast & Furynuts",
+        "ru": "Форсаж: Орехи",
+        "ja": "ナッツ・スピード",
+        "zh": "速度与坚果"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202039.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Series/202039.png"
+        }
+      }
+    },
+    {
+      "id": "202040",
+      "type": "avatar",
+      "names": {
+        "en": "\"The Mini Dromas Is Growing Up\"",
+        "ru": "«Геозаврик, расти большим»",
+        "ja": "「ちび地獣すくすく！」",
+        "zh": "「小地兽要大了」"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202040.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Series/202040.png"
+        }
+      }
+    },
+    {
+      "id": "202041",
+      "type": "avatar",
+      "names": {
+        "en": "Final Victor",
+        "ru": "Единственный победитель",
+        "ja": "最後の勝者",
+        "zh": "最后的赢家"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202041.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Series/202041.png"
+        }
+      }
+    },
+    {
+      "id": "202042",
+      "type": "avatar",
+      "names": {
+        "en": "On the Mural",
+        "ru": "На фреске",
+        "ja": "壁画に刻まれて",
+        "zh": "壁画之上"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202042.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Series/202042.png"
+        }
+      }
+    },
+    {
+      "id": "202043",
+      "type": "avatar",
+      "names": {
+        "en": "Ruan Mei: Moment's Delight",
+        "ru": "Жуань Мэй: Восхищение",
+        "ja": "ルアン・メェイ・堪能",
+        "zh": "阮•梅•赏心"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202043.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/AvatarSkin/1130301.png"
+        }
+      }
+    },
+    {
+      "id": "202044",
+      "type": "avatar",
+      "names": {
+        "en": "Duomension City Mobilization",
+        "ru": "Общий сбор в Плоском",
+        "ja": "あつまれ二次元シティ",
+        "zh": "二维市总动员"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202044.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/202044.webp"
+        }
+      }
+    },
+    {
+      "id": "202045",
+      "type": "avatar",
+      "names": {
+        "en": "Trailblazing in Progress",
+        "ru": "Странствие Освоения",
+        "ja": "漫遊する「開拓」",
+        "zh": "「开拓」漫游中"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202045.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/202045.webp"
+        }
+      }
+    },
+    {
+      "id": "202046",
+      "type": "avatar",
+      "names": {
+        "en": "Double Prosperity",
+        "ru": "Пышное процветание",
+        "ja": "好運の連続",
+        "zh": "旺上加旺"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202046.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/202046.webp"
+        }
+      }
+    },
+    {
+      "id": "202048",
+      "type": "avatar",
+      "names": {
+        "en": "Listen Up",
+        "ru": "Послушай-ка",
+        "ja": "ふわりと聞く",
+        "zh": "轻听一下"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202048.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/202048.webp"
+        }
+      }
+    },
+    {
+      "id": "202049",
+      "type": "avatar",
+      "names": {
+        "en": "Aha Working",
+        "ru": "Аха за работой",
+        "ja": "はたらくアッハ",
+        "zh": "阿哈上班"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202049.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/202049.webp"
+        }
+      }
+    },
+    {
+      "id": "202050",
+      "type": "avatar",
+      "names": {
+        "en": "Daily Emoti",
+        "ru": "Эмодзи на каждый день",
+        "ja": "エブリデイ・エモジ",
+        "zh": "天天伊摩吉"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202050.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/202050.webp"
+        }
+      }
+    },
+    {
+      "id": "202051",
+      "type": "avatar",
+      "names": {
+        "en": "Reporting For You",
+        "ru": "Репортаж для вас",
+        "ja": "ニュースをお届け",
+        "zh": "为您报道"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202051.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/202051.webp"
+        }
+      }
+    },
+    {
+      "id": "202053",
+      "type": "avatar",
+      "names": {
+        "en": "Thanks So Much, Meow",
+        "ru": "«Большое спасибо, мяу»",
+        "ja": "本当にありがとうにゃ",
+        "zh": "真的谢谢喵"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202053.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Series/202053.png"
+        }
+      }
+    },
+    {
+      "id": "202054",
+      "type": "avatar",
+      "names": {
+        "en": "Where the Will Leads",
+        "ru": "«Куда ведёт воля»",
+        "ja": "意志の向かう先",
+        "zh": "意志所向"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202054.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Series/202054.png"
+        }
+      }
+    },
+    {
+      "id": "202055",
+      "type": "avatar",
+      "names": {
+        "en": "Chrysos King Pom-Pom",
+        "ru": "Золотая королева Пом-Пом",
+        "ja": "黄金パムキング",
+        "zh": "黄金帕姆王"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202055.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Series/202055.png"
+        }
+      }
+    },
+    {
+      "id": "202056",
+      "type": "avatar",
+      "names": {
+        "en": "Grand Ambitions",
+        "ru": "Грандиозные планы",
+        "ja": "大志を胸に",
+        "zh": "大展宏图"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202056.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Series/202056.png"
+        }
+      }
+    },
+    {
+      "id": "202057",
+      "type": "avatar",
+      "names": {
+        "en": "Radiant Comic Artist",
+        "ru": "Сияющая комиксистка",
+        "ja": "輝く漫画家",
+        "zh": "闪耀漫画家"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202057.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/202057.webp"
+        }
+      }
+    },
+    {
+      "id": "202058",
+      "type": "avatar",
+      "names": {
+        "en": "Lightning-Fast",
+        "ru": "Молниеносность",
+        "ja": "疾風迅雷",
+        "zh": "风驰电掣"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202058.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Series/202058.png"
+        }
+      }
+    },
+    {
+      "id": "202059",
+      "type": "avatar",
+      "names": {
+        "en": "Astropolis Promise",
+        "ru": "Обещание тысячи звёзд",
+        "ja": "千の星の約束",
+        "zh": "相约千星"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202059.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Series/202059.png"
+        }
+      }
+    },
+    {
+      "id": "202060",
+      "type": "avatar",
+      "names": {
+        "en": "Castorice: Soirée",
+        "ru": "Кастория: Вечеринка",
+        "ja": "キャストリス・宴",
+        "zh": "遐蝶•宴会"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202060.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/1140701.webp"
+        }
+      }
+    },
+    {
+      "id": "202061",
+      "type": "avatar",
+      "names": {
+        "en": "Sparxie: Drip Master",
+        "ru": "Искра: Фешен-гуру",
+        "ja": "火花・オシャレ上級者",
+        "zh": "火花•超会穿"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202061.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/AvatarSkin/1150101.png"
+        }
+      }
+    },
+    {
+      "id": "202062",
+      "type": "avatar",
+      "names": {
+        "en": "Evanescia: Night Stroll",
+        "ru": "Эванесса: Ночная прогулка",
+        "ja": "緋英・夜遊び",
+        "zh": "绯英•夜游"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202062.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/1150501.webp"
+        }
+      }
+    },
+    {
+      "id": "202063",
+      "type": "avatar",
+      "names": {
+        "en": "Hyacine: Carefree",
+        "ru": "Гиацина: Беззаботность",
+        "ja": "ヒアンシー・憂い知らず",
+        "zh": "风堇•无忧"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202063.webp",
+          "width": 128,
+          "height": 128,
+          "source": "https://static.nanoka.cc/assets/hsr/avatarroundicon/1140901.webp"
+        }
+      }
+    },
+    {
+      "id": "202064",
+      "type": "avatar",
+      "names": {
+        "en": "Aeon ★ Aha: The Golden Age",
+        "ru": "Эон ★ Аха: Золотой век",
+        "ja": "星神★アッハ・黄金の時代",
+        "zh": "星神★阿哈•黄金时代"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202064.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/AvatarSkin/1151101.png"
+        }
+      }
+    },
+    {
+      "id": "202068",
+      "type": "avatar",
+      "names": {
+        "en": "Yao Guang: Īśvara",
+        "ru": "Яо Гуан: Ишвара",
+        "ja": "爻光・悠々",
+        "zh": "爻光•自在"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/202068.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/AvatarSkin/1150201.png"
+        }
+      }
+    },
+    {
+      "id": "203001",
+      "type": "avatar",
+      "names": {
+        "en": "Fifth of the Formidable Four",
+        "ru": "Пятый из Грозной четвёрки",
+        "ja": "5人目の四天王",
+        "zh": "四天王之五"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/203001.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Series/203001.png"
+        }
+      }
+    },
+    {
+      "id": "203002",
+      "type": "avatar",
+      "names": {
+        "en": "Eous",
+        "ru": "Эос",
+        "ja": "イアス",
+        "zh": "伊埃斯"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/203002.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Series/203002.png"
+        }
+      }
+    },
+    {
+      "id": "203003",
+      "type": "avatar",
+      "names": {
+        "en": "Sharkboo",
+        "ru": "Акулабу",
+        "ja": "ガブットボンプ",
+        "zh": "鲨牙布"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/203003.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Series/203003.png"
+        }
+      }
+    },
+    {
+      "id": "203004",
+      "type": "avatar",
+      "names": {
+        "en": "Snap",
+        "ru": "Щелкун",
+        "ja": "カチャコ",
+        "zh": "咔嚓仔"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/203004.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Series/203004.png"
+        }
+      }
+    },
+    {
+      "id": "203005",
+      "type": "avatar",
+      "names": {
+        "en": "{NICKNAME}: Glutton",
+        "ru": "{NICKNAME} - Обжора",
+        "ja": "{NICKNAME}・もぐもぐ",
+        "zh": "{NICKNAME}•贪吃"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/203005.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Series/203005.png"
+        }
+      }
+    },
+    {
+      "id": "203006",
+      "type": "avatar",
+      "names": {
+        "en": "{NICKNAME}: Glutton",
+        "ru": "{NICKNAME} - Обжора",
+        "ja": "{NICKNAME}・もぐもぐ",
+        "zh": "{NICKNAME}•贪吃"
+      },
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/203006.png",
+          "width": 128,
+          "height": 128,
+          "source": "https://enka.network/ui/hsr/SpriteOutput/AvatarRoundIcon/Series/203006.png"
+        }
+      }
+    }
+  ]
+}

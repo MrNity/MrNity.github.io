@@ -1,0 +1,4891 @@
+{
+  "game": "wuwa",
+  "version": "4.0",
+  "profiles": [
+    {
+      "id": "circle-1001",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-1001.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_1001_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-1002",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-1002.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_1002_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-1003",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-1003.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_1003_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-1005",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-1005.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_1005_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-1006",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-1006.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_1006_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-1007",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-1007.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_1007_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-1008",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-1008.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_1008_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-1008_a",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-1008_a.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_1008_a_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-1009",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-1009.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_1009_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-1010",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-1010.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_1010_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-1011",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-1011.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_1011_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-1012",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-1012.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_1012_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-10",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-10.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_10_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-11",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-11.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_11_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-12",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-12.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_12_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-13",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-13.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_13_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-14",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-14.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_14_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-15",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-15.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_15_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-17",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-17.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_17_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-18",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-18.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_18_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-1",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-1.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_1_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2001",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2001.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2001_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2002",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2002.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2002_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2003",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2003.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2003_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2004",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2004.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2004_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2005",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2005.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2005_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2006",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2006.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2006_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2007",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2007.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2007_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2008",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2008.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2008_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2009",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2009.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2009_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2010",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2010.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2010_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2011",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2011.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2011_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2014",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2014.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2014_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2015",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2015.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2015_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2016",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2016.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2016_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2017",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2017.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2017_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2019",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2019.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2019_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2021",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2021.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2021_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2022",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2022.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2022_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2023",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2023.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2023_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2024",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2024.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2024_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2025",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2025.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2025_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2026",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2026.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2026_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2027",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2027.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2027_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2028",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2028.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2028_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2030",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2030.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2030_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2031",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2031.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2031_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2032",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2032.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2032_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2033",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2033.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2033_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2034",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2034.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2034_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2035",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2035.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2035_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2036",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2036.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2036_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2037",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2037.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2037_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2038",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2038.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2038_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2039",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2039.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2039_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2040",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2040.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2040_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2041",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2041.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2041_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2042",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2042.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2042_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2043",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2043.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2043_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2044",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2044.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2044_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2045",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2045.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2045_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2047",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2047.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2047_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2048",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2048.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2048_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2049",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2049.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2049_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2050",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2050.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2050_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2051",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2051.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2051_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2052",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2052.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2052_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2053",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2053.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2053_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2054",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2054.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2054_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2055",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2055.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2055_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2056",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2056.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2056_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2057",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2057.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2057_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2058",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2058.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2058_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2059",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2059.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2059_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2061",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2061.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2061_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2062",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2062.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2062_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2063",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2063.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2063_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2064",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2064.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2064_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2065",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2065.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2065_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2067",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2067.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2067_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2069",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2069.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2069_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2070",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2070.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2070_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2071",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2071.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2071_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2073",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2073.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2073_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2075",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2075.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2075_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2076",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2076.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2076_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2077",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2077.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2077_UI.png"
+        }
+      }
+    },
+    {
+      "id": "circle-2078",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2078.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2078_UI.png"
+        }
+      }
+    },
+    {
+      "id": "circle-2079",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2079.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2079_UI.png"
+        }
+      }
+    },
+    {
+      "id": "circle-2080",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2080.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2080_UI.png"
+        }
+      }
+    },
+    {
+      "id": "circle-2081",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2081.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2081_UI.png"
+        }
+      }
+    },
+    {
+      "id": "circle-2082",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2082.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2082_UI.png"
+        }
+      }
+    },
+    {
+      "id": "circle-2083",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2083.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2083_UI.png"
+        }
+      }
+    },
+    {
+      "id": "circle-2084",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2084.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2084_UI.png"
+        }
+      }
+    },
+    {
+      "id": "circle-2085",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2085.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2085_UI.png"
+        }
+      }
+    },
+    {
+      "id": "circle-2087",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2087.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2087_UI.png"
+        }
+      }
+    },
+    {
+      "id": "circle-2088",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2088.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2088_UI.png"
+        }
+      }
+    },
+    {
+      "id": "circle-2089",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2089.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2089_UI.png"
+        }
+      }
+    },
+    {
+      "id": "circle-2090",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2090.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2090_UI.png"
+        }
+      }
+    },
+    {
+      "id": "circle-2091",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2091.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2091_UI.png"
+        }
+      }
+    },
+    {
+      "id": "circle-2092",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2092.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2092_UI.png"
+        }
+      }
+    },
+    {
+      "id": "circle-2093",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2093.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2093_UI.png"
+        }
+      }
+    },
+    {
+      "id": "circle-2094",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2094.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2094_UI.png"
+        }
+      }
+    },
+    {
+      "id": "circle-23",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-23.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_23_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-24",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-24.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_24_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-24_a",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-24_a.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_24_a_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-25",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-25.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_25_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-26",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-26.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_26_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-26_a",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-26_a.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_26_a_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-27",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-27.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_27_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-28",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-28.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_28_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-29",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-29.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_29_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-2",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-2.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_2_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-30",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-30.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_30_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-31",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-31.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_31_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-32",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-32.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_32_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-32_a",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-32_a.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_32_a_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-33",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-33.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_33_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-34",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-34.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_34_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-3701",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-3701.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_3701_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-3702",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-3702.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_3702_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-37",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-37.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_37_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-3801",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-3801.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_3801_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-38",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-38.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_38_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-38_a",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-38_a.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_38_a_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-3",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-3.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_3_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-4001",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-4001.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_4001_UI.png"
+        }
+      }
+    },
+    {
+      "id": "circle-4002",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-4002.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_4002_UI.png"
+        }
+      }
+    },
+    {
+      "id": "circle-4003",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-4003.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_4003_UI.png"
+        }
+      }
+    },
+    {
+      "id": "circle-40",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-40.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_40_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-41",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-41.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_41_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-44",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-44.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_44_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-45",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-45.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_45_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-46",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-46.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_46_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-47",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-47.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_47_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-48",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-48.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_48_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-49",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-49.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_49_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-4",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-4.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_4_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-4_a",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-4_a.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_4_a_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-50",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-50.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_50_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-51",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-51.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_51_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-52",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-52.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_52_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-53",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-53.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_53_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-54",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-54.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_54_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-55",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-55.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_55_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-56",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-56.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_56_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-57_skin1",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-57_skin1.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_57_Skin1_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-57",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-57.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_57_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-58",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-58.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_58_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-59",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-59.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_59_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-5",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-5.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_5_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-5_a",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-5_a.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_5_a_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-60_skin1",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-60_skin1.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_60_Skin1_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-60",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-60.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_60_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-61_skin1",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-61_skin1.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_61_Skin1_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-61",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-61.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_61_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-64",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-64.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_64_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-65",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-65.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_65_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-66",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-66.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_66_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-67_skin1",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-67_skin1.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_67_Skin1_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-67",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-67.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_67_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-68",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-68.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_68_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-69",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-69.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_69_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-6",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-6.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_6_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-70",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-70.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_70_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-71",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-71.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_71_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-73",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-73.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_73_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-74",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-74.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_74_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-75",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-75.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_75_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-76",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-76.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_76_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-77",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-77.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_77_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-78",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-78.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_78_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-79",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-79.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_79_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-7",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-7.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_7_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-7_a",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-7_a.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_7_a_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-8",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-8.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_8_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "circle-9",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/circle-9.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://static.nanoka.cc/assets/ww/UIResources/Common/Image/IconRoleHeadCircle256/T_IconRoleHeadCircle256_9_UI.webp"
+        }
+      }
+    },
+    {
+      "id": "player-1",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/player-1.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRolePlayerHead256/T_IconRolePlayerHead256_1.png"
+        }
+      }
+    },
+    {
+      "id": "player-10",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/player-10.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRolePlayerHead256/T_IconRolePlayerHead256_10.png"
+        }
+      }
+    },
+    {
+      "id": "player-1002",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/player-1002.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRolePlayerHead256/T_IconRolePlayerHead256_1002.png"
+        }
+      }
+    },
+    {
+      "id": "player-1003",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/player-1003.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRolePlayerHead256/T_IconRolePlayerHead256_1003.png"
+        }
+      }
+    },
+    {
+      "id": "player-11",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/player-11.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRolePlayerHead256/T_IconRolePlayerHead256_11.png"
+        }
+      }
+    },
+    {
+      "id": "player-12",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/player-12.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRolePlayerHead256/T_IconRolePlayerHead256_12.png"
+        }
+      }
+    },
+    {
+      "id": "player-13",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/player-13.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRolePlayerHead256/T_IconRolePlayerHead256_13.png"
+        }
+      }
+    },
+    {
+      "id": "player-14",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/player-14.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRolePlayerHead256/T_IconRolePlayerHead256_14.png"
+        }
+      }
+    },
+    {
+      "id": "player-15",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/player-15.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRolePlayerHead256/T_IconRolePlayerHead256_15.png"
+        }
+      }
+    },
+    {
+      "id": "player-16",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/player-16.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRolePlayerHead256/T_IconRolePlayerHead256_16.png"
+        }
+      }
+    },
+    {
+      "id": "player-17",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/player-17.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRolePlayerHead256/T_IconRolePlayerHead256_17.png"
+        }
+      }
+    },
+    {
+      "id": "player-18",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/player-18.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRolePlayerHead256/T_IconRolePlayerHead256_18.png"
+        }
+      }
+    },
+    {
+      "id": "player-19",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/player-19.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRolePlayerHead256/T_IconRolePlayerHead256_19.png"
+        }
+      }
+    },
+    {
+      "id": "player-2",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/player-2.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRolePlayerHead256/T_IconRolePlayerHead256_2.png"
+        }
+      }
+    },
+    {
+      "id": "player-20",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/player-20.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRolePlayerHead256/T_IconRolePlayerHead256_20.png"
+        }
+      }
+    },
+    {
+      "id": "player-21",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/player-21.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRolePlayerHead256/T_IconRolePlayerHead256_21.png"
+        }
+      }
+    },
+    {
+      "id": "player-22",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/player-22.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRolePlayerHead256/T_IconRolePlayerHead256_22.png"
+        }
+      }
+    },
+    {
+      "id": "player-23",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/player-23.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRolePlayerHead256/T_IconRolePlayerHead256_23.png"
+        }
+      }
+    },
+    {
+      "id": "player-24",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/player-24.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRolePlayerHead256/T_IconRolePlayerHead256_24.png"
+        }
+      }
+    },
+    {
+      "id": "player-25",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/player-25.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRolePlayerHead256/T_IconRolePlayerHead256_25.png"
+        }
+      }
+    },
+    {
+      "id": "player-3",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/player-3.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRolePlayerHead256/T_IconRolePlayerHead256_3.png"
+        }
+      }
+    },
+    {
+      "id": "player-3501",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/player-3501.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRolePlayerHead256/T_IconRolePlayerHead256_3501.png"
+        }
+      }
+    },
+    {
+      "id": "player-3501_a",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/player-3501_a.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRolePlayerHead256/T_IconRolePlayerHead256_3501_a.png"
+        }
+      }
+    },
+    {
+      "id": "player-3701",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/player-3701.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRolePlayerHead256/T_IconRolePlayerHead256_3701_UI.png"
+        }
+      }
+    },
+    {
+      "id": "player-3702",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/player-3702.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRolePlayerHead256/T_IconRolePlayerHead256_3702_UI.png"
+        }
+      }
+    },
+    {
+      "id": "player-3801",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/player-3801.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRolePlayerHead256/T_IconRolePlayerHead256_3801_UI.png"
+        }
+      }
+    },
+    {
+      "id": "player-4",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/player-4.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRolePlayerHead256/T_IconRolePlayerHead256_4.png"
+        }
+      }
+    },
+    {
+      "id": "player-4001",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/player-4001.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRolePlayerHead256/T_IconRolePlayerHead256_4001_UI.png"
+        }
+      }
+    },
+    {
+      "id": "player-4002",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/player-4002.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRolePlayerHead256/T_IconRolePlayerHead256_4002_UI.png"
+        }
+      }
+    },
+    {
+      "id": "player-4003",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/player-4003.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRolePlayerHead256/T_IconRolePlayerHead256_4003_UI.png"
+        }
+      }
+    },
+    {
+      "id": "player-5",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/player-5.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRolePlayerHead256/T_IconRolePlayerHead256_5.png"
+        }
+      }
+    },
+    {
+      "id": "player-6",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/player-6.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRolePlayerHead256/T_IconRolePlayerHead256_6.png"
+        }
+      }
+    },
+    {
+      "id": "player-7",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/player-7.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRolePlayerHead256/T_IconRolePlayerHead256_7.png"
+        }
+      }
+    },
+    {
+      "id": "player-9",
+      "type": "avatar",
+      "names": {},
+      "media": {
+        "avatar": {
+          "file": "profile-avatar/player-9.png",
+          "width": 256,
+          "height": 256,
+          "source": "https://raw.githubusercontent.com/TomyJan/WutheringWaves-UIResources/4.0/UIResources/Common/Image/IconRolePlayerHead256/T_IconRolePlayerHead256_9.png"
+        }
+      }
+    },
+    {
+      "id": "80060000",
+      "type": "namecard",
+      "names": {
+        "en": "Sigil of the Wanderer",
+        "ja": "漂泊の印",
+        "zh": "漂泊之印"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80060000.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong1.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80060000.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card1.webp"
+        }
+      }
+    },
+    {
+      "id": "80060001",
+      "type": "namecard",
+      "names": {
+        "en": "You'tan",
+        "ja": "憂曇",
+        "zh": "忧昙"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80060001.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong2.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80060001.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card2.webp"
+        }
+      }
+    },
+    {
+      "id": "80060002",
+      "type": "namecard",
+      "names": {
+        "en": "Perceptive Eyes",
+        "ja": "目つき",
+        "zh": "目光"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80060002.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong3.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80060002.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card3.webp"
+        }
+      }
+    },
+    {
+      "id": "80060003",
+      "type": "namecard",
+      "names": {
+        "en": "Qingloong",
+        "ja": "旗",
+        "zh": "旗帜"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80060003.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong5.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80060003.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card5.webp"
+        }
+      }
+    },
+    {
+      "id": "80060004",
+      "type": "namecard",
+      "names": {
+        "en": "Mirrors of Clarity",
+        "ja": "玄鑑",
+        "zh": "玄鉴"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80060004.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong6.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80060004.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card6.webp"
+        }
+      }
+    },
+    {
+      "id": "80060005",
+      "type": "namecard",
+      "names": {
+        "en": "Exploration",
+        "ja": "新発見",
+        "zh": "新发现"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80060005.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong7.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80060005.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card7.webp"
+        }
+      }
+    },
+    {
+      "id": "80060006",
+      "type": "namecard",
+      "names": {
+        "en": "Fiamma",
+        "ja": "火の英雄",
+        "zh": "火焰英雄"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80060006.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong8.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80060006.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card8.webp"
+        }
+      }
+    },
+    {
+      "id": "80060007",
+      "type": "namecard",
+      "names": {
+        "en": "Justice Served",
+        "ja": "清く、正しく",
+        "zh": "清正"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80060007.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong9.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80060007.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card9.webp"
+        }
+      }
+    },
+    {
+      "id": "80060008",
+      "type": "namecard",
+      "names": {
+        "en": "Falling Snow",
+        "ja": "落雪",
+        "zh": "落雪"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80060008.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong10.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80060008.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card10.webp"
+        }
+      }
+    },
+    {
+      "id": "80060009",
+      "type": "namecard",
+      "names": {
+        "en": "Napping Time",
+        "ja": "憩い",
+        "zh": "小憩"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80060009.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong11.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80060009.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card11.webp"
+        }
+      }
+    },
+    {
+      "id": "80060010",
+      "type": "namecard",
+      "names": {
+        "en": "Breeze",
+        "ja": "風の囀り",
+        "zh": "风之语"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80060010.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong12.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80060010.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card12.webp"
+        }
+      }
+    },
+    {
+      "id": "80060011",
+      "type": "namecard",
+      "names": {
+        "en": "Healthy Lifestyle",
+        "ja": "健康法",
+        "zh": "养生"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80060011.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong13.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80060011.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card13.webp"
+        }
+      }
+    },
+    {
+      "id": "80060012",
+      "type": "namecard",
+      "names": {
+        "en": "Fairytale",
+        "ja": "御伽話",
+        "zh": "童话"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80060012.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong14.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80060012.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card14.webp"
+        }
+      }
+    },
+    {
+      "id": "80060013",
+      "type": "namecard",
+      "names": {
+        "en": "Fangs",
+        "ja": "牙",
+        "zh": "獠牙"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80060013.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong15.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80060013.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card15.webp"
+        }
+      }
+    },
+    {
+      "id": "80060014",
+      "type": "namecard",
+      "names": {
+        "en": "Fiery Dance",
+        "ja": "情熱の舞踏",
+        "zh": "烈舞"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80060014.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong16.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80060014.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card16.webp"
+        }
+      }
+    },
+    {
+      "id": "80060015",
+      "type": "namecard",
+      "names": {
+        "en": "Crimson Fury",
+        "ja": "燃え盛る憤怒",
+        "zh": "盛怒"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80060015.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong17.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80060015.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card17.webp"
+        }
+      }
+    },
+    {
+      "id": "80060016",
+      "type": "namecard",
+      "names": {
+        "en": "Zapstring",
+        "ja": "懸糸",
+        "zh": "悬丝"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80060016.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong19.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80060016.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card19.webp"
+        }
+      }
+    },
+    {
+      "id": "80069001",
+      "type": "namecard",
+      "names": {
+        "en": "Jinzhou Records",
+        "ja": "今州夢現録",
+        "zh": "今州飘渺录"
+      },
+      "battlePass": true,
+      "season": 1,
+      "media": {
+        "banner": {
+          "file": "bp-namecard/80069001.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong18.webp"
+        },
+        "full": {
+          "file": "bp-namecard-full/80069001.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card18.webp"
+        },
+        "icon": {
+          "file": "bp-namecard-icon/80069001.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_18.webp"
+        }
+      }
+    },
+    {
+      "id": "80061002",
+      "type": "namecard",
+      "names": {
+        "en": "Footprints in Huanglong I",
+        "ja": "瑝瓏走破・一",
+        "zh": "瑝珑的足迹·一"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80061002.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong20.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80061002.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card20.webp"
+        },
+        "icon": {
+          "file": "profile-card-icon/80061002.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_20.webp"
+        }
+      }
+    },
+    {
+      "id": "80063002",
+      "type": "namecard",
+      "names": {
+        "en": "Battle Skills I",
+        "ja": "戦闘の秘技・一",
+        "zh": "战斗的技巧·一"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80063002.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong22.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80063002.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card22.webp"
+        },
+        "icon": {
+          "file": "profile-card-icon/80063002.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_22.webp"
+        }
+      }
+    },
+    {
+      "id": "80063003",
+      "type": "namecard",
+      "names": {
+        "en": "Battle Skills II",
+        "ja": "戦闘の秘技・二",
+        "zh": "战斗的技巧·二"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80063003.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong23.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80063003.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card23.webp"
+        },
+        "icon": {
+          "file": "profile-card-icon/80063003.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_23.webp"
+        }
+      }
+    },
+    {
+      "id": "80064002",
+      "type": "namecard",
+      "names": {
+        "en": "Echo Collection",
+        "ja": "音骸記録",
+        "zh": "声骸数据"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80064002.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong21.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80064002.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card21.webp"
+        },
+        "icon": {
+          "file": "profile-card-icon/80064002.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_21.webp"
+        }
+      }
+    },
+    {
+      "id": "80065001",
+      "type": "namecard",
+      "names": {
+        "en": "En Route",
+        "ja": "旅の始まり",
+        "zh": "启程"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80065001.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong25.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80065001.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card25.webp"
+        },
+        "icon": {
+          "file": "profile-card-icon/80065001.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_25.webp"
+        }
+      }
+    },
+    {
+      "id": "80065002",
+      "type": "namecard",
+      "names": {
+        "en": "Rhythmic Echoes",
+        "ja": "正しく響く諸音",
+        "zh": "律音回响"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80065002.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong24.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80065002.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card24.webp"
+        },
+        "icon": {
+          "file": "profile-card-icon/80065002.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_24.webp"
+        }
+      }
+    },
+    {
+      "id": "80069002",
+      "type": "namecard",
+      "names": {
+        "en": "Among the Clouds",
+        "ja": "雲の波間に",
+        "zh": "云中现"
+      },
+      "battlePass": true,
+      "season": 2,
+      "media": {
+        "banner": {
+          "file": "bp-namecard/80069002.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong26.webp"
+        },
+        "full": {
+          "file": "bp-namecard-full/80069002.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card26.webp"
+        },
+        "icon": {
+          "file": "bp-namecard-icon/80069002.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_26.webp"
+        }
+      }
+    },
+    {
+      "id": "80069003",
+      "type": "namecard",
+      "names": {
+        "en": "Moonlit Haven",
+        "ja": "桃源郷、月明かりの下で",
+        "zh": "月下桃源"
+      },
+      "battlePass": true,
+      "season": 3,
+      "media": {
+        "banner": {
+          "file": "bp-namecard/80069003.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong27.webp"
+        },
+        "full": {
+          "file": "bp-namecard-full/80069003.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card27.webp"
+        },
+        "icon": {
+          "file": "bp-namecard-icon/80069003.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_27.webp"
+        }
+      }
+    },
+    {
+      "id": "80065003",
+      "type": "namecard",
+      "names": {
+        "en": "Cross-Realm Ties",
+        "ja": "異域の誼",
+        "zh": "别域的友谊"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80065003.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong29.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80065003.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card29.webp"
+        },
+        "icon": {
+          "file": "profile-card-icon/80065003.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_29.webp"
+        }
+      }
+    },
+    {
+      "id": "80069004",
+      "type": "namecard",
+      "names": {
+        "en": "Sound of Tides",
+        "ja": "心を洗う潮騒",
+        "zh": "此刻，潮起潮落"
+      },
+      "battlePass": true,
+      "season": 4,
+      "media": {
+        "banner": {
+          "file": "bp-namecard/80069004.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong30.webp"
+        },
+        "full": {
+          "file": "bp-namecard-full/80069004.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card30.webp"
+        },
+        "icon": {
+          "file": "bp-namecard-icon/80069004.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_30.webp"
+        }
+      }
+    },
+    {
+      "id": "80069005",
+      "type": "namecard",
+      "names": {
+        "en": "To the Next Dream",
+        "ja": "次の夢へ",
+        "zh": "向下一个梦进发"
+      },
+      "battlePass": true,
+      "season": 5,
+      "media": {
+        "banner": {
+          "file": "bp-namecard/80069005.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong31.webp"
+        },
+        "full": {
+          "file": "bp-namecard-full/80069005.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card31.webp"
+        },
+        "icon": {
+          "file": "bp-namecard-icon/80069005.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_31.webp"
+        }
+      }
+    },
+    {
+      "id": "80063006",
+      "type": "namecard",
+      "names": {
+        "en": "Battle Skills III",
+        "ja": "戦闘の秘技・三",
+        "zh": "战斗的技巧·三"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80063006.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong28.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80063006.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card28.webp"
+        },
+        "icon": {
+          "file": "profile-card-icon/80063006.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_28.webp"
+        }
+      }
+    },
+    {
+      "id": "80069006",
+      "type": "namecard",
+      "names": {
+        "en": "A Three-act Play for the Sea Breeze",
+        "ja": "海風に捧げる三幕構成",
+        "zh": "献给海风的三幕剧"
+      },
+      "battlePass": true,
+      "season": 6,
+      "media": {
+        "banner": {
+          "file": "bp-namecard/80069006.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong32.webp"
+        },
+        "full": {
+          "file": "bp-namecard-full/80069006.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card32.webp"
+        },
+        "icon": {
+          "file": "bp-namecard-icon/80069006.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_32.webp"
+        }
+      }
+    },
+    {
+      "id": "80061008",
+      "type": "namecard",
+      "names": {
+        "en": "Traveler From Afar",
+        "ja": "海の彼方より渡りし旅行者",
+        "zh": "远海旅人"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80061008.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong33.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80061008.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card33.webp"
+        },
+        "icon": {
+          "file": "profile-card-icon/80061008.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_33.webp"
+        }
+      }
+    },
+    {
+      "id": "80063007",
+      "type": "namecard",
+      "names": {
+        "en": "Art of Sword Fighting: Replay",
+        "ja": "剣技再現",
+        "zh": "重现剑技"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80063007.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong34.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80063007.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card34.webp"
+        },
+        "icon": {
+          "file": "profile-card-icon/80063007.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_34.webp"
+        }
+      }
+    },
+    {
+      "id": "80065004",
+      "type": "namecard",
+      "names": {
+        "en": "Memories about the Isles",
+        "ja": "千の島のメモリーズ",
+        "zh": "千岛记忆"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80065004.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong35.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80065004.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card35.webp"
+        },
+        "icon": {
+          "file": "profile-card-icon/80065004.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_35.webp"
+        }
+      }
+    },
+    {
+      "id": "80065005",
+      "type": "namecard",
+      "names": {
+        "en": "Sigil: Peach Blossom",
+        "ja": "印：桃の夭夭たる",
+        "zh": "印章：桃夭"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80065005.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong37.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80065005.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card37.webp"
+        },
+        "icon": {
+          "file": "profile-card-icon/80065005.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_37.webp"
+        }
+      }
+    },
+    {
+      "id": "80065006",
+      "type": "namecard",
+      "names": {
+        "en": "Waves of Flavor",
+        "ja": "旨さの潮波",
+        "zh": "美味如潮"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80065006.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong38.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80065006.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card38.webp"
+        },
+        "icon": {
+          "file": "profile-card-icon/80065006.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_38.webp"
+        }
+      }
+    },
+    {
+      "id": "80061009",
+      "type": "namecard",
+      "names": {
+        "en": "Land of Lantern",
+        "ja": "ランタンワールド",
+        "zh": "提灯世界"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80061009.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong36.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80061009.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card36.webp"
+        },
+        "icon": {
+          "file": "profile-card-icon/80061009.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_36.webp"
+        }
+      }
+    },
+    {
+      "id": "80069007",
+      "type": "namecard",
+      "names": {
+        "en": "A Whale's Song",
+        "ja": "クジラの唄",
+        "zh": "鲸歌"
+      },
+      "battlePass": true,
+      "season": 7,
+      "media": {
+        "banner": {
+          "file": "bp-namecard/80069007.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong39.webp"
+        },
+        "full": {
+          "file": "bp-namecard-full/80069007.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card39.webp"
+        },
+        "icon": {
+          "file": "bp-namecard-icon/80069007.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_39.webp"
+        }
+      }
+    },
+    {
+      "id": "80069008",
+      "type": "namecard",
+      "names": {
+        "en": "Noble Exhortation",
+        "ja": "崇高なる言葉",
+        "zh": "崇高之箴言"
+      },
+      "battlePass": true,
+      "season": 8,
+      "media": {
+        "banner": {
+          "file": "bp-namecard/80069008.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong40.webp"
+        },
+        "full": {
+          "file": "bp-namecard-full/80069008.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card40.webp"
+        },
+        "icon": {
+          "file": "bp-namecard-icon/80069008.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_40.webp"
+        }
+      }
+    },
+    {
+      "id": "80069009",
+      "type": "namecard",
+      "names": {
+        "en": "Cube, Cubic n Cubie",
+        "ja": "ダンゴでダンジョン",
+        "zh": "团团团团转"
+      },
+      "battlePass": true,
+      "season": 9,
+      "media": {
+        "banner": {
+          "file": "bp-namecard/80069009.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong41.webp"
+        },
+        "full": {
+          "file": "bp-namecard-full/80069009.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card41.webp"
+        },
+        "icon": {
+          "file": "bp-namecard-icon/80069009.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_41.webp"
+        }
+      }
+    },
+    {
+      "id": "80065008",
+      "type": "namecard",
+      "names": {
+        "en": "Once Together",
+        "ja": "一緒にいる、この時",
+        "zh": "当我们在一起"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80065008.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong43.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80065008.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card43.webp"
+        },
+        "icon": {
+          "file": "profile-card-icon/80065008.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_43.webp"
+        }
+      }
+    },
+    {
+      "id": "80069010",
+      "type": "namecard",
+      "names": {
+        "en": "Destiny Reclaimed",
+        "ja": "運命の闘技",
+        "zh": "命运角斗"
+      },
+      "battlePass": true,
+      "season": 10,
+      "media": {
+        "banner": {
+          "file": "bp-namecard/80069010.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong46.webp"
+        },
+        "full": {
+          "file": "bp-namecard-full/80069010.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card46.webp"
+        },
+        "icon": {
+          "file": "bp-namecard-icon/80069010.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_46.webp"
+        }
+      }
+    },
+    {
+      "id": "80061010",
+      "type": "namecard",
+      "names": {
+        "en": "Septimont Fighter",
+        "ja": "セブン・ヒルズのグラディエーター",
+        "zh": "七丘斗士"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80061010.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong45.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80061010.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card45.webp"
+        },
+        "icon": {
+          "file": "profile-card-icon/80061010.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_45.webp"
+        }
+      }
+    },
+    {
+      "id": "80065009",
+      "type": "namecard",
+      "names": {
+        "en": "Card Duelist",
+        "ja": "カードバトル",
+        "zh": "斗牌"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80065009.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong44.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80065009.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card44.webp"
+        },
+        "icon": {
+          "file": "profile-card-icon/80065009.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_44.webp"
+        }
+      }
+    },
+    {
+      "id": "80069011",
+      "type": "namecard",
+      "names": {
+        "en": "She and Her Dream",
+        "ja": "彼女と夢",
+        "zh": "她与梦"
+      },
+      "battlePass": true,
+      "season": 11,
+      "media": {
+        "banner": {
+          "file": "bp-namecard/80069011.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong47.webp"
+        },
+        "full": {
+          "file": "bp-namecard-full/80069011.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card47.webp"
+        },
+        "icon": {
+          "file": "bp-namecard-icon/80069011.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_47.webp"
+        }
+      }
+    },
+    {
+      "id": "80065010",
+      "type": "namecard",
+      "names": {
+        "en": "The Dreamland",
+        "ja": "遊園地の夢",
+        "zh": "乐园幻梦"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80065010.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong48.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80065010.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card48.webp"
+        },
+        "icon": {
+          "file": "profile-card-icon/80065010.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_48.webp"
+        }
+      }
+    },
+    {
+      "id": "80065007",
+      "type": "namecard",
+      "names": {
+        "en": "Deep Dreams Film Festival",
+        "ja": "深層夢の映画祭",
+        "zh": "深梦电影节"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80065007.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong42.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80065007.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card42.webp"
+        },
+        "icon": {
+          "file": "profile-card-icon/80065007.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_42.webp"
+        }
+      }
+    },
+    {
+      "id": "80069012",
+      "type": "namecard",
+      "names": {
+        "en": "Burning Hunt",
+        "ja": "烈火放つ狩猟の光",
+        "zh": "炽焰狩光"
+      },
+      "battlePass": true,
+      "season": 12,
+      "media": {
+        "banner": {
+          "file": "bp-namecard/80069012.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong49.webp"
+        },
+        "full": {
+          "file": "bp-namecard-full/80069012.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card49.webp"
+        },
+        "icon": {
+          "file": "bp-namecard-icon/80069012.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_49.webp"
+        }
+      }
+    },
+    {
+      "id": "80069013",
+      "type": "namecard",
+      "names": {
+        "en": "Twilight of Tomorrow",
+        "ja": "微かなる暁光",
+        "zh": "曙光微明"
+      },
+      "battlePass": true,
+      "season": 13,
+      "media": {
+        "banner": {
+          "file": "bp-namecard/80069013.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong50.webp"
+        },
+        "full": {
+          "file": "bp-namecard-full/80069013.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card50.webp"
+        },
+        "icon": {
+          "file": "bp-namecard-icon/80069013.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_50.webp"
+        }
+      }
+    },
+    {
+      "id": "80065012",
+      "type": "namecard",
+      "names": {
+        "en": "\"Lighthouse and Blake Bloom\" Medal",
+        "ja": "「灯台と黒い花」特別勲章",
+        "zh": "“灯塔与黑花”特别勋章"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80065012.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong51.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80065012.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card51.webp"
+        },
+        "icon": {
+          "file": "profile-card-icon/80065012.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_51.webp"
+        }
+      }
+    },
+    {
+      "id": "80069014",
+      "type": "namecard",
+      "names": {
+        "en": "Dawn Within Amber",
+        "ja": "琥珀に秘められた暁",
+        "zh": "琥珀中的曙光"
+      },
+      "battlePass": true,
+      "season": 14,
+      "media": {
+        "banner": {
+          "file": "bp-namecard/80069014.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong52.webp"
+        },
+        "full": {
+          "file": "bp-namecard-full/80069014.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card52.webp"
+        },
+        "icon": {
+          "file": "bp-namecard-icon/80069014.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_52.webp"
+        }
+      }
+    },
+    {
+      "id": "80065013",
+      "type": "namecard",
+      "names": {
+        "en": "Voyager of the World",
+        "ja": "世界を測る",
+        "zh": "丈量世界"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80065013.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong54.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80065013.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card54.webp"
+        },
+        "icon": {
+          "file": "profile-card-icon/80065013.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_54.webp"
+        }
+      }
+    },
+    {
+      "id": "80061011",
+      "type": "namecard",
+      "names": {
+        "en": "Iron Symphony",
+        "ja": "鋼鉄のシンフォニー",
+        "zh": "钢铁交响"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80061011.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong55.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80061011.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card55.webp"
+        },
+        "icon": {
+          "file": "profile-card-icon/80061011.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_55.webp"
+        }
+      }
+    },
+    {
+      "id": "80061012",
+      "type": "namecard",
+      "names": {
+        "en": "Knight of the Wilds",
+        "ja": "荒野を行く騎士",
+        "zh": "旷野骑士"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80061012.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong56.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80061012.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card56.webp"
+        },
+        "icon": {
+          "file": "profile-card-icon/80061012.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_56.webp"
+        }
+      }
+    },
+    {
+      "id": "80069015",
+      "type": "namecard",
+      "names": {
+        "en": "Pioneers",
+        "ja": "先駆者たち",
+        "zh": "先驱者们"
+      },
+      "battlePass": true,
+      "season": 15,
+      "media": {
+        "banner": {
+          "file": "bp-namecard/80069015.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong53.webp"
+        },
+        "full": {
+          "file": "bp-namecard-full/80069015.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card53.webp"
+        },
+        "icon": {
+          "file": "bp-namecard-icon/80069015.webp",
+          "width": 160,
+          "height": 160,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_53.webp"
+        }
+      }
+    },
+    {
+      "id": "80069016",
+      "type": "namecard",
+      "names": {
+        "en": "Fly, Until Snow Melts",
+        "ja": "雪消の空へ",
+        "zh": "飞至轻雪消融"
+      },
+      "battlePass": true,
+      "season": 16,
+      "media": {
+        "banner": {
+          "file": "bp-namecard/80069016.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong57.webp"
+        },
+        "full": {
+          "file": "bp-namecard-full/80069016.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card57.webp"
+        },
+        "icon": {
+          "file": "bp-namecard-icon/80069016.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_57.webp"
+        }
+      }
+    },
+    {
+      "id": "80065014",
+      "type": "namecard",
+      "names": {
+        "en": "A Night to Remember",
+        "ja": "永遠に刻む夜空の輝き",
+        "zh": "难忘今宵璀璨"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80065014.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong58.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80065014.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card58.webp"
+        },
+        "icon": {
+          "file": "profile-card-icon/80065014.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_58.webp"
+        }
+      }
+    },
+    {
+      "id": "80065015",
+      "type": "namecard",
+      "names": {
+        "en": "Favor of Stars",
+        "ja": "星の慈しみ",
+        "zh": "星之怜爱"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80065015.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong59.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80065015.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card59.webp"
+        },
+        "icon": {
+          "file": "profile-card-icon/80065015.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_59.webp"
+        }
+      }
+    },
+    {
+      "id": "80065016",
+      "type": "namecard",
+      "names": {
+        "en": "Concealed Starlight",
+        "ja": "宇宙の奥に潜む星明かり",
+        "zh": "匿于宙海的星光"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80065016.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong60.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80065016.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card60.webp"
+        },
+        "icon": {
+          "file": "profile-card-icon/80065016.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_60.webp"
+        }
+      }
+    },
+    {
+      "id": "80069017",
+      "type": "namecard",
+      "names": {
+        "en": "Sunlit Pursuit",
+        "ja": "太陽に駆ける",
+        "zh": "向太阳奔跑"
+      },
+      "battlePass": true,
+      "season": 17,
+      "media": {
+        "banner": {
+          "file": "bp-namecard/80069017.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong62.webp"
+        },
+        "full": {
+          "file": "bp-namecard-full/80069017.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card62.webp"
+        },
+        "icon": {
+          "file": "bp-namecard-icon/80069017.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_62.webp"
+        }
+      }
+    },
+    {
+      "id": "80065017",
+      "type": "namecard",
+      "names": {
+        "en": "Astral Flight",
+        "ja": "星間飛行",
+        "zh": "星间飞行"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80065017.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong61.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80065017.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card61.webp"
+        },
+        "icon": {
+          "file": "profile-card-icon/80065017.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_61.webp"
+        }
+      }
+    },
+    {
+      "id": "80065018",
+      "type": "namecard",
+      "names": {
+        "en": "Past the Endstate: Doomsday Cycle",
+        "ja": "終焉踏破・無限クライシス",
+        "zh": "超越终焉·无尽危局"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80065018.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong63.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80065018.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card63.webp"
+        },
+        "icon": {
+          "file": "profile-card-icon/80065018.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_63.webp"
+        }
+      }
+    },
+    {
+      "id": "80069018",
+      "type": "namecard",
+      "names": {
+        "en": "I, Lahai-Roi",
+        "ja": "アイ、ラハイロイ",
+        "zh": "我，拉海洛"
+      },
+      "battlePass": true,
+      "season": 18,
+      "media": {
+        "banner": {
+          "file": "bp-namecard/80069018.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong65.webp"
+        },
+        "full": {
+          "file": "bp-namecard-full/80069018.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card65.webp"
+        },
+        "icon": {
+          "file": "bp-namecard-icon/80069018.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_65.webp"
+        }
+      }
+    },
+    {
+      "id": "80065019",
+      "type": "namecard",
+      "names": {
+        "en": "Irreplaceable Memories",
+        "ja": "かけがえのない思い出",
+        "zh": "无可替代的回忆"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80065019.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong64.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80065019.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card64.webp"
+        },
+        "icon": {
+          "file": "profile-card-icon/80065019.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_64.webp"
+        }
+      }
+    },
+    {
+      "id": "80065020",
+      "type": "namecard",
+      "names": {
+        "en": "Golden Tide",
+        "ja": "金色に煌めく潮影",
+        "zh": "金声潮影"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80065020.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong66.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80065020.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card66.webp"
+        },
+        "icon": {
+          "file": "profile-card-icon/80065020.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_66.webp"
+        }
+      }
+    },
+    {
+      "id": "80065021",
+      "type": "namecard",
+      "names": {
+        "en": "Mellow Shorelight",
+        "ja": "波打ち際の柔光",
+        "zh": "漫岸醇光"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80065021.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong67.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80065021.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card67.webp"
+        },
+        "icon": {
+          "file": "profile-card-icon/80065021.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_67.webp"
+        }
+      }
+    },
+    {
+      "id": "80065022",
+      "type": "namecard",
+      "names": {
+        "en": "Offshore Echoes",
+        "ja": "潮岸の残響",
+        "zh": "潮岸回音"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80065022.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong68.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80065022.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card68.webp"
+        },
+        "icon": {
+          "file": "profile-card-icon/80065022.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_68.webp"
+        }
+      }
+    },
+    {
+      "id": "80065023",
+      "type": "namecard",
+      "names": {
+        "en": "Where Did Your Love Go?",
+        "ja": "Where Did Your Love Go?",
+        "zh": "Where Did Your Love Go?"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80065023.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong70.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80065023.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card70.webp"
+        },
+        "icon": {
+          "file": "profile-card-icon/80065023.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_70.webp"
+        }
+      }
+    },
+    {
+      "id": "80069019",
+      "type": "namecard",
+      "names": {
+        "en": "We Choose the Sky",
+        "ja": "目指すは、空",
+        "zh": "我们选择天空"
+      },
+      "battlePass": true,
+      "season": 19,
+      "media": {
+        "banner": {
+          "file": "bp-namecard/80069019.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong69.webp"
+        },
+        "full": {
+          "file": "bp-namecard-full/80069019.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card69.webp"
+        },
+        "icon": {
+          "file": "bp-namecard-icon/80069019.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_69.webp"
+        }
+      }
+    },
+    {
+      "id": "80065024",
+      "type": "namecard",
+      "names": {
+        "en": "From Reality to Virtuality",
+        "ja": "クロス・リアリティ",
+        "zh": "越实入虚"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80065024.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong71.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80065024.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card71.webp"
+        },
+        "icon": {
+          "file": "profile-card-icon/80065024.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_71.webp"
+        }
+      }
+    },
+    {
+      "id": "80065025",
+      "type": "namecard",
+      "names": {
+        "en": "Paths and Possibilities",
+        "ja": "道のりと可能性",
+        "zh": "道路与可能"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80065025.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong74.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80065025.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card74.webp"
+        },
+        "icon": {
+          "file": "profile-card-icon/80065025.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_74.webp"
+        }
+      }
+    },
+    {
+      "id": "80069020",
+      "type": "namecard",
+      "names": {
+        "en": "Mountains and Waters Ring the Hold",
+        "ja": "幽城回る山河よ",
+        "zh": "山泽绕幽城"
+      },
+      "battlePass": true,
+      "season": 20,
+      "media": {
+        "banner": {
+          "file": "bp-namecard/80069020.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong73.webp"
+        },
+        "full": {
+          "file": "bp-namecard-full/80069020.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card73.webp"
+        },
+        "icon": {
+          "file": "bp-namecard-icon/80069020.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_73.webp"
+        }
+      }
+    },
+    {
+      "id": "80065026",
+      "type": "namecard",
+      "names": {
+        "en": "Past the Endstate: Adversity Vanguard",
+        "ja": "終焉踏破・コラプス突破",
+        "zh": "超越终焉·险境强袭"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80065026.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong76.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80065026.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card76.webp"
+        },
+        "icon": {
+          "file": "profile-card-icon/80065026.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_76.webp"
+        }
+      }
+    },
+    {
+      "id": "80065027",
+      "type": "namecard",
+      "names": {
+        "en": "Space and Blake Bloom Medal",
+        "ja": "「深宇宙と黒い花」特別勲章",
+        "zh": "“深空与黑花”特别勋章"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80065027.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong72.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80065027.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card72.webp"
+        },
+        "icon": {
+          "file": "profile-card-icon/80065027.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_72.webp"
+        }
+      }
+    },
+    {
+      "id": "80065028",
+      "type": "namecard",
+      "names": {
+        "en": "Xuanfang Wonder",
+        "ja": "方寸に収まりし玄の趣",
+        "zh": "方间玄奇"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80065028.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong75.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80065028.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card75.webp"
+        },
+        "icon": {
+          "file": "profile-card-icon/80065028.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_75.webp"
+        }
+      }
+    },
+    {
+      "id": "80065029",
+      "type": "namecard",
+      "names": {
+        "en": "Starlit Encore",
+        "ja": "夜に捧げるアンコール",
+        "zh": "献给夜空的返场"
+      },
+      "media": {
+        "banner": {
+          "file": "profile-card/80065029.webp",
+          "width": 1740,
+          "height": 204,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/CardLong/T_CardLong77.webp"
+        },
+        "full": {
+          "file": "profile-card-full/80065029.webp",
+          "width": 728,
+          "height": 360,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/Card/T_Card77.webp"
+        },
+        "icon": {
+          "file": "profile-card-icon/80065029.webp",
+          "width": 256,
+          "height": 256,
+          "source": "https://api.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconCard/T_IconCard256_77.webp"
+        }
+      }
+    }
+  ]
+}
