@@ -12,7 +12,10 @@
         "splash/anby.webp",
         "general/anby.webp",
         "select/anby.webp",
-        "inter-knot/anby.webp"
+        "inter-knot/anby.webp",
+        "mindscape/anby-0.webp",
+        "mindscape/anby-3.webp",
+        "mindscape/anby-6.webp"
       ]
     },
     {
@@ -24,7 +27,10 @@
         "splash/nekomata.webp",
         "general/nekomata.webp",
         "select/nekomata.webp",
-        "inter-knot/nekomata.webp"
+        "inter-knot/nekomata.webp",
+        "mindscape/nekomata-0.webp",
+        "mindscape/nekomata-3.webp",
+        "mindscape/nekomata-6.webp"
       ]
     },
     {
@@ -37,6 +43,9 @@
         "general/nicole.webp",
         "select/nicole.webp",
         "inter-knot/nicole.webp",
+        "mindscape/nicole-0.webp",
+        "mindscape/nicole-3.webp",
+        "mindscape/nicole-6.webp",
         "costume/nicole-3110311.webp"
       ]
     },
@@ -49,7 +58,10 @@
         "splash/soldier-11.webp",
         "general/soldier-11.webp",
         "select/soldier-11.webp",
-        "inter-knot/soldier-11.webp"
+        "inter-knot/soldier-11.webp",
+        "mindscape/soldier-11-0.webp",
+        "mindscape/soldier-11-3.webp",
+        "mindscape/soldier-11-6.webp"
       ]
     },
     {
@@ -61,7 +73,10 @@
         "splash/yidhari.webp",
         "general/yidhari.webp",
         "select/yidhari.webp",
-        "inter-knot/yidhari.webp"
+        "inter-knot/yidhari.webp",
+        "mindscape/yidhari-0.webp",
+        "mindscape/yidhari-3.webp",
+        "mindscape/yidhari-6.webp"
       ]
     },
     {
@@ -73,7 +88,10 @@
         "splash/corin.webp",
         "general/corin.webp",
         "select/corin.webp",
-        "inter-knot/corin.webp"
+        "inter-knot/corin.webp",
+        "mindscape/corin-0.webp",
+        "mindscape/corin-3.webp",
+        "mindscape/corin-6.webp"
       ]
     },
     {
@@ -85,7 +103,10 @@
         "splash/caesar.webp",
         "general/caesar.webp",
         "select/caesar.webp",
-        "inter-knot/caesar.webp"
+        "inter-knot/caesar.webp",
+        "mindscape/caesar-0.webp",
+        "mindscape/caesar-3.webp",
+        "mindscape/caesar-6.webp"
       ]
     },
     {
@@ -97,7 +118,10 @@
         "splash/billy.webp",
         "general/billy.webp",
         "select/billy.webp",
-        "inter-knot/billy.webp"
+        "inter-knot/billy.webp",
+        "mindscape/billy-0.webp",
+        "mindscape/billy-3.webp",
+        "mindscape/billy-6.webp"
       ]
     },
     {
@@ -110,6 +134,9 @@
         "general/miyabi.webp",
         "select/miyabi.webp",
         "inter-knot/miyabi.webp",
+        "mindscape/miyabi-0.webp",
+        "mindscape/miyabi-3.webp",
+        "mindscape/miyabi-6.webp",
         "costume/miyabi-3110911.webp"
       ]
     },
@@ -122,7 +149,10 @@
         "splash/koleda.webp",
         "general/koleda.webp",
         "select/koleda.webp",
-        "inter-knot/koleda.webp"
+        "inter-knot/koleda.webp",
+        "mindscape/koleda-0.webp",
+        "mindscape/koleda-3.webp",
+        "mindscape/koleda-6.webp"
       ]
     },
     {
@@ -134,7 +164,10 @@
         "splash/anton.webp",
         "general/anton.webp",
         "select/anton.webp",
-        "inter-knot/anton.webp"
+        "inter-knot/anton.webp",
+        "mindscape/anton-0.webp",
+        "mindscape/anton-3.webp",
+        "mindscape/anton-6.webp"
       ]
     },
     {
@@ -146,7 +179,10 @@
         "splash/ben.webp",
         "general/ben.webp",
         "select/ben.webp",
-        "inter-knot/ben.webp"
+        "inter-knot/ben.webp",
+        "mindscape/ben-0.webp",
+        "mindscape/ben-3.webp",
+        "mindscape/ben-6.webp"
       ]
     },
     {
@@ -158,7 +194,10 @@
         "splash/soukaku.webp",
         "general/soukaku.webp",
         "select/soukaku.webp",
-        "inter-knot/soukaku.webp"
+        "inter-knot/soukaku.webp",
+        "mindscape/soukaku-0.webp",
+        "mindscape/soukaku-3.webp",
+        "mindscape/soukaku-6.webp"
       ]
     },
     {
@@ -170,7 +209,10 @@
         "splash/lycaon.webp",
         "general/lycaon.webp",
         "select/lycaon.webp",
-        "inter-knot/lycaon.webp"
+        "inter-knot/lycaon.webp",
+        "mindscape/lycaon-0.webp",
+        "mindscape/lycaon-3.webp",
+        "mindscape/lycaon-6.webp"
       ]
     },
     {
@@ -183,6 +225,9 @@
         "general/lucy.webp",
         "select/lucy.webp",
         "inter-knot/lucy.webp",
+        "mindscape/lucy-0.webp",
+        "mindscape/lucy-3.webp",
+        "mindscape/lucy-6.webp",
         "costume/lucy-3111511.webp"
       ]
     },
@@ -195,7 +240,10 @@
         "splash/lighter.webp",
         "general/lighter.webp",
         "select/lighter.webp",
-        "inter-knot/lighter.webp"
+        "inter-knot/lighter.webp",
+        "mindscape/lighter-0.webp",
+        "mindscape/lighter-3.webp",
+        "mindscape/lighter-6.webp"
       ]
     },
     {
@@ -207,7 +255,10 @@
         "splash/burnice.webp",
         "general/burnice.webp",
         "select/burnice.webp",
-        "inter-knot/burnice.webp"
+        "inter-knot/burnice.webp",
+        "mindscape/burnice-0.webp",
+        "mindscape/burnice-3.webp",
+        "mindscape/burnice-6.webp"
       ]
     },
     {
@@ -219,7 +270,10 @@
         "splash/grace.webp",
         "general/grace.webp",
         "select/grace.webp",
-        "inter-knot/grace.webp"
+        "inter-knot/grace.webp",
+        "mindscape/grace-0.webp",
+        "mindscape/grace-3.webp",
+        "mindscape/grace-6.webp"
       ]
     },
     {
@@ -232,6 +286,9 @@
         "general/ellen.webp",
         "select/ellen.webp",
         "inter-knot/ellen.webp",
+        "mindscape/ellen-0.webp",
+        "mindscape/ellen-3.webp",
+        "mindscape/ellen-6.webp",
         "costume/ellen-3111911.webp"
       ]
     },
@@ -244,7 +301,10 @@
         "splash/harumasa.webp",
         "general/harumasa.webp",
         "select/harumasa.webp",
-        "inter-knot/harumasa.webp"
+        "inter-knot/harumasa.webp",
+        "mindscape/harumasa-0.webp",
+        "mindscape/harumasa-3.webp",
+        "mindscape/harumasa-6.webp"
       ]
     },
     {
@@ -256,7 +316,10 @@
         "splash/rina.webp",
         "general/rina.webp",
         "select/rina.webp",
-        "inter-knot/rina.webp"
+        "inter-knot/rina.webp",
+        "mindscape/rina-0.webp",
+        "mindscape/rina-3.webp",
+        "mindscape/rina-6.webp"
       ]
     },
     {
@@ -268,7 +331,10 @@
         "splash/yanagi.webp",
         "general/yanagi.webp",
         "select/yanagi.webp",
-        "inter-knot/yanagi.webp"
+        "inter-knot/yanagi.webp",
+        "mindscape/yanagi-0.webp",
+        "mindscape/yanagi-3.webp",
+        "mindscape/yanagi-6.webp"
       ]
     },
     {
@@ -280,7 +346,10 @@
         "splash/zhu-yuan.webp",
         "general/zhu-yuan.webp",
         "select/zhu-yuan.webp",
-        "inter-knot/zhu-yuan.webp"
+        "inter-knot/zhu-yuan.webp",
+        "mindscape/zhu-yuan-0.webp",
+        "mindscape/zhu-yuan-3.webp",
+        "mindscape/zhu-yuan-6.webp"
       ]
     },
     {
@@ -292,7 +361,10 @@
         "splash/qingyi.webp",
         "general/qingyi.webp",
         "select/qingyi.webp",
-        "inter-knot/qingyi.webp"
+        "inter-knot/qingyi.webp",
+        "mindscape/qingyi-0.webp",
+        "mindscape/qingyi-3.webp",
+        "mindscape/qingyi-6.webp"
       ]
     },
     {
@@ -305,6 +377,9 @@
         "general/jane.webp",
         "select/jane.webp",
         "inter-knot/jane.webp",
+        "mindscape/jane-0.webp",
+        "mindscape/jane-3.webp",
+        "mindscape/jane-6.webp",
         "costume/jane-3112611.webp"
       ]
     },
@@ -317,7 +392,10 @@
         "splash/seth.webp",
         "general/seth.webp",
         "select/seth.webp",
-        "inter-knot/seth.webp"
+        "inter-knot/seth.webp",
+        "mindscape/seth-0.webp",
+        "mindscape/seth-3.webp",
+        "mindscape/seth-6.webp"
       ]
     },
     {
@@ -329,7 +407,10 @@
         "splash/piper.webp",
         "general/piper.webp",
         "select/piper.webp",
-        "inter-knot/piper.webp"
+        "inter-knot/piper.webp",
+        "mindscape/piper-0.webp",
+        "mindscape/piper-3.webp",
+        "mindscape/piper-6.webp"
       ]
     },
     {
@@ -341,7 +422,10 @@
         "splash/hugo.webp",
         "general/hugo.webp",
         "select/hugo.webp",
-        "inter-knot/hugo.webp"
+        "inter-knot/hugo.webp",
+        "mindscape/hugo-0.webp",
+        "mindscape/hugo-3.webp",
+        "mindscape/hugo-6.webp"
       ]
     },
     {
@@ -353,7 +437,10 @@
         "splash/orphie-magus.webp",
         "general/orphie-magus.webp",
         "select/orphie-magus.webp",
-        "inter-knot/orphie-magus.webp"
+        "inter-knot/orphie-magus.webp",
+        "mindscape/orphie-magus-0.webp",
+        "mindscape/orphie-magus-3.webp",
+        "mindscape/orphie-magus-6.webp"
       ]
     },
     {
@@ -366,6 +453,9 @@
         "general/astra-yao.webp",
         "select/astra-yao.webp",
         "inter-knot/astra-yao.webp",
+        "mindscape/astra-yao-0.webp",
+        "mindscape/astra-yao-3.webp",
+        "mindscape/astra-yao-6.webp",
         "costume/astra-yao-3113111.webp"
       ]
     },
@@ -378,7 +468,10 @@
         "splash/evelyn.webp",
         "general/evelyn.webp",
         "select/evelyn.webp",
-        "inter-knot/evelyn.webp"
+        "inter-knot/evelyn.webp",
+        "mindscape/evelyn-0.webp",
+        "mindscape/evelyn-3.webp",
+        "mindscape/evelyn-6.webp"
       ]
     },
     {
@@ -391,6 +484,9 @@
         "general/vivian.webp",
         "select/vivian.webp",
         "inter-knot/vivian.webp",
+        "mindscape/vivian-0.webp",
+        "mindscape/vivian-3.webp",
+        "mindscape/vivian-6.webp",
         "costume/vivian-3113311.webp"
       ]
     },
@@ -403,7 +499,10 @@
         "splash/zhao.webp",
         "general/zhao.webp",
         "select/zhao.webp",
-        "inter-knot/zhao.webp"
+        "inter-knot/zhao.webp",
+        "mindscape/zhao-0.webp",
+        "mindscape/zhao-3.webp",
+        "mindscape/zhao-6.webp"
       ]
     },
     {
@@ -415,7 +514,10 @@
         "splash/pulchra.webp",
         "general/pulchra.webp",
         "select/pulchra.webp",
-        "inter-knot/pulchra.webp"
+        "inter-knot/pulchra.webp",
+        "mindscape/pulchra-0.webp",
+        "mindscape/pulchra-3.webp",
+        "mindscape/pulchra-6.webp"
       ]
     },
     {
@@ -427,7 +529,10 @@
         "splash/trigger.webp",
         "general/trigger.webp",
         "select/trigger.webp",
-        "inter-knot/trigger.webp"
+        "inter-knot/trigger.webp",
+        "mindscape/trigger-0.webp",
+        "mindscape/trigger-3.webp",
+        "mindscape/trigger-6.webp"
       ]
     },
     {
@@ -440,6 +545,9 @@
         "general/yixuan.webp",
         "select/yixuan.webp",
         "inter-knot/yixuan.webp",
+        "mindscape/yixuan-0.webp",
+        "mindscape/yixuan-3.webp",
+        "mindscape/yixuan-6.webp",
         "costume/yixuan-3113711.webp"
       ]
     },
@@ -451,7 +559,10 @@
         "splash/soldier-0-anby.webp",
         "general/soldier-0-anby.webp",
         "select/soldier-0-anby.webp",
-        "inter-knot/soldier-0-anby.webp"
+        "inter-knot/soldier-0-anby.webp",
+        "mindscape/soldier-0-anby-0.webp",
+        "mindscape/soldier-0-anby-3.webp",
+        "mindscape/soldier-0-anby-6.webp"
       ]
     },
     {
@@ -463,7 +574,10 @@
         "splash/ju-fufu.webp",
         "general/ju-fufu.webp",
         "select/ju-fufu.webp",
-        "inter-knot/ju-fufu.webp"
+        "inter-knot/ju-fufu.webp",
+        "mindscape/ju-fufu-0.webp",
+        "mindscape/ju-fufu-3.webp",
+        "mindscape/ju-fufu-6.webp"
       ]
     },
     {
@@ -476,6 +590,9 @@
         "general/alice.webp",
         "select/alice.webp",
         "inter-knot/alice.webp",
+        "mindscape/alice-0.webp",
+        "mindscape/alice-3.webp",
+        "mindscape/alice-6.webp",
         "costume/alice-3114011.webp"
       ]
     },
@@ -489,6 +606,9 @@
         "general/yuzuha.webp",
         "select/yuzuha.webp",
         "inter-knot/yuzuha.webp",
+        "mindscape/yuzuha-0.webp",
+        "mindscape/yuzuha-3.webp",
+        "mindscape/yuzuha-6.webp",
         "costume/yuzuha-3114111.webp"
       ]
     },
@@ -502,6 +622,9 @@
         "general/pan-yinhu.webp",
         "select/pan-yinhu.webp",
         "inter-knot/pan-yinhu.webp",
+        "mindscape/pan-yinhu-0.webp",
+        "mindscape/pan-yinhu-3.webp",
+        "mindscape/pan-yinhu-6.webp",
         "costume/pan-yinhu-3114211.webp"
       ]
     },
@@ -515,6 +638,9 @@
         "general/ye-shunguang.webp",
         "select/ye-shunguang.webp",
         "inter-knot/ye-shunguang.webp",
+        "mindscape/ye-shunguang-0.webp",
+        "mindscape/ye-shunguang-3.webp",
+        "mindscape/ye-shunguang-6.webp",
         "costume/ye-shunguang-3114311.webp"
       ]
     },
@@ -528,6 +654,9 @@
         "general/manato.webp",
         "select/manato.webp",
         "inter-knot/manato.webp",
+        "mindscape/manato-0.webp",
+        "mindscape/manato-3.webp",
+        "mindscape/manato-6.webp",
         "costume/manato-3114411.webp"
       ]
     },
@@ -540,7 +669,10 @@
         "splash/lucia.webp",
         "general/lucia.webp",
         "select/lucia.webp",
-        "inter-knot/lucia.webp"
+        "inter-knot/lucia.webp",
+        "mindscape/lucia-0.webp",
+        "mindscape/lucia-3.webp",
+        "mindscape/lucia-6.webp"
       ]
     },
     {
@@ -552,7 +684,10 @@
         "splash/seed.webp",
         "general/seed.webp",
         "select/seed.webp",
-        "inter-knot/seed.webp"
+        "inter-knot/seed.webp",
+        "mindscape/seed-0.webp",
+        "mindscape/seed-3.webp",
+        "mindscape/seed-6.webp"
       ]
     },
     {
@@ -564,7 +699,10 @@
         "splash/banyue.webp",
         "general/banyue.webp",
         "select/banyue.webp",
-        "inter-knot/banyue.webp"
+        "inter-knot/banyue.webp",
+        "mindscape/banyue-0.webp",
+        "mindscape/banyue-3.webp",
+        "mindscape/banyue-6.webp"
       ]
     },
     {
@@ -576,7 +714,10 @@
         "splash/dialyn.webp",
         "general/dialyn.webp",
         "select/dialyn.webp",
-        "inter-knot/dialyn.webp"
+        "inter-knot/dialyn.webp",
+        "mindscape/dialyn-0.webp",
+        "mindscape/dialyn-3.webp",
+        "mindscape/dialyn-6.webp"
       ]
     },
     {
@@ -589,6 +730,9 @@
         "general/sunna.webp",
         "select/sunna.webp",
         "inter-knot/sunna.webp",
+        "mindscape/sunna-0.webp",
+        "mindscape/sunna-3.webp",
+        "mindscape/sunna-6.webp",
         "costume/sunna-3114911.webp",
         "costume/sunna-3114912.webp"
       ]
@@ -603,6 +747,9 @@
         "general/aria.webp",
         "select/aria.webp",
         "inter-knot/aria.webp",
+        "mindscape/aria-0.webp",
+        "mindscape/aria-3.webp",
+        "mindscape/aria-6.webp",
         "costume/aria-3115011.webp",
         "costume/aria-3115012.webp"
       ]
@@ -617,6 +764,9 @@
         "general/nangong-yu.webp",
         "select/nangong-yu.webp",
         "inter-knot/nangong-yu.webp",
+        "mindscape/nangong-yu-0.webp",
+        "mindscape/nangong-yu-3.webp",
+        "mindscape/nangong-yu-6.webp",
         "costume/nangong-yu-3115111.webp",
         "costume/nangong-yu-3115112.webp"
       ]
@@ -630,7 +780,10 @@
         "splash/cissia.webp",
         "general/cissia.webp",
         "select/cissia.webp",
-        "inter-knot/cissia.webp"
+        "inter-knot/cissia.webp",
+        "mindscape/cissia-0.webp",
+        "mindscape/cissia-3.webp",
+        "mindscape/cissia-6.webp"
       ]
     },
     {
@@ -641,7 +794,10 @@
         "splash/starlight-billy.webp",
         "general/starlight-billy.webp",
         "select/starlight-billy.webp",
-        "inter-knot/starlight-billy.webp"
+        "inter-knot/starlight-billy.webp",
+        "mindscape/starlight-billy-0.webp",
+        "mindscape/starlight-billy-3.webp",
+        "mindscape/starlight-billy-6.webp"
       ]
     },
     {
@@ -653,7 +809,10 @@
         "splash/promeia.webp",
         "general/promeia.webp",
         "select/promeia.webp",
-        "inter-knot/promeia.webp"
+        "inter-knot/promeia.webp",
+        "mindscape/promeia-0.webp",
+        "mindscape/promeia-3.webp",
+        "mindscape/promeia-6.webp"
       ]
     },
     {
@@ -664,7 +823,13 @@
         "splash/pyrois.webp",
         "general/pyrois.webp",
         "select/pyrois.webp",
-        "inter-knot/pyrois.webp"
+        "inter-knot/pyrois.webp",
+        "mindscape/pyrois-belle-0.webp",
+        "mindscape/pyrois-belle-3.webp",
+        "mindscape/pyrois-belle-6.webp",
+        "mindscape/pyrois-wise-0.webp",
+        "mindscape/pyrois-wise-3.webp",
+        "mindscape/pyrois-wise-6.webp"
       ]
     },
     {
@@ -677,6 +842,9 @@
         "general/velina.webp",
         "select/velina.webp",
         "inter-knot/velina.webp",
+        "mindscape/velina-0.webp",
+        "mindscape/velina-3.webp",
+        "mindscape/velina-6.webp",
         "costume/velina-3115611.webp"
       ]
     },
@@ -689,7 +857,10 @@
         "splash/norma.webp",
         "general/norma.webp",
         "select/norma.webp",
-        "inter-knot/norma.webp"
+        "inter-knot/norma.webp",
+        "mindscape/norma-0.webp",
+        "mindscape/norma-3.webp",
+        "mindscape/norma-6.webp"
       ]
     },
     {
@@ -702,6 +873,9 @@
         "general/remielle.webp",
         "select/remielle.webp",
         "inter-knot/remielle.webp",
+        "mindscape/remielle-0.webp",
+        "mindscape/remielle-3.webp",
+        "mindscape/remielle-6.webp",
         "costume/remielle-3115811.webp",
         "costume/remielle-3115812.webp",
         "costume/remielle-3115813.webp"
@@ -717,6 +891,9 @@
         "general/sigrid.webp",
         "select/sigrid.webp",
         "inter-knot/sigrid.webp",
+        "mindscape/sigrid-0.webp",
+        "mindscape/sigrid-3.webp",
+        "mindscape/sigrid-6.webp",
         "costume/sigrid-3115911.webp"
       ]
     },
@@ -729,6 +906,9 @@
         "general/sunbringer.webp",
         "select/sunbringer.webp",
         "inter-knot/sunbringer.webp",
+        "mindscape/sunbringer-0.webp",
+        "mindscape/sunbringer-3.webp",
+        "mindscape/sunbringer-6.webp",
         "costume/sunbringer-3116011.webp"
       ]
     },
@@ -741,7 +921,10 @@
         "splash/claret.webp",
         "general/claret.webp",
         "select/claret.webp",
-        "inter-knot/claret.webp"
+        "inter-knot/claret.webp",
+        "mindscape/claret-0.webp",
+        "mindscape/claret-3.webp",
+        "mindscape/claret-6.webp"
       ]
     },
     {
@@ -753,7 +936,10 @@
         "splash/roxy.webp",
         "general/roxy.webp",
         "select/roxy.webp",
-        "inter-knot/roxy.webp"
+        "inter-knot/roxy.webp",
+        "mindscape/roxy-0.webp",
+        "mindscape/roxy-3.webp",
+        "mindscape/roxy-6.webp"
       ]
     },
     {
@@ -766,6 +952,9 @@
         "general/severian.webp",
         "select/severian.webp",
         "inter-knot/severian.webp",
+        "mindscape/severian-0.webp",
+        "mindscape/severian-3.webp",
+        "mindscape/severian-6.webp",
         "costume/severian-3116311.webp"
       ]
     },
@@ -779,6 +968,9 @@
         "general/phoenix.webp",
         "select/phoenix.webp",
         "inter-knot/phoenix.webp",
+        "mindscape/phoenix-0.webp",
+        "mindscape/phoenix-3.webp",
+        "mindscape/phoenix-6.webp",
         "costume/phoenix-3116411.webp",
         "costume/phoenix-3116412.webp"
       ]
@@ -791,7 +983,10 @@
         "splash/kafka.webp",
         "general/kafka.webp",
         "select/kafka.webp",
-        "inter-knot/kafka.webp"
+        "inter-knot/kafka.webp",
+        "mindscape/kafka-0.webp",
+        "mindscape/kafka-3.webp",
+        "mindscape/kafka-6.webp"
       ]
     },
     {
@@ -803,6 +998,9 @@
         "general/robin.webp",
         "select/robin.webp",
         "inter-knot/robin.webp",
+        "mindscape/robin-0.webp",
+        "mindscape/robin-3.webp",
+        "mindscape/robin-6.webp",
         "costume/robin-3116611.webp"
       ]
     },
