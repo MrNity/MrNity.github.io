@@ -1,6 +1,7 @@
 # Игнор старых и ненужных
 genshin
 !/cdn/genshin/
+!/tracker/catalog/genshin/
 !/events/data/games/genshin/
 counter
 
