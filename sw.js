@@ -113,6 +113,8 @@ self.addEventListener('fetch', event => {
   const url = new URL(request.url)
   if (url.origin !== self.location.origin) return
   let path = url.pathname
+  // The download manifest must never be pinned to the installed offline release.
+  if (path.startsWith('/tracker/updates/')) return
   if (path === '/offline.js' && url.searchParams.has('v') && url.searchParams.get('v') !== release) return
   if (request.mode === 'navigate') {
     if (/^\/everydaytasks\/(manage|settings)(\/index\.html|\/)?$/.test(path)) {
@@ -123,6 +125,25 @@ self.addEventListener('fetch', event => {
       return
     }
     if (path.endsWith('/')) path += 'index.html'
+  }
+  // A previous worker may still list the placeholder at /tracker/index.html.
+  // Revalidate navigations independently of the manifest, with a local fallback.
+  if (root && request.mode === 'navigate' && path.startsWith('/tracker/') && path.endsWith('/index.html')) {
+    event.respondWith((async () => {
+      try {
+        const response = await fetch(request, { cache: 'no-cache', signal: AbortSignal.timeout?.(9000) })
+        if (response.ok && response.headers.get('content-type')?.includes('text/html')) {
+          const copy = response.clone()
+          await caches.open(cacheName).then(cache => cache.put(path, copy)).catch(() => {})
+          return response
+        }
+        return (await caches.match(path)) || response
+      } catch {
+        return (await caches.open(cacheName).then(cache => cache.match(path))) ||
+          (await caches.match(path)) || Response.error()
+      }
+    })())
+    return
   }
   if (paths.has(path)) {
     event.respondWith((async () => {

@@ -13,6 +13,7 @@ for (const dir of projects) {
   if (!fs.existsSync(dir + '/index.html')) continue
   for (const name of fs.readdirSync(dir, { recursive: true })) {
     const path = dir + '/' + name.replaceAll('\\', '/')
+    if (path.startsWith('tracker/updates/')) continue
     if (/^everydaytasks\/(manage|settings)\/index\.html$/.test(path)) continue
     if (path.startsWith('voiceovers/data/images/') && /\.(webp|jpe?g|jfif|png)$/i.test(path)) {
       portraits.push('/' + path)
