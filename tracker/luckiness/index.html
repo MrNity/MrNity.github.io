@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#12111b" />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      name="description"
+      content="История круток, гарант, коллекция и рейтинги игр в Nyanpasu. Импорт по ссылке и из файлов."
+    />
+    <link rel="icon" href="/images/favicon.ico" />
+    <title>Nyanpasu · Трекер круток</title>
+    <script type="module" crossorigin src="/tracker/app/index-JkyoP9tR.js"></script>
+    <link rel="stylesheet" crossorigin href="/tracker/app/index-BnoW8PYY.css">
+  </head>
+  <body>
+    <div id="app" style="background: #12111a; color: #f5f4ff">
+      <div
+        style="
+          text-align: center;
+          padding: 16vh 20px;
+          font:
+            16px/1.55 system-ui,
+            sans-serif;
+        "
+      >
+        <strong>Nyanpasu.Hub</strong>
+        <p id="boot-status">Открываем трекер…</p>
+        <a hidden id="retry" style="color: #d2afff" href="/tracker/">Обновить страницу</a>
+      </div>
+    </div>
+    <script>
+      // A mobile browser can keep the old entry document after a deployment.
+      function retryTracker() {
+        var retry = document.getElementById('retry')
+        if (!retry) return
+        var url = new URL(location.href)
+        url.searchParams.set('refresh', Date.now().toString())
+        retry.href = url.href
+        retry.hidden = false
+        document.getElementById('boot-status').textContent =
+          'Загрузка затянулась. Проверь подключение и попробуй ещё раз.'
+      }
+      window.setTimeout(retryTracker, 12000)
+      window.addEventListener(
+        'error',
+        function (event) {
+          if (event.target instanceof HTMLScriptElement && event.target.type === 'module')
+            retryTracker()
+        },
+        true,
+      )
+    </script>
+  </body>
+</html>
